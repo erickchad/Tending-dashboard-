@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Top 10 Trending</title><style>
+:root{color-scheme:light dark;--line:#8884;--up:#15803d;--down:#dc2626}
+@media(prefers-color-scheme:dark){:root{--up:#4ade80;--down:#f87171}}
+body{font:16px/1.4 system-ui,sans-serif;max-width:600px;margin:0 auto;padding:16px}
+h1{font-size:1.4rem;margin:0}small{opacity:.7}ol{list-style:none;padding:0}
+li{display:grid;grid-template-columns:2ch 1fr auto auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.up{color:var(--up)}.down{color:var(--down)}button{font:inherit;font-size:.85rem;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:none;color:inherit}
+dialog{width:min(560px,92vw);border:1px solid var(--line);border-radius:12px;padding:16px;box-sizing:border-box}
+.bar{display:grid;grid-template-columns:6ch 1fr 8ch;gap:8px;font-size:.85rem;align-items:center}.bar i{display:block;height:10px;background:currentColor;opacity:.45;border-radius:4px}
+a{color:inherit;overflow-wrap:anywhere}#warn{color:var(--down)}
+</style></head><body>
+<h1>Top 10 Trending</h1><small id="when">Loading…</small><div id="warn"></div><ol id="list"></ol><dialog id="pop"></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
+const pct=v=>v==null?"n/a":(v>0?"▲ +":v<0?"▼ ":"")+v+"%";
+const tone=v=>v>0?"up":v<0?"down":"";
+function details(t){
+  const d=$("pop");d.replaceChildren(el("h2",t.name));
+  const p=(label,value,cls)=>{const x=el("p",label+": ");x.append(el("b",value,cls));d.append(x)};
+  p("Change from previous day",pct(t.change),tone(t.change));
+  p("Change over 7 days",pct(t.week),tone(t.week));
+  if(t.history.length){
+    d.append(el("h3","Wikipedia views, last 7 days"));
+    const max=Math.max(1,...t.history.map(h=>h.views||0));
+    for(const h of t.history){const r=el("div",null,"bar"),track=el("span"),b=el("i");
+      b.style.width=100*(h.views||0)/max+"%";track.append(b);
+      r.append(el("span",h.date.slice(5)),track,el("span",h.views==null?"missing":h.views.toLocaleString()));d.append(r)}
+  } else d.append(el("p","No day-by-day data for this topic."));
+  p("Sources",t.sources.join(", "));
+  if(t.traffic)p("Google searches",t.traffic.toLocaleString()+"+ (Google's rough floor)");
+  if(t.queries.length)p("People searched",t.queries.join(", "));
+  d.append(el("h3","Links"));const u=el("ul");
+  for(const l of t.links){if(!/^https?:\/\//.test(l.url))continue;const a=el("a",l.title),li=el("span");a.href=l.url;a.target="_blank";a.rel="noopener";const w=document.createElement("div");w.style.padding="4px 0";w.append(a);u.append(w)}
+  d.append(u);const c=el("button","Close");c.onclick=()=>d.close();d.append(c);d.showModal();
+}
+fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
+  $("when").textContent="Updated "+new Date(data.updated).toLocaleString()+" · views through "+data.data_through;
+  const bad=Object.entries(data.status).filter(([,v])=>v!=="ok").map(([k,v])=>k+": "+v);
+  if(Date.now()-new Date(data.updated)>36*3600e3)bad.push("This data is out of date");
+  $("warn").textContent=bad.join(" · ");
+  data.topics.forEach((t,i)=>{const li=el("li"),b=el("button","Trend Details");b.onclick=()=>details(t);
+    li.append(el("b",i+1),el("span",t.name),el("span",pct(t.change),tone(t.change)),b);$("list").append(li)});
+}).catch(()=>{$("when").textContent="No data yet. The first daily update has not run."});
+</script></body></html>
