@@ -1,57 +1,11 @@
 {
- "updated": "2026-12-16T16:14:01+00:00",
+ "updated": "2026-12-16T16:18:56+00:00",
  "data_through": "2026-12-15",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
-  {
-   "name": "Killing of Alex Pretti",
-   "change": 4094.9,
-   "week": 3043.5,
-   "history": [
-    {
-     "date": "2026-12-09",
-     "views": 1588
-    },
-    {
-     "date": "2026-12-10",
-     "views": 1330
-    },
-    {
-     "date": "2026-12-11",
-     "views": 1408
-    },
-    {
-     "date": "2026-12-12",
-     "views": 1325
-    },
-    {
-     "date": "2026-12-13",
-     "views": 1227
-    },
-    {
-     "date": "2026-12-14",
-     "views": 1190
-    },
-    {
-     "date": "2026-12-15",
-     "views": 49919
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
-    }
-   ]
-  },
   {
    "name": "Trevor Lawrence",
    "change": 1249.1,
@@ -95,6 +49,33 @@
     {
      "title": "Wikipedia article",
      "url": "https://en.wikipedia.org/wiki/Trevor_Lawrence"
+    }
+   ]
+  },
+  {
+   "name": "psg vs mamelodi sundowns",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 20000,
+   "queries": [
+    "psg vs mamelodi sundowns"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Paris Saint Germain vs. Mamelodi Sundowns - FIFA Intercontinental Cup final LIVE, as it happens",
+     "url": "https://www.espn.com/espn/story/_/id/50796767/paris-saint-germain-vs-mamelodi-sundowns-fifa-intercontinental-cup-final-live-happens"
+    },
+    {
+     "title": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final"
+    },
+    {
+     "title": "Luis Enrique relishes unfamiliar challenge as PSG face Sundowns",
+     "url": "https://www.reuters.com/sports/soccer/luis-enrique-relishes-unfamiliar-challenge-psg-face-sundowns-2026-12-15/"
     }
    ]
   },
@@ -145,6 +126,67 @@
    ]
   },
   {
+   "name": "LOVB Nebraska",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 37
+    },
+    {
+     "date": "2026-12-10",
+     "views": 58
+    },
+    {
+     "date": "2026-12-11",
+     "views": 41
+    },
+    {
+     "date": "2026-12-12",
+     "views": 84
+    },
+    {
+     "date": "2026-12-13",
+     "views": 105
+    },
+    {
+     "date": "2026-12-14",
+     "views": 103
+    },
+    {
+     "date": "2026-12-15",
+     "views": 99
+    }
+   ],
+   "traffic": 5000,
+   "queries": [
+    "lovb nebraska"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/LOVB_Nebraska"
+    },
+    {
+     "title": "Bergen Reilly announces Husker chapter has 'come to a close;' will join LOVB Nebraska",
+     "url": "https://247sports.com/college/nebraska/article/nebraska-huskers-volleyball-bergen-reilly-announces-decision-on-fifth-year-at-nebraska--294441150/"
+    },
+    {
+     "title": "Former Husker setter Bergen Reilly signs with LOVB Nebraska",
+     "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/former-husker-setter-bergen-reilly-signs-with-lovb-nebraska/"
+    },
+    {
+     "title": "\u2018Forever a Husker\u2019: Bergen Reilly announces departure from Nebraska volleyball after 4 seasons",
+     "url": "https://www.1011now.com/2026/12/15/forever-husker-bergen-reilly-announces-departure-nebraska-volleyball-after-4-seasons/"
+    }
+   ]
+  },
+  {
    "name": "Mason Rudolph (American football)",
    "change": 749.4,
    "week": 824.6,
@@ -187,6 +229,33 @@
     {
      "title": "Wikipedia article",
      "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_%28American_football%29"
+    }
+   ]
+  },
+  {
+   "name": "al-fayha vs al-nassr",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 5000,
+   "queries": [
+    "al-fayha vs al-nassr"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt"
+    },
+    {
+     "title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
+     "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU"
+    },
+    {
+     "title": "Cristiano Ronaldo learns new kick-off times for three 2027 Al-Nassr Saudi Pro League fixtures after seeing ...",
+     "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/"
     }
    ]
   },
@@ -237,6 +306,67 @@
    ]
   },
   {
+   "name": "Andi Jackson",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 111
+    },
+    {
+     "date": "2026-12-10",
+     "views": 87
+    },
+    {
+     "date": "2026-12-11",
+     "views": 97
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1057
+    },
+    {
+     "date": "2026-12-13",
+     "views": 1535
+    },
+    {
+     "date": "2026-12-14",
+     "views": 671
+    },
+    {
+     "date": "2026-12-15",
+     "views": 330
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "andi jackson"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Andi_Jackson"
+    },
+    {
+     "title": "Andi Jackson will not return for fifth year with Nebraska volleyball",
+     "url": "https://www.1011now.com/2026/12/16/andi-jackson-bids-farewell-nebraska-volleyball/"
+    },
+    {
+     "title": "Jackson Announces the End of her Playing Career at Nebraska",
+     "url": "https://www.si.com/college/nebraska/volleyball/jackson-announces-the-end-of-her-playing-career-at-nebraska-01m9y1wrw8k5"
+    },
+    {
+     "title": "Nebraska middle Andi Jackson will not return for 2027",
+     "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/nebraska-middle-andi-jackson-will-not-return-for-2027/"
+    }
+   ]
+  },
+  {
    "name": "Alan Cumming",
    "change": 323.7,
    "week": 398.7,
@@ -283,186 +413,63 @@
    ]
   },
   {
-   "name": "Raoni Metuktire",
-   "change": 821.4,
-   "week": 154556.4,
+   "name": "Kathryn Newton",
+   "change": 47.9,
+   "week": 71.6,
    "history": [
     {
      "date": "2026-12-09",
-     "views": 55
+     "views": 5688
     },
     {
      "date": "2026-12-10",
-     "views": 61
+     "views": 4800
     },
     {
      "date": "2026-12-11",
-     "views": 54
+     "views": 4702
     },
     {
      "date": "2026-12-12",
-     "views": 46
+     "views": 6213
     },
     {
      "date": "2026-12-13",
-     "views": 47
+     "views": 7351
     },
     {
      "date": "2026-12-14",
-     "views": 9232
+     "views": 6599
     },
     {
      "date": "2026-12-15",
-     "views": 85061
+     "views": 9762
     }
    ],
-   "traffic": null,
-   "queries": [],
+   "traffic": 500,
+   "queries": [
+    "kathryn newton"
+   ],
    "sources": [
-    "Wikipedia page views"
+    "Wikipedia page views",
+    "Google Trends"
    ],
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire"
-    }
-   ]
-  },
-  {
-   "name": "Earth's inner core",
-   "change": 569.0,
-   "week": 11397.8,
-   "history": [
-    {
-     "date": "2026-12-09",
-     "views": 363
+     "url": "https://en.wikipedia.org/wiki/Kathryn_Newton"
     },
     {
-     "date": "2026-12-10",
-     "views": 390
+     "title": "Kathryn Newton Talks Highly Anticipated \u2018Avengers: Doomsday\u2019",
+     "url": "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977"
     },
     {
-     "date": "2026-12-11",
-     "views": 381
+     "title": "Deadline Hollywood. LISA \u00b7 SaWaDiKa. Kathryn Newton takes the carpet for the #AvengersDoomsday LA premiere",
+     "url": "https://www.facebook.com/deadline/videos/kathryn-newton-takes-the-carpet-for-the-avengersdoomsday-la-premiere/1179398514574949/"
     },
     {
-     "date": "2026-12-12",
-     "views": 247
-    },
-    {
-     "date": "2026-12-13",
-     "views": 265
-    },
-    {
-     "date": "2026-12-14",
-     "views": 6239
-    },
-    {
-     "date": "2026-12-15",
-     "views": 41737
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core"
-    }
-   ]
-  },
-  {
-   "name": "Warren Buffett",
-   "change": 166.0,
-   "week": 126.8,
-   "history": [
-    {
-     "date": "2026-12-09",
-     "views": 35951
-    },
-    {
-     "date": "2026-12-10",
-     "views": 24367
-    },
-    {
-     "date": "2026-12-11",
-     "views": 20319
-    },
-    {
-     "date": "2026-12-12",
-     "views": 18543
-    },
-    {
-     "date": "2026-12-13",
-     "views": 19596
-    },
-    {
-     "date": "2026-12-14",
-     "views": 30648
-    },
-    {
-     "date": "2026-12-15",
-     "views": 81524
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
-    }
-   ]
-  },
-  {
-   "name": "Brian Eaton",
-   "change": 5458.2,
-   "week": 103174.2,
-   "history": [
-    {
-     "date": "2026-12-09",
-     "views": 31
-    },
-    {
-     "date": "2026-12-10",
-     "views": 8
-    },
-    {
-     "date": "2026-12-11",
-     "views": 9
-    },
-    {
-     "date": "2026-12-12",
-     "views": 6
-    },
-    {
-     "date": "2026-12-13",
-     "views": 12
-    },
-    {
-     "date": "2026-12-14",
-     "views": 576
-    },
-    {
-     "date": "2026-12-15",
-     "views": 32015
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Brian_Eaton"
+     "title": "Kathryn Newton has something she's especially curious to find out about in 'Avengers: Doomsday'",
+     "url": "https://abc7ny.com/videoClip/20166523/"
     }
    ]
   }
