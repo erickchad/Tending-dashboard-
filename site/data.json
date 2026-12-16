@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:07:58+00:00",
+ "updated": "2026-12-16T16:14:01+00:00",
  "data_through": "2026-12-15",
  "status": {
   "Google Trends": "ok",
@@ -469,8 +469,16 @@
  ],
  "google_raw": [
   {
-   "query": "andi jackson",
+   "query": "la mayor nithya raman",
    "traffic": 200
+  },
+  {
+   "query": "jaden smith",
+   "traffic": 200
+  },
+  {
+   "query": "andi jackson",
+   "traffic": 500
   },
   {
    "query": "lovb nebraska",
@@ -486,7 +494,7 @@
   },
   {
    "query": "al-fayha vs al-nassr",
-   "traffic": 2000
+   "traffic": 5000
   },
   {
    "query": "kathryn newton",
@@ -499,14 +507,6 @@
   {
    "query": "psg vs mamelodi sundowns",
    "traffic": 20000
-  },
-  {
-   "query": "dunith wellalage",
-   "traffic": 20000
-  },
-  {
-   "query": "turtleboy",
-   "traffic": 500
   }
  ]
 }
