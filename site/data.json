@@ -1,0 +1,512 @@
+{
+ "updated": "2026-12-16T16:07:58+00:00",
+ "data_through": "2026-12-15",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Killing of Alex Pretti",
+   "change": 4094.9,
+   "week": 3043.5,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 1588
+    },
+    {
+     "date": "2026-12-10",
+     "views": 1330
+    },
+    {
+     "date": "2026-12-11",
+     "views": 1408
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1325
+    },
+    {
+     "date": "2026-12-13",
+     "views": 1227
+    },
+    {
+     "date": "2026-12-14",
+     "views": 1190
+    },
+    {
+     "date": "2026-12-15",
+     "views": 49919
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
+    }
+   ]
+  },
+  {
+   "name": "Trevor Lawrence",
+   "change": 1249.1,
+   "week": 3096.6,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 1199
+    },
+    {
+     "date": "2026-12-10",
+     "views": 1100
+    },
+    {
+     "date": "2026-12-11",
+     "views": 976
+    },
+    {
+     "date": "2026-12-12",
+     "views": 2931
+    },
+    {
+     "date": "2026-12-13",
+     "views": 2394
+    },
+    {
+     "date": "2026-12-14",
+     "views": 2841
+    },
+    {
+     "date": "2026-12-15",
+     "views": 38327
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Trevor_Lawrence"
+    }
+   ]
+  },
+  {
+   "name": "Avengers: Doomsday",
+   "change": 208.2,
+   "week": 480.3,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 102535
+    },
+    {
+     "date": "2026-12-10",
+     "views": 112083
+    },
+    {
+     "date": "2026-12-11",
+     "views": 116995
+    },
+    {
+     "date": "2026-12-12",
+     "views": 115046
+    },
+    {
+     "date": "2026-12-13",
+     "views": 134678
+    },
+    {
+     "date": "2026-12-14",
+     "views": 193043
+    },
+    {
+     "date": "2026-12-15",
+     "views": 595017
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    }
+   ]
+  },
+  {
+   "name": "Mason Rudolph (American football)",
+   "change": 749.4,
+   "week": 824.6,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 4036
+    },
+    {
+     "date": "2026-12-10",
+     "views": 2543
+    },
+    {
+     "date": "2026-12-11",
+     "views": 1997
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1570
+    },
+    {
+     "date": "2026-12-13",
+     "views": 1838
+    },
+    {
+     "date": "2026-12-14",
+     "views": 4393
+    },
+    {
+     "date": "2026-12-15",
+     "views": 37316
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_%28American_football%29"
+    }
+   ]
+  },
+  {
+   "name": "King (2026 film)",
+   "change": 355.8,
+   "week": 587.1,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 15749
+    },
+    {
+     "date": "2026-12-10",
+     "views": 13967
+    },
+    {
+     "date": "2026-12-11",
+     "views": 13393
+    },
+    {
+     "date": "2026-12-12",
+     "views": 15397
+    },
+    {
+     "date": "2026-12-13",
+     "views": 18047
+    },
+    {
+     "date": "2026-12-14",
+     "views": 23744
+    },
+    {
+     "date": "2026-12-15",
+     "views": 108216
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
+    }
+   ]
+  },
+  {
+   "name": "Alan Cumming",
+   "change": 323.7,
+   "week": 398.7,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 6876
+    },
+    {
+     "date": "2026-12-10",
+     "views": 8463
+    },
+    {
+     "date": "2026-12-11",
+     "views": 7990
+    },
+    {
+     "date": "2026-12-12",
+     "views": 7974
+    },
+    {
+     "date": "2026-12-13",
+     "views": 9152
+    },
+    {
+     "date": "2026-12-14",
+     "views": 8092
+    },
+    {
+     "date": "2026-12-15",
+     "views": 34289
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Alan_Cumming"
+    }
+   ]
+  },
+  {
+   "name": "Raoni Metuktire",
+   "change": 821.4,
+   "week": 154556.4,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 55
+    },
+    {
+     "date": "2026-12-10",
+     "views": 61
+    },
+    {
+     "date": "2026-12-11",
+     "views": 54
+    },
+    {
+     "date": "2026-12-12",
+     "views": 46
+    },
+    {
+     "date": "2026-12-13",
+     "views": 47
+    },
+    {
+     "date": "2026-12-14",
+     "views": 9232
+    },
+    {
+     "date": "2026-12-15",
+     "views": 85061
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire"
+    }
+   ]
+  },
+  {
+   "name": "Earth's inner core",
+   "change": 569.0,
+   "week": 11397.8,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 363
+    },
+    {
+     "date": "2026-12-10",
+     "views": 390
+    },
+    {
+     "date": "2026-12-11",
+     "views": 381
+    },
+    {
+     "date": "2026-12-12",
+     "views": 247
+    },
+    {
+     "date": "2026-12-13",
+     "views": 265
+    },
+    {
+     "date": "2026-12-14",
+     "views": 6239
+    },
+    {
+     "date": "2026-12-15",
+     "views": 41737
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core"
+    }
+   ]
+  },
+  {
+   "name": "Warren Buffett",
+   "change": 166.0,
+   "week": 126.8,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 35951
+    },
+    {
+     "date": "2026-12-10",
+     "views": 24367
+    },
+    {
+     "date": "2026-12-11",
+     "views": 20319
+    },
+    {
+     "date": "2026-12-12",
+     "views": 18543
+    },
+    {
+     "date": "2026-12-13",
+     "views": 19596
+    },
+    {
+     "date": "2026-12-14",
+     "views": 30648
+    },
+    {
+     "date": "2026-12-15",
+     "views": 81524
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+    }
+   ]
+  },
+  {
+   "name": "Brian Eaton",
+   "change": 5458.2,
+   "week": 103174.2,
+   "history": [
+    {
+     "date": "2026-12-09",
+     "views": 31
+    },
+    {
+     "date": "2026-12-10",
+     "views": 8
+    },
+    {
+     "date": "2026-12-11",
+     "views": 9
+    },
+    {
+     "date": "2026-12-12",
+     "views": 6
+    },
+    {
+     "date": "2026-12-13",
+     "views": 12
+    },
+    {
+     "date": "2026-12-14",
+     "views": 576
+    },
+    {
+     "date": "2026-12-15",
+     "views": 32015
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Brian_Eaton"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "andi jackson",
+   "traffic": 200
+  },
+  {
+   "query": "lovb nebraska",
+   "traffic": 5000
+  },
+  {
+   "query": "kate middleton prince william arrival",
+   "traffic": 500
+  },
+  {
+   "query": "field yates mock draft",
+   "traffic": 200
+  },
+  {
+   "query": "al-fayha vs al-nassr",
+   "traffic": 2000
+  },
+  {
+   "query": "kathryn newton",
+   "traffic": 500
+  },
+  {
+   "query": "minnesota golden gophers football",
+   "traffic": 200
+  },
+  {
+   "query": "psg vs mamelodi sundowns",
+   "traffic": 20000
+  },
+  {
+   "query": "dunith wellalage",
+   "traffic": 20000
+  },
+  {
+   "query": "turtleboy",
+   "traffic": 500
+  }
+ ]
+}
