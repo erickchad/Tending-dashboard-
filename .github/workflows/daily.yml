@@ -16,6 +16,7 @@ jobs:
     environment: github-pages
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - run: python3 -m unittest discover -s tests
       - run: python3 collect.py
       - run: |
