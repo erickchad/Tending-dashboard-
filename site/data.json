@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-16T16:18:56+00:00",
- "data_through": "2026-12-15",
+ "updated": "2026-12-17T18:27:39+00:00",
+ "data_through": "2026-12-16",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "Trevor Lawrence",
-   "change": 1249.1,
-   "week": 3096.6,
+   "name": "James McConnell (footballer, born 2004)",
+   "change": 52026.9,
+   "week": 42925.4,
    "history": [
     {
-     "date": "2026-12-09",
-     "views": 1199
-    },
-    {
      "date": "2026-12-10",
-     "views": 1100
+     "views": 126
     },
     {
      "date": "2026-12-11",
-     "views": 976
+     "views": 112
     },
     {
      "date": "2026-12-12",
-     "views": 2931
+     "views": 250
     },
     {
      "date": "2026-12-13",
-     "views": 2394
+     "views": 115
     },
     {
      "date": "2026-12-14",
-     "views": 2841
+     "views": 91
     },
     {
      "date": "2026-12-15",
-     "views": 38327
+     "views": 104
+    },
+    {
+     "date": "2026-12-16",
+     "views": 54212
     }
    ],
    "traffic": null,
@@ -48,46 +48,363 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Trevor_Lawrence"
+     "url": "https://en.wikipedia.org/wiki/James_McConnell_%28footballer%2C_born_2004%29"
     }
    ]
   },
   {
-   "name": "psg vs mamelodi sundowns",
+   "name": "South Park",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 4861
+    },
+    {
+     "date": "2026-12-11",
+     "views": 4538
+    },
+    {
+     "date": "2026-12-12",
+     "views": 4151
+    },
+    {
+     "date": "2026-12-13",
+     "views": 4238
+    },
+    {
+     "date": "2026-12-14",
+     "views": 4049
+    },
+    {
+     "date": "2026-12-15",
+     "views": 4043
+    },
+    {
+     "date": "2026-12-16",
+     "views": 4969
+    }
+   ],
+   "traffic": 2000,
+   "queries": [
+    "south park"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/South_Park"
+    },
+    {
+     "title": "\u2018South Park\u2019 Creators Troll Trump With A Super Intelligent Name Change",
+     "url": "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9"
+    },
+    {
+     "title": "\u2018South Park\u2019 Season 30 Sets 10 Episodes for 2027; Creators Drop \u2018South America\u2019 Title Change to \u2018Help Skydance\u2019s Push for $6 Billion in Post-Merger Savings\u2019",
+     "url": "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/"
+    },
+    {
+     "title": "'South Park' Lays Off 'America' to Help Skydance Save Money",
+     "url": "https://www.awn.com/news/south-park-lays-america-help-skydance-save-money"
+    }
+   ]
+  },
+  {
+   "name": "Magneto (film character)",
+   "change": 2745.8,
+   "week": 5269.9,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 911
+    },
+    {
+     "date": "2026-12-11",
+     "views": 818
+    },
+    {
+     "date": "2026-12-12",
+     "views": 921
+    },
+    {
+     "date": "2026-12-13",
+     "views": 1226
+    },
+    {
+     "date": "2026-12-14",
+     "views": 1605
+    },
+    {
+     "date": "2026-12-15",
+     "views": 1719
+    },
+    {
+     "date": "2026-12-16",
+     "views": 48920
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Magneto_%28film_character%29"
+    }
+   ]
+  },
+  {
+   "name": "Connected Vehicle Security Act",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 307
+    },
+    {
+     "date": "2026-12-11",
+     "views": 159
+    },
+    {
+     "date": "2026-12-12",
+     "views": 129
+    },
+    {
+     "date": "2026-12-13",
+     "views": 107
+    },
+    {
+     "date": "2026-12-14",
+     "views": 117
+    },
+    {
+     "date": "2026-12-15",
+     "views": 94
+    },
+    {
+     "date": "2026-12-16",
+     "views": 120
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "connected vehicle security act 2026"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act"
+    },
+    {
+     "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+     "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+    },
+    {
+     "title": "US House votes to approve Chinese car ban, sends to Trump",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"
+    },
+    {
+     "title": "US set to ban Chinese cars despite fears it will backfire",
+     "url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/"
+    }
+   ]
+  },
+  {
+   "name": "Trey Nyoni",
+   "change": 6056.8,
+   "week": 2134.1,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 1524
+    },
+    {
+     "date": "2026-12-11",
+     "views": 886
+    },
+    {
+     "date": "2026-12-12",
+     "views": 3789
+    },
+    {
+     "date": "2026-12-13",
+     "views": 919
+    },
+    {
+     "date": "2026-12-14",
+     "views": 685
+    },
+    {
+     "date": "2026-12-15",
+     "views": 553
+    },
+    {
+     "date": "2026-12-16",
+     "views": 34047
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Trey_Nyoni"
+    }
+   ]
+  },
+  {
+   "name": "savannah chrisley comments chase baby",
    "change": null,
    "week": null,
    "history": [],
-   "traffic": 20000,
+   "traffic": 1000,
    "queries": [
-    "psg vs mamelodi sundowns"
+    "savannah chrisley comments chase baby"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Paris Saint Germain vs. Mamelodi Sundowns - FIFA Intercontinental Cup final LIVE, as it happens",
-     "url": "https://www.espn.com/espn/story/_/id/50796767/paris-saint-germain-vs-mamelodi-sundowns-fifa-intercontinental-cup-final-live-happens"
+     "title": "Savannah Chrisley addresses parents' silence following brother's baby news",
+     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/"
     },
     {
-     "title": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
-     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final"
+     "title": "Chase Chrisley Is Basking In Newborn Bliss as He Shares Another Small Glimpse of His Baby",
+     "url": "https://people.com/chase-chrisley-shares-another-small-glimpse-at-his-newborn-baby-12385445"
     },
     {
-     "title": "Luis Enrique relishes unfamiliar challenge as PSG face Sundowns",
-     "url": "https://www.reuters.com/sports/soccer/luis-enrique-relishes-unfamiliar-challenge-psg-face-sundowns-2026-12-15/"
+     "title": "Savannah Chrisley Defends Parents Todd, Julie as Brother Chase Shares Baby",
+     "url": "https://www.eonline.com/news/1438895/savannah-chrisley-defends-parents-todd-julie-as-brother-chase-shares-baby"
+    }
+   ]
+  },
+  {
+   "name": "Lady Bird (film)",
+   "change": 1789.9,
+   "week": 2337.4,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 1595
+    },
+    {
+     "date": "2026-12-11",
+     "views": 1754
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1650
+    },
+    {
+     "date": "2026-12-13",
+     "views": 1769
+    },
+    {
+     "date": "2026-12-14",
+     "views": 1614
+    },
+    {
+     "date": "2026-12-15",
+     "views": 2057
+    },
+    {
+     "date": "2026-12-16",
+     "views": 38876
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Lady_Bird_%28film%29"
+    }
+   ]
+  },
+  {
+   "name": "New Braunfels High School",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 17
+    },
+    {
+     "date": "2026-12-11",
+     "views": 12
+    },
+    {
+     "date": "2026-12-12",
+     "views": 21
+    },
+    {
+     "date": "2026-12-13",
+     "views": 11
+    },
+    {
+     "date": "2026-12-14",
+     "views": 17
+    },
+    {
+     "date": "2026-12-15",
+     "views": 13
+    },
+    {
+     "date": "2026-12-16",
+     "views": 5
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "new braunfels high school"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/New_Braunfels_High_School"
+    },
+    {
+     "title": "New Braunfels High School placed on \u2018hold\u2019 protocol over reported threat, district says",
+     "url": "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/"
+    },
+    {
+     "title": "New Braunfels High School students evacuated by bus under police escort after threat",
+     "url": "https://cbsaustin.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff"
+    },
+    {
+     "title": "New Braunfels police say student report of overheard conversation prompted LCHS lockdown",
+     "url": "https://herald-zeitung.com/news/new-braunfels-police-say-student-report-of-overheard-conversation-prompted-lchs-lockdown/article_34396559-d8f7-4b88-8ee6-98f838761ffb.html"
     }
    ]
   },
   {
    "name": "Avengers: Doomsday",
-   "change": 208.2,
-   "week": 480.3,
+   "change": 151.9,
+   "week": 1237.5,
    "history": [
-    {
-     "date": "2026-12-09",
-     "views": 102535
-    },
     {
      "date": "2026-12-10",
      "views": 112083
@@ -111,6 +428,10 @@
     {
      "date": "2026-12-15",
      "views": 595017
+    },
+    {
+     "date": "2026-12-16",
+     "views": 1499071
     }
    ],
    "traffic": null,
@@ -126,222 +447,42 @@
    ]
   },
   {
-   "name": "LOVB Nebraska",
+   "name": "WSL",
    "change": null,
    "week": null,
    "history": [
     {
-     "date": "2026-12-09",
-     "views": 37
-    },
-    {
      "date": "2026-12-10",
-     "views": 58
+     "views": 14
     },
     {
      "date": "2026-12-11",
-     "views": 41
+     "views": 27
     },
     {
      "date": "2026-12-12",
-     "views": 84
+     "views": 28
     },
     {
      "date": "2026-12-13",
-     "views": 105
+     "views": 23
     },
     {
      "date": "2026-12-14",
-     "views": 103
+     "views": 24
     },
     {
      "date": "2026-12-15",
-     "views": 99
-    }
-   ],
-   "traffic": 5000,
-   "queries": [
-    "lovb nebraska"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/LOVB_Nebraska"
+     "views": 18
     },
     {
-     "title": "Bergen Reilly announces Husker chapter has 'come to a close;' will join LOVB Nebraska",
-     "url": "https://247sports.com/college/nebraska/article/nebraska-huskers-volleyball-bergen-reilly-announces-decision-on-fifth-year-at-nebraska--294441150/"
-    },
-    {
-     "title": "Former Husker setter Bergen Reilly signs with LOVB Nebraska",
-     "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/former-husker-setter-bergen-reilly-signs-with-lovb-nebraska/"
-    },
-    {
-     "title": "\u2018Forever a Husker\u2019: Bergen Reilly announces departure from Nebraska volleyball after 4 seasons",
-     "url": "https://www.1011now.com/2026/12/15/forever-husker-bergen-reilly-announces-departure-nebraska-volleyball-after-4-seasons/"
-    }
-   ]
-  },
-  {
-   "name": "Mason Rudolph (American football)",
-   "change": 749.4,
-   "week": 824.6,
-   "history": [
-    {
-     "date": "2026-12-09",
-     "views": 4036
-    },
-    {
-     "date": "2026-12-10",
-     "views": 2543
-    },
-    {
-     "date": "2026-12-11",
-     "views": 1997
-    },
-    {
-     "date": "2026-12-12",
-     "views": 1570
-    },
-    {
-     "date": "2026-12-13",
-     "views": 1838
-    },
-    {
-     "date": "2026-12-14",
-     "views": 4393
-    },
-    {
-     "date": "2026-12-15",
-     "views": 37316
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_%28American_football%29"
-    }
-   ]
-  },
-  {
-   "name": "al-fayha vs al-nassr",
-   "change": null,
-   "week": null,
-   "history": [],
-   "traffic": 5000,
-   "queries": [
-    "al-fayha vs al-nassr"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt"
-    },
-    {
-     "title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
-     "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU"
-    },
-    {
-     "title": "Cristiano Ronaldo learns new kick-off times for three 2027 Al-Nassr Saudi Pro League fixtures after seeing ...",
-     "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/"
-    }
-   ]
-  },
-  {
-   "name": "King (2026 film)",
-   "change": 355.8,
-   "week": 587.1,
-   "history": [
-    {
-     "date": "2026-12-09",
-     "views": 15749
-    },
-    {
-     "date": "2026-12-10",
-     "views": 13967
-    },
-    {
-     "date": "2026-12-11",
-     "views": 13393
-    },
-    {
-     "date": "2026-12-12",
-     "views": 15397
-    },
-    {
-     "date": "2026-12-13",
-     "views": 18047
-    },
-    {
-     "date": "2026-12-14",
-     "views": 23744
-    },
-    {
-     "date": "2026-12-15",
-     "views": 108216
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
-    }
-   ]
-  },
-  {
-   "name": "Andi Jackson",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-09",
-     "views": 111
-    },
-    {
-     "date": "2026-12-10",
-     "views": 87
-    },
-    {
-     "date": "2026-12-11",
-     "views": 97
-    },
-    {
-     "date": "2026-12-12",
-     "views": 1057
-    },
-    {
-     "date": "2026-12-13",
-     "views": 1535
-    },
-    {
-     "date": "2026-12-14",
-     "views": 671
-    },
-    {
-     "date": "2026-12-15",
-     "views": 330
+     "date": "2026-12-16",
+     "views": 24
     }
    ],
    "traffic": 500,
    "queries": [
-    "andi jackson"
+    "wsl"
    ],
    "sources": [
     "Wikipedia page views",
@@ -350,170 +491,63 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Andi_Jackson"
+     "url": "https://en.wikipedia.org/wiki/WSL"
     },
     {
-     "title": "Andi Jackson will not return for fifth year with Nebraska volleyball",
-     "url": "https://www.1011now.com/2026/12/16/andi-jackson-bids-farewell-nebraska-volleyball/"
+     "title": "The World Surf League\u2019s New Format Has Produced Exactly What Everyone Wanted",
+     "url": "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/"
     },
     {
-     "title": "Jackson Announces the End of her Playing Career at Nebraska",
-     "url": "https://www.si.com/college/nebraska/volleyball/jackson-announces-the-end-of-her-playing-career-at-nebraska-01m9y1wrw8k5"
+     "title": "Massive Swell Sets Stage for Pipe Masters Showdown",
+     "url": "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html"
     },
     {
-     "title": "Nebraska middle Andi Jackson will not return for 2027",
-     "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/nebraska-middle-andi-jackson-will-not-return-for-2027/"
-    }
-   ]
-  },
-  {
-   "name": "Alan Cumming",
-   "change": 323.7,
-   "week": 398.7,
-   "history": [
-    {
-     "date": "2026-12-09",
-     "views": 6876
-    },
-    {
-     "date": "2026-12-10",
-     "views": 8463
-    },
-    {
-     "date": "2026-12-11",
-     "views": 7990
-    },
-    {
-     "date": "2026-12-12",
-     "views": 7974
-    },
-    {
-     "date": "2026-12-13",
-     "views": 9152
-    },
-    {
-     "date": "2026-12-14",
-     "views": 8092
-    },
-    {
-     "date": "2026-12-15",
-     "views": 34289
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Alan_Cumming"
-    }
-   ]
-  },
-  {
-   "name": "Kathryn Newton",
-   "change": 47.9,
-   "week": 71.6,
-   "history": [
-    {
-     "date": "2026-12-09",
-     "views": 5688
-    },
-    {
-     "date": "2026-12-10",
-     "views": 4800
-    },
-    {
-     "date": "2026-12-11",
-     "views": 4702
-    },
-    {
-     "date": "2026-12-12",
-     "views": 6213
-    },
-    {
-     "date": "2026-12-13",
-     "views": 7351
-    },
-    {
-     "date": "2026-12-14",
-     "views": 6599
-    },
-    {
-     "date": "2026-12-15",
-     "views": 9762
-    }
-   ],
-   "traffic": 500,
-   "queries": [
-    "kathryn newton"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Kathryn_Newton"
-    },
-    {
-     "title": "Kathryn Newton Talks Highly Anticipated \u2018Avengers: Doomsday\u2019",
-     "url": "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977"
-    },
-    {
-     "title": "Deadline Hollywood. LISA \u00b7 SaWaDiKa. Kathryn Newton takes the carpet for the #AvengersDoomsday LA premiere",
-     "url": "https://www.facebook.com/deadline/videos/kathryn-newton-takes-the-carpet-for-the-avengersdoomsday-la-premiere/1179398514574949/"
-    },
-    {
-     "title": "Kathryn Newton has something she's especially curious to find out about in 'Avengers: Doomsday'",
-     "url": "https://abc7ny.com/videoClip/20166523/"
+     "title": "Carissa Moore advances to Lexus Pipe Masters final on Oahu\u2019s North Shore",
+     "url": "https://www.hawaiinewsnow.com/2026/12/16/carissa-moore-advances-lexus-pipe-masters-final-oahus-north-shore/"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "la mayor nithya raman",
+   "query": "savannah chrisley comments chase baby",
+   "traffic": 1000
+  },
+  {
+   "query": "west indies vs pakistan",
    "traffic": 200
   },
   {
-   "query": "jaden smith",
-   "traffic": 200
-  },
-  {
-   "query": "andi jackson",
+   "query": "new braunfels high school",
    "traffic": 500
   },
   {
-   "query": "lovb nebraska",
-   "traffic": 5000
-  },
-  {
-   "query": "kate middleton prince william arrival",
+   "query": "wsl",
    "traffic": 500
   },
   {
-   "query": "field yates mock draft",
-   "traffic": 200
+   "query": "connected vehicle security act 2026",
+   "traffic": 1000
   },
   {
-   "query": "al-fayha vs al-nassr",
-   "traffic": 5000
-  },
-  {
-   "query": "kathryn newton",
+   "query": "buffalo bills dell pettus signing",
    "traffic": 500
   },
   {
-   "query": "minnesota golden gophers football",
+   "query": "bears playoff tickets",
    "traffic": 200
   },
   {
-   "query": "psg vs mamelodi sundowns",
-   "traffic": 20000
+   "query": "camila morrone",
+   "traffic": 200
+  },
+  {
+   "query": "senator cramer",
+   "traffic": 200
+  },
+  {
+   "query": "south park",
+   "traffic": 2000
   }
  ]
 }

@@ -1,0 +1,553 @@
+{
+ "updated": "2026-12-17T18:27:39+00:00",
+ "data_through": "2026-12-16",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "James McConnell (footballer, born 2004)",
+   "change": 52026.9,
+   "week": 42925.4,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 126
+    },
+    {
+     "date": "2026-12-11",
+     "views": 112
+    },
+    {
+     "date": "2026-12-12",
+     "views": 250
+    },
+    {
+     "date": "2026-12-13",
+     "views": 115
+    },
+    {
+     "date": "2026-12-14",
+     "views": 91
+    },
+    {
+     "date": "2026-12-15",
+     "views": 104
+    },
+    {
+     "date": "2026-12-16",
+     "views": 54212
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/James_McConnell_%28footballer%2C_born_2004%29"
+    }
+   ]
+  },
+  {
+   "name": "South Park",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 4861
+    },
+    {
+     "date": "2026-12-11",
+     "views": 4538
+    },
+    {
+     "date": "2026-12-12",
+     "views": 4151
+    },
+    {
+     "date": "2026-12-13",
+     "views": 4238
+    },
+    {
+     "date": "2026-12-14",
+     "views": 4049
+    },
+    {
+     "date": "2026-12-15",
+     "views": 4043
+    },
+    {
+     "date": "2026-12-16",
+     "views": 4969
+    }
+   ],
+   "traffic": 2000,
+   "queries": [
+    "south park"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/South_Park"
+    },
+    {
+     "title": "\u2018South Park\u2019 Creators Troll Trump With A Super Intelligent Name Change",
+     "url": "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9"
+    },
+    {
+     "title": "\u2018South Park\u2019 Season 30 Sets 10 Episodes for 2027; Creators Drop \u2018South America\u2019 Title Change to \u2018Help Skydance\u2019s Push for $6 Billion in Post-Merger Savings\u2019",
+     "url": "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/"
+    },
+    {
+     "title": "'South Park' Lays Off 'America' to Help Skydance Save Money",
+     "url": "https://www.awn.com/news/south-park-lays-america-help-skydance-save-money"
+    }
+   ]
+  },
+  {
+   "name": "Magneto (film character)",
+   "change": 2745.8,
+   "week": 5269.9,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 911
+    },
+    {
+     "date": "2026-12-11",
+     "views": 818
+    },
+    {
+     "date": "2026-12-12",
+     "views": 921
+    },
+    {
+     "date": "2026-12-13",
+     "views": 1226
+    },
+    {
+     "date": "2026-12-14",
+     "views": 1605
+    },
+    {
+     "date": "2026-12-15",
+     "views": 1719
+    },
+    {
+     "date": "2026-12-16",
+     "views": 48920
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Magneto_%28film_character%29"
+    }
+   ]
+  },
+  {
+   "name": "Connected Vehicle Security Act",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 307
+    },
+    {
+     "date": "2026-12-11",
+     "views": 159
+    },
+    {
+     "date": "2026-12-12",
+     "views": 129
+    },
+    {
+     "date": "2026-12-13",
+     "views": 107
+    },
+    {
+     "date": "2026-12-14",
+     "views": 117
+    },
+    {
+     "date": "2026-12-15",
+     "views": 94
+    },
+    {
+     "date": "2026-12-16",
+     "views": 120
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "connected vehicle security act 2026"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act"
+    },
+    {
+     "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+     "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+    },
+    {
+     "title": "US House votes to approve Chinese car ban, sends to Trump",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"
+    },
+    {
+     "title": "US set to ban Chinese cars despite fears it will backfire",
+     "url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/"
+    }
+   ]
+  },
+  {
+   "name": "Trey Nyoni",
+   "change": 6056.8,
+   "week": 2134.1,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 1524
+    },
+    {
+     "date": "2026-12-11",
+     "views": 886
+    },
+    {
+     "date": "2026-12-12",
+     "views": 3789
+    },
+    {
+     "date": "2026-12-13",
+     "views": 919
+    },
+    {
+     "date": "2026-12-14",
+     "views": 685
+    },
+    {
+     "date": "2026-12-15",
+     "views": 553
+    },
+    {
+     "date": "2026-12-16",
+     "views": 34047
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Trey_Nyoni"
+    }
+   ]
+  },
+  {
+   "name": "savannah chrisley comments chase baby",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "savannah chrisley comments chase baby"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Savannah Chrisley addresses parents' silence following brother's baby news",
+     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/"
+    },
+    {
+     "title": "Chase Chrisley Is Basking In Newborn Bliss as He Shares Another Small Glimpse of His Baby",
+     "url": "https://people.com/chase-chrisley-shares-another-small-glimpse-at-his-newborn-baby-12385445"
+    },
+    {
+     "title": "Savannah Chrisley Defends Parents Todd, Julie as Brother Chase Shares Baby",
+     "url": "https://www.eonline.com/news/1438895/savannah-chrisley-defends-parents-todd-julie-as-brother-chase-shares-baby"
+    }
+   ]
+  },
+  {
+   "name": "Lady Bird (film)",
+   "change": 1789.9,
+   "week": 2337.4,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 1595
+    },
+    {
+     "date": "2026-12-11",
+     "views": 1754
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1650
+    },
+    {
+     "date": "2026-12-13",
+     "views": 1769
+    },
+    {
+     "date": "2026-12-14",
+     "views": 1614
+    },
+    {
+     "date": "2026-12-15",
+     "views": 2057
+    },
+    {
+     "date": "2026-12-16",
+     "views": 38876
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Lady_Bird_%28film%29"
+    }
+   ]
+  },
+  {
+   "name": "New Braunfels High School",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 17
+    },
+    {
+     "date": "2026-12-11",
+     "views": 12
+    },
+    {
+     "date": "2026-12-12",
+     "views": 21
+    },
+    {
+     "date": "2026-12-13",
+     "views": 11
+    },
+    {
+     "date": "2026-12-14",
+     "views": 17
+    },
+    {
+     "date": "2026-12-15",
+     "views": 13
+    },
+    {
+     "date": "2026-12-16",
+     "views": 5
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "new braunfels high school"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/New_Braunfels_High_School"
+    },
+    {
+     "title": "New Braunfels High School placed on \u2018hold\u2019 protocol over reported threat, district says",
+     "url": "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/"
+    },
+    {
+     "title": "New Braunfels High School students evacuated by bus under police escort after threat",
+     "url": "https://cbsaustin.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff"
+    },
+    {
+     "title": "New Braunfels police say student report of overheard conversation prompted LCHS lockdown",
+     "url": "https://herald-zeitung.com/news/new-braunfels-police-say-student-report-of-overheard-conversation-prompted-lchs-lockdown/article_34396559-d8f7-4b88-8ee6-98f838761ffb.html"
+    }
+   ]
+  },
+  {
+   "name": "Avengers: Doomsday",
+   "change": 151.9,
+   "week": 1237.5,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 112083
+    },
+    {
+     "date": "2026-12-11",
+     "views": 116995
+    },
+    {
+     "date": "2026-12-12",
+     "views": 115046
+    },
+    {
+     "date": "2026-12-13",
+     "views": 134678
+    },
+    {
+     "date": "2026-12-14",
+     "views": 193043
+    },
+    {
+     "date": "2026-12-15",
+     "views": 595017
+    },
+    {
+     "date": "2026-12-16",
+     "views": 1499071
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+    }
+   ]
+  },
+  {
+   "name": "WSL",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "views": 14
+    },
+    {
+     "date": "2026-12-11",
+     "views": 27
+    },
+    {
+     "date": "2026-12-12",
+     "views": 28
+    },
+    {
+     "date": "2026-12-13",
+     "views": 23
+    },
+    {
+     "date": "2026-12-14",
+     "views": 24
+    },
+    {
+     "date": "2026-12-15",
+     "views": 18
+    },
+    {
+     "date": "2026-12-16",
+     "views": 24
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "wsl"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/WSL"
+    },
+    {
+     "title": "The World Surf League\u2019s New Format Has Produced Exactly What Everyone Wanted",
+     "url": "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/"
+    },
+    {
+     "title": "Massive Swell Sets Stage for Pipe Masters Showdown",
+     "url": "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html"
+    },
+    {
+     "title": "Carissa Moore advances to Lexus Pipe Masters final on Oahu\u2019s North Shore",
+     "url": "https://www.hawaiinewsnow.com/2026/12/16/carissa-moore-advances-lexus-pipe-masters-final-oahus-north-shore/"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "savannah chrisley comments chase baby",
+   "traffic": 1000
+  },
+  {
+   "query": "west indies vs pakistan",
+   "traffic": 200
+  },
+  {
+   "query": "new braunfels high school",
+   "traffic": 500
+  },
+  {
+   "query": "wsl",
+   "traffic": 500
+  },
+  {
+   "query": "connected vehicle security act 2026",
+   "traffic": 1000
+  },
+  {
+   "query": "buffalo bills dell pettus signing",
+   "traffic": 500
+  },
+  {
+   "query": "bears playoff tickets",
+   "traffic": 200
+  },
+  {
+   "query": "camila morrone",
+   "traffic": 200
+  },
+  {
+   "query": "senator cramer",
+   "traffic": 200
+  },
+  {
+   "query": "south park",
+   "traffic": 2000
+  }
+ ]
+}
