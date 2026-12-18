@@ -1,0 +1,485 @@
+{
+ "updated": "2026-12-18T18:08:56+00:00",
+ "data_through": "2026-12-17",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Survivor 51",
+   "change": 960.5,
+   "week": 634.7,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "views": 12609
+    },
+    {
+     "date": "2026-12-12",
+     "views": 7763
+    },
+    {
+     "date": "2026-12-13",
+     "views": 6441
+    },
+    {
+     "date": "2026-12-14",
+     "views": 6392
+    },
+    {
+     "date": "2026-12-15",
+     "views": 6333
+    },
+    {
+     "date": "2026-12-16",
+     "views": 8735
+    },
+    {
+     "date": "2026-12-17",
+     "views": 92633
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Survivor_51"
+    }
+   ]
+  },
+  {
+   "name": "William, Prince of Wales",
+   "change": 5.7,
+   "week": -13.7,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "views": 6532
+    },
+    {
+     "date": "2026-12-12",
+     "views": 7058
+    },
+    {
+     "date": "2026-12-13",
+     "views": 5752
+    },
+    {
+     "date": "2026-12-14",
+     "views": 5472
+    },
+    {
+     "date": "2026-12-15",
+     "views": 5149
+    },
+    {
+     "date": "2026-12-16",
+     "views": 5336
+    },
+    {
+     "date": "2026-12-17",
+     "views": 5638
+    }
+   ],
+   "traffic": 5000,
+   "queries": [
+    "prince william"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/William%2C_Prince_of_Wales"
+    },
+    {
+     "title": "See Photos of All of the Royals at King Charles\u2019s 2026 Christmas Lunch",
+     "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/"
+    },
+    {
+     "title": "Harry and Meghan Didn\u2019t Attend Christmas Lunch With King Charles at Buckingham Palace",
+     "url": "https://www.vanityfair.com/story/harry-meghan-king-charles-christmas-dinner"
+    },
+    {
+     "title": "Meghan Markle and Prince Harry Bring Archie and Lilibet to West End Show as Royals Gather 2 Miles Away",
+     "url": "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301"
+    }
+   ]
+  },
+  {
+   "name": "Harvest now, decrypt later",
+   "change": 27174.0,
+   "week": 26323.7,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "views": 417
+    },
+    {
+     "date": "2026-12-12",
+     "views": 268
+    },
+    {
+     "date": "2026-12-13",
+     "views": 322
+    },
+    {
+     "date": "2026-12-14",
+     "views": 399
+    },
+    {
+     "date": "2026-12-15",
+     "views": 335
+    },
+    {
+     "date": "2026-12-16",
+     "views": 404
+    },
+    {
+     "date": "2026-12-17",
+     "views": 110187
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
+    }
+   ]
+  },
+  {
+   "name": "blackhawks vs senators",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 5000,
+   "queries": [
+    "blackhawks vs senators"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Tim St\u00fctzle is the toast of Germany, Ottawa and the NHL: \u2018He can really do it all\u2019",
+     "url": "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/"
+    },
+    {
+     "title": "Line Combinations: Senators And Blackhawks Align Their Chess Pieces For Battle In Germany",
+     "url": "https://sports.yahoo.com/nhl/articles/line-combinations-senators-blackhawks-align-170127670.html"
+    },
+    {
+     "title": "Bettman, Walsh of NHLPA, praise Dusseldorf\u2019s hosting of Global Series",
+     "url": "https://www.nhl.com/news/gary-bettman-marty-walsh-praise-dusseldorf-as-nhl-global-series-host"
+    }
+   ]
+  },
+  {
+   "name": "Mohamed Simakan",
+   "change": 6116.2,
+   "week": 36570.5,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "views": 129
+    },
+    {
+     "date": "2026-12-12",
+     "views": 271
+    },
+    {
+     "date": "2026-12-13",
+     "views": 298
+    },
+    {
+     "date": "2026-12-14",
+     "views": 183
+    },
+    {
+     "date": "2026-12-15",
+     "views": 183
+    },
+    {
+     "date": "2026-12-16",
+     "views": 761
+    },
+    {
+     "date": "2026-12-17",
+     "views": 47305
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Mohamed_Simakan"
+    }
+   ]
+  },
+  {
+   "name": "Frosinone",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "views": 699
+    },
+    {
+     "date": "2026-12-12",
+     "views": 376
+    },
+    {
+     "date": "2026-12-13",
+     "views": 472
+    },
+    {
+     "date": "2026-12-14",
+     "views": 402
+    },
+    {
+     "date": "2026-12-15",
+     "views": 333
+    },
+    {
+     "date": "2026-12-16",
+     "views": 230
+    },
+    {
+     "date": "2026-12-17",
+     "views": 312
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "frosinone - lazio"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Frosinone"
+    },
+    {
+     "title": "LIVE Frosinone-Lazio 0-0: ci Cal\u00f2 prova il destro, attento Mandas",
+     "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/frosinone-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml"
+    },
+    {
+     "title": "Perch\u00e9 Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
+     "url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521"
+    },
+    {
+     "title": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html"
+    }
+   ]
+  },
+  {
+   "name": "Howard Lutnick",
+   "change": 1000.3,
+   "week": 2771.7,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "views": 5349
+    },
+    {
+     "date": "2026-12-12",
+     "views": 6997
+    },
+    {
+     "date": "2026-12-13",
+     "views": 5733
+    },
+    {
+     "date": "2026-12-14",
+     "views": 5601
+    },
+    {
+     "date": "2026-12-15",
+     "views": 5424
+    },
+    {
+     "date": "2026-12-16",
+     "views": 13960
+    },
+    {
+     "date": "2026-12-17",
+     "views": 153606
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+    }
+   ]
+  },
+  {
+   "name": "playstation plus",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "playstation plus"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
+     "url": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/"
+    },
+    {
+     "title": "PlayStation Plus Officially Adds 10/10 Space RPG Masterpiece for Free",
+     "url": "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/"
+    },
+    {
+     "title": "'We Can't Wait to Show You What's Coming to PS Plus in 2027': Sony Hypes Big Year for PS5 Subscribers",
+     "url": "https://www.pushsquare.com/news/2026/12/we-cant-wait-to-show-you-whats-coming-to-ps-plus-in-2027-sony-hypes-big-year-for-ps5-subscribers"
+    }
+   ]
+  },
+  {
+   "name": "House of Lords",
+   "change": 3620.2,
+   "week": 3268.7,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "views": 1736
+    },
+    {
+     "date": "2026-12-12",
+     "views": 1491
+    },
+    {
+     "date": "2026-12-13",
+     "views": 1581
+    },
+    {
+     "date": "2026-12-14",
+     "views": 1644
+    },
+    {
+     "date": "2026-12-15",
+     "views": 1684
+    },
+    {
+     "date": "2026-12-16",
+     "views": 1572
+    },
+    {
+     "date": "2026-12-17",
+     "views": 58481
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/House_of_Lords"
+    }
+   ]
+  },
+  {
+   "name": "c\u00e1rtel de jalisco nueva generaci\u00f3n",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 500,
+   "queries": [
+    "c\u00e1rtel de jalisco nueva generaci\u00f3n"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "EEUU desarticula red de lavado y tr\u00e1fico de drogas encabezada por mexicano",
+     "url": "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/"
+    },
+    {
+     "title": "Decomisan 116 kilos de coca\u00edna a C\u00e1rtel Jalisco Nueva Generaci\u00f3n",
+     "url": "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/"
+    },
+    {
+     "title": "As\u00ed operaba la red de tr\u00e1fico de coca\u00edna y fentanilo liderada por un mexicano en EEUU",
+     "url": "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "prince william",
+   "traffic": 5000
+  },
+  {
+   "query": "pat murphy",
+   "traffic": 200
+  },
+  {
+   "query": "blackhawks vs senators",
+   "traffic": 5000
+  },
+  {
+   "query": "c\u00e1rtel de jalisco nueva generaci\u00f3n",
+   "traffic": 500
+  },
+  {
+   "query": "playstation plus",
+   "traffic": 1000
+  },
+  {
+   "query": "sinkhole brooklyn",
+   "traffic": 200
+  },
+  {
+   "query": "uic basketball",
+   "traffic": 200
+  },
+  {
+   "query": "security clearance scheme",
+   "traffic": 50000
+  },
+  {
+   "query": "frosinone - lazio",
+   "traffic": 1000
+  },
+  {
+   "query": "ming tsai",
+   "traffic": 200
+  }
+ ]
+}

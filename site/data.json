@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-17T18:27:39+00:00",
- "data_through": "2026-12-16",
+ "updated": "2026-12-18T18:08:56+00:00",
+ "data_through": "2026-12-17",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "James McConnell (footballer, born 2004)",
-   "change": 52026.9,
-   "week": 42925.4,
+   "name": "Survivor 51",
+   "change": 960.5,
+   "week": 634.7,
    "history": [
     {
-     "date": "2026-12-10",
-     "views": 126
-    },
-    {
      "date": "2026-12-11",
-     "views": 112
+     "views": 12609
     },
     {
      "date": "2026-12-12",
-     "views": 250
+     "views": 7763
     },
     {
      "date": "2026-12-13",
-     "views": 115
+     "views": 6441
     },
     {
      "date": "2026-12-14",
-     "views": 91
+     "views": 6392
     },
     {
      "date": "2026-12-15",
-     "views": 104
+     "views": 6333
     },
     {
      "date": "2026-12-16",
-     "views": 54212
+     "views": 8735
+    },
+    {
+     "date": "2026-12-17",
+     "views": 92633
     }
    ],
    "traffic": null,
@@ -48,47 +48,47 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/James_McConnell_%28footballer%2C_born_2004%29"
+     "url": "https://en.wikipedia.org/wiki/Survivor_51"
     }
    ]
   },
   {
-   "name": "South Park",
-   "change": null,
-   "week": null,
+   "name": "William, Prince of Wales",
+   "change": 5.7,
+   "week": -13.7,
    "history": [
     {
-     "date": "2026-12-10",
-     "views": 4861
-    },
-    {
      "date": "2026-12-11",
-     "views": 4538
+     "views": 6532
     },
     {
      "date": "2026-12-12",
-     "views": 4151
+     "views": 7058
     },
     {
      "date": "2026-12-13",
-     "views": 4238
+     "views": 5752
     },
     {
      "date": "2026-12-14",
-     "views": 4049
+     "views": 5472
     },
     {
      "date": "2026-12-15",
-     "views": 4043
+     "views": 5149
     },
     {
      "date": "2026-12-16",
-     "views": 4969
+     "views": 5336
+    },
+    {
+     "date": "2026-12-17",
+     "views": 5638
     }
    ],
-   "traffic": 2000,
+   "traffic": 5000,
    "queries": [
-    "south park"
+    "prince william"
    ],
    "sources": [
     "Wikipedia page views",
@@ -97,54 +97,54 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/South_Park"
+     "url": "https://en.wikipedia.org/wiki/William%2C_Prince_of_Wales"
     },
     {
-     "title": "\u2018South Park\u2019 Creators Troll Trump With A Super Intelligent Name Change",
-     "url": "https://www.huffpost.com/entry/south-park-creators-troll-trump-with-a-superintelligent-name-change_n_6b23c0a1e4b0f4f0202dd7f9"
+     "title": "See Photos of All of the Royals at King Charles\u2019s 2026 Christmas Lunch",
+     "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/"
     },
     {
-     "title": "\u2018South Park\u2019 Season 30 Sets 10 Episodes for 2027; Creators Drop \u2018South America\u2019 Title Change to \u2018Help Skydance\u2019s Push for $6 Billion in Post-Merger Savings\u2019",
-     "url": "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/"
+     "title": "Harry and Meghan Didn\u2019t Attend Christmas Lunch With King Charles at Buckingham Palace",
+     "url": "https://www.vanityfair.com/story/harry-meghan-king-charles-christmas-dinner"
     },
     {
-     "title": "'South Park' Lays Off 'America' to Help Skydance Save Money",
-     "url": "https://www.awn.com/news/south-park-lays-america-help-skydance-save-money"
+     "title": "Meghan Markle and Prince Harry Bring Archie and Lilibet to West End Show as Royals Gather 2 Miles Away",
+     "url": "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301"
     }
    ]
   },
   {
-   "name": "Magneto (film character)",
-   "change": 2745.8,
-   "week": 5269.9,
+   "name": "Harvest now, decrypt later",
+   "change": 27174.0,
+   "week": 26323.7,
    "history": [
     {
-     "date": "2026-12-10",
-     "views": 911
-    },
-    {
      "date": "2026-12-11",
-     "views": 818
+     "views": 417
     },
     {
      "date": "2026-12-12",
-     "views": 921
+     "views": 268
     },
     {
      "date": "2026-12-13",
-     "views": 1226
+     "views": 322
     },
     {
      "date": "2026-12-14",
-     "views": 1605
+     "views": 399
     },
     {
      "date": "2026-12-15",
-     "views": 1719
+     "views": 335
     },
     {
      "date": "2026-12-16",
-     "views": 48920
+     "views": 404
+    },
+    {
+     "date": "2026-12-17",
+     "views": 110187
     }
    ],
    "traffic": null,
@@ -155,47 +155,120 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Magneto_%28film_character%29"
+     "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
     }
    ]
   },
   {
-   "name": "Connected Vehicle Security Act",
+   "name": "blackhawks vs senators",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 5000,
+   "queries": [
+    "blackhawks vs senators"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Tim St\u00fctzle is the toast of Germany, Ottawa and the NHL: \u2018He can really do it all\u2019",
+     "url": "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/"
+    },
+    {
+     "title": "Line Combinations: Senators And Blackhawks Align Their Chess Pieces For Battle In Germany",
+     "url": "https://sports.yahoo.com/nhl/articles/line-combinations-senators-blackhawks-align-170127670.html"
+    },
+    {
+     "title": "Bettman, Walsh of NHLPA, praise Dusseldorf\u2019s hosting of Global Series",
+     "url": "https://www.nhl.com/news/gary-bettman-marty-walsh-praise-dusseldorf-as-nhl-global-series-host"
+    }
+   ]
+  },
+  {
+   "name": "Mohamed Simakan",
+   "change": 6116.2,
+   "week": 36570.5,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "views": 129
+    },
+    {
+     "date": "2026-12-12",
+     "views": 271
+    },
+    {
+     "date": "2026-12-13",
+     "views": 298
+    },
+    {
+     "date": "2026-12-14",
+     "views": 183
+    },
+    {
+     "date": "2026-12-15",
+     "views": 183
+    },
+    {
+     "date": "2026-12-16",
+     "views": 761
+    },
+    {
+     "date": "2026-12-17",
+     "views": 47305
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Mohamed_Simakan"
+    }
+   ]
+  },
+  {
+   "name": "Frosinone",
    "change": null,
    "week": null,
    "history": [
     {
-     "date": "2026-12-10",
-     "views": 307
-    },
-    {
      "date": "2026-12-11",
-     "views": 159
+     "views": 699
     },
     {
      "date": "2026-12-12",
-     "views": 129
+     "views": 376
     },
     {
      "date": "2026-12-13",
-     "views": 107
+     "views": 472
     },
     {
      "date": "2026-12-14",
-     "views": 117
+     "views": 402
     },
     {
      "date": "2026-12-15",
-     "views": 94
+     "views": 333
     },
     {
      "date": "2026-12-16",
-     "views": 120
+     "views": 230
+    },
+    {
+     "date": "2026-12-17",
+     "views": 312
     }
    ],
    "traffic": 1000,
    "queries": [
-    "connected vehicle security act 2026"
+    "frosinone - lazio"
    ],
    "sources": [
     "Wikipedia page views",
@@ -204,54 +277,54 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act"
+     "url": "https://en.wikipedia.org/wiki/Frosinone"
     },
     {
-     "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-     "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+     "title": "LIVE Frosinone-Lazio 0-0: ci Cal\u00f2 prova il destro, attento Mandas",
+     "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/frosinone-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml"
     },
     {
-     "title": "US House votes to approve Chinese car ban, sends to Trump",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump"
+     "title": "Perch\u00e9 Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
+     "url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521"
     },
     {
-     "title": "US set to ban Chinese cars despite fears it will backfire",
-     "url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/"
+     "title": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html"
     }
    ]
   },
   {
-   "name": "Trey Nyoni",
-   "change": 6056.8,
-   "week": 2134.1,
+   "name": "Howard Lutnick",
+   "change": 1000.3,
+   "week": 2771.7,
    "history": [
     {
-     "date": "2026-12-10",
-     "views": 1524
-    },
-    {
      "date": "2026-12-11",
-     "views": 886
+     "views": 5349
     },
     {
      "date": "2026-12-12",
-     "views": 3789
+     "views": 6997
     },
     {
      "date": "2026-12-13",
-     "views": 919
+     "views": 5733
     },
     {
      "date": "2026-12-14",
-     "views": 685
+     "views": 5601
     },
     {
      "date": "2026-12-15",
-     "views": 553
+     "views": 5424
     },
     {
      "date": "2026-12-16",
-     "views": 34047
+     "views": 13960
+    },
+    {
+     "date": "2026-12-17",
+     "views": 153606
     }
    ],
    "traffic": null,
@@ -262,69 +335,69 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Trey_Nyoni"
+     "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
     }
    ]
   },
   {
-   "name": "savannah chrisley comments chase baby",
+   "name": "playstation plus",
    "change": null,
    "week": null,
    "history": [],
    "traffic": 1000,
    "queries": [
-    "savannah chrisley comments chase baby"
+    "playstation plus"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Savannah Chrisley addresses parents' silence following brother's baby news",
-     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/"
+     "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
+     "url": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/"
     },
     {
-     "title": "Chase Chrisley Is Basking In Newborn Bliss as He Shares Another Small Glimpse of His Baby",
-     "url": "https://people.com/chase-chrisley-shares-another-small-glimpse-at-his-newborn-baby-12385445"
+     "title": "PlayStation Plus Officially Adds 10/10 Space RPG Masterpiece for Free",
+     "url": "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/"
     },
     {
-     "title": "Savannah Chrisley Defends Parents Todd, Julie as Brother Chase Shares Baby",
-     "url": "https://www.eonline.com/news/1438895/savannah-chrisley-defends-parents-todd-julie-as-brother-chase-shares-baby"
+     "title": "'We Can't Wait to Show You What's Coming to PS Plus in 2027': Sony Hypes Big Year for PS5 Subscribers",
+     "url": "https://www.pushsquare.com/news/2026/12/we-cant-wait-to-show-you-whats-coming-to-ps-plus-in-2027-sony-hypes-big-year-for-ps5-subscribers"
     }
    ]
   },
   {
-   "name": "Lady Bird (film)",
-   "change": 1789.9,
-   "week": 2337.4,
+   "name": "House of Lords",
+   "change": 3620.2,
+   "week": 3268.7,
    "history": [
     {
-     "date": "2026-12-10",
-     "views": 1595
-    },
-    {
      "date": "2026-12-11",
-     "views": 1754
+     "views": 1736
     },
     {
      "date": "2026-12-12",
-     "views": 1650
+     "views": 1491
     },
     {
      "date": "2026-12-13",
-     "views": 1769
+     "views": 1581
     },
     {
      "date": "2026-12-14",
-     "views": 1614
+     "views": 1644
     },
     {
      "date": "2026-12-15",
-     "views": 2057
+     "views": 1684
     },
     {
      "date": "2026-12-16",
-     "views": 38876
+     "views": 1572
+    },
+    {
+     "date": "2026-12-17",
+     "views": 58481
     }
    ],
    "traffic": null,
@@ -335,219 +408,78 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Lady_Bird_%28film%29"
+     "url": "https://en.wikipedia.org/wiki/House_of_Lords"
     }
    ]
   },
   {
-   "name": "New Braunfels High School",
+   "name": "c\u00e1rtel de jalisco nueva generaci\u00f3n",
    "change": null,
    "week": null,
-   "history": [
-    {
-     "date": "2026-12-10",
-     "views": 17
-    },
-    {
-     "date": "2026-12-11",
-     "views": 12
-    },
-    {
-     "date": "2026-12-12",
-     "views": 21
-    },
-    {
-     "date": "2026-12-13",
-     "views": 11
-    },
-    {
-     "date": "2026-12-14",
-     "views": 17
-    },
-    {
-     "date": "2026-12-15",
-     "views": 13
-    },
-    {
-     "date": "2026-12-16",
-     "views": 5
-    }
-   ],
+   "history": [],
    "traffic": 500,
    "queries": [
-    "new braunfels high school"
+    "c\u00e1rtel de jalisco nueva generaci\u00f3n"
    ],
    "sources": [
-    "Wikipedia page views",
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/New_Braunfels_High_School"
+     "title": "EEUU desarticula red de lavado y tr\u00e1fico de drogas encabezada por mexicano",
+     "url": "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/"
     },
     {
-     "title": "New Braunfels High School placed on \u2018hold\u2019 protocol over reported threat, district says",
-     "url": "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/"
+     "title": "Decomisan 116 kilos de coca\u00edna a C\u00e1rtel Jalisco Nueva Generaci\u00f3n",
+     "url": "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/"
     },
     {
-     "title": "New Braunfels High School students evacuated by bus under police escort after threat",
-     "url": "https://cbsaustin.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff"
-    },
-    {
-     "title": "New Braunfels police say student report of overheard conversation prompted LCHS lockdown",
-     "url": "https://herald-zeitung.com/news/new-braunfels-police-say-student-report-of-overheard-conversation-prompted-lchs-lockdown/article_34396559-d8f7-4b88-8ee6-98f838761ffb.html"
-    }
-   ]
-  },
-  {
-   "name": "Avengers: Doomsday",
-   "change": 151.9,
-   "week": 1237.5,
-   "history": [
-    {
-     "date": "2026-12-10",
-     "views": 112083
-    },
-    {
-     "date": "2026-12-11",
-     "views": 116995
-    },
-    {
-     "date": "2026-12-12",
-     "views": 115046
-    },
-    {
-     "date": "2026-12-13",
-     "views": 134678
-    },
-    {
-     "date": "2026-12-14",
-     "views": 193043
-    },
-    {
-     "date": "2026-12-15",
-     "views": 595017
-    },
-    {
-     "date": "2026-12-16",
-     "views": 1499071
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    }
-   ]
-  },
-  {
-   "name": "WSL",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-10",
-     "views": 14
-    },
-    {
-     "date": "2026-12-11",
-     "views": 27
-    },
-    {
-     "date": "2026-12-12",
-     "views": 28
-    },
-    {
-     "date": "2026-12-13",
-     "views": 23
-    },
-    {
-     "date": "2026-12-14",
-     "views": 24
-    },
-    {
-     "date": "2026-12-15",
-     "views": 18
-    },
-    {
-     "date": "2026-12-16",
-     "views": 24
-    }
-   ],
-   "traffic": 500,
-   "queries": [
-    "wsl"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/WSL"
-    },
-    {
-     "title": "The World Surf League\u2019s New Format Has Produced Exactly What Everyone Wanted",
-     "url": "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/"
-    },
-    {
-     "title": "Massive Swell Sets Stage for Pipe Masters Showdown",
-     "url": "https://www.picketfencemedia.com/sanclementetimes/sc-surf/massive-swell-sets-stage-for-pipe-masters-showdown/article_e3e2b080-5c62-4e9e-8831-401a3b42685e.html"
-    },
-    {
-     "title": "Carissa Moore advances to Lexus Pipe Masters final on Oahu\u2019s North Shore",
-     "url": "https://www.hawaiinewsnow.com/2026/12/16/carissa-moore-advances-lexus-pipe-masters-final-oahus-north-shore/"
+     "title": "As\u00ed operaba la red de tr\u00e1fico de coca\u00edna y fentanilo liderada por un mexicano en EEUU",
+     "url": "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "savannah chrisley comments chase baby",
+   "query": "prince william",
+   "traffic": 5000
+  },
+  {
+   "query": "pat murphy",
+   "traffic": 200
+  },
+  {
+   "query": "blackhawks vs senators",
+   "traffic": 5000
+  },
+  {
+   "query": "c\u00e1rtel de jalisco nueva generaci\u00f3n",
+   "traffic": 500
+  },
+  {
+   "query": "playstation plus",
    "traffic": 1000
   },
   {
-   "query": "west indies vs pakistan",
+   "query": "sinkhole brooklyn",
    "traffic": 200
   },
   {
-   "query": "new braunfels high school",
-   "traffic": 500
+   "query": "uic basketball",
+   "traffic": 200
   },
   {
-   "query": "wsl",
-   "traffic": 500
+   "query": "security clearance scheme",
+   "traffic": 50000
   },
   {
-   "query": "connected vehicle security act 2026",
+   "query": "frosinone - lazio",
    "traffic": 1000
   },
   {
-   "query": "buffalo bills dell pettus signing",
-   "traffic": 500
-  },
-  {
-   "query": "bears playoff tickets",
+   "query": "ming tsai",
    "traffic": 200
-  },
-  {
-   "query": "camila morrone",
-   "traffic": 200
-  },
-  {
-   "query": "senator cramer",
-   "traffic": 200
-  },
-  {
-   "query": "south park",
-   "traffic": 2000
   }
  ]
 }
