@@ -1,0 +1,485 @@
+{
+ "updated": "2026-12-19T17:39:37+00:00",
+ "data_through": "2026-12-18",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Lucille Ball",
+   "change": 855.3,
+   "week": 1081.8,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "views": 4458
+    },
+    {
+     "date": "2026-12-13",
+     "views": 4898
+    },
+    {
+     "date": "2026-12-14",
+     "views": 4424
+    },
+    {
+     "date": "2026-12-15",
+     "views": 3607
+    },
+    {
+     "date": "2026-12-16",
+     "views": 4511
+    },
+    {
+     "date": "2026-12-17",
+     "views": 5515
+    },
+    {
+     "date": "2026-12-18",
+     "views": 52684
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Lucille_Ball"
+    }
+   ]
+  },
+  {
+   "name": "posiciones de manchester city contra hull city",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
+   "queries": [
+    "posiciones de manchester city contra hull city"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "\u00a1EN VIVO! Manchester City enfrenta a Hull City en la Premier League",
+     "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17657315/manchester-city-vs-hull-city-premier-league-equipo-fecha-hora-y-tv-en-vivo"
+    },
+    {
+     "title": "Manchester City ante el objetivo de descontarle puntos al l\u00edder Arsenal",
+     "url": "https://www.eldia.com/deportes/manchester-city-ante-el-objetivo-de-descontarle-puntos-al-lider-arsenal-deportes_1797662524"
+    },
+    {
+     "title": "D\u00f3nde y c\u00f3mo ver en vivo y gratis Manchester City vs. Hull City hoy: TV y streaming online del partido de la Premier League 2026",
+     "url": "https://www.sportingnews.com/es/futbol/news/donde-como-ver-en-vivo-gratis-manchester-city-hull-premier-league-2026/f8dc018ca1e20479211942e5"
+    }
+   ]
+  },
+  {
+   "name": "Genevi\u00e8ve Bujold",
+   "change": 11451.7,
+   "week": 5137.8,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "views": 891
+    },
+    {
+     "date": "2026-12-13",
+     "views": 695
+    },
+    {
+     "date": "2026-12-14",
+     "views": 626
+    },
+    {
+     "date": "2026-12-15",
+     "views": 431
+    },
+    {
+     "date": "2026-12-16",
+     "views": 381
+    },
+    {
+     "date": "2026-12-17",
+     "views": 404
+    },
+    {
+     "date": "2026-12-18",
+     "views": 46669
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Genevi%C3%A8ve_Bujold"
+    }
+   ]
+  },
+  {
+   "name": "AC Milan",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "views": 2746
+    },
+    {
+     "date": "2026-12-13",
+     "views": 3819
+    },
+    {
+     "date": "2026-12-14",
+     "views": 3312
+    },
+    {
+     "date": "2026-12-15",
+     "views": 2808
+    },
+    {
+     "date": "2026-12-16",
+     "views": 4050
+    },
+    {
+     "date": "2026-12-17",
+     "views": 2855
+    },
+    {
+     "date": "2026-12-18",
+     "views": 2777
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "ac milan"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/AC_Milan"
+    },
+    {
+     "title": "Preview: AC Milan vs Como - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-como-prediction-team-news-lineups_611313.html"
+    },
+    {
+     "title": "THE 44TH STEP",
+     "url": "https://sports.yahoo.com/soccer/articles/44th-step-110000950.html"
+    },
+    {
+     "title": "GdS: \u2018Battle of revolutions\u2019 \u2013 Amorim and Fabregas ready for exciting Milan-Como",
+     "url": "https://sempremilan.com/battle-revolutions-amorim-fabregas-milan-como"
+    }
+   ]
+  },
+  {
+   "name": "Desi Arnaz",
+   "change": 1344.0,
+   "week": 1901.1,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "views": 1980
+    },
+    {
+     "date": "2026-12-13",
+     "views": 2290
+    },
+    {
+     "date": "2026-12-14",
+     "views": 2062
+    },
+    {
+     "date": "2026-12-15",
+     "views": 1847
+    },
+    {
+     "date": "2026-12-16",
+     "views": 2174
+    },
+    {
+     "date": "2026-12-17",
+     "views": 2744
+    },
+    {
+     "date": "2026-12-18",
+     "views": 39622
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Desi_Arnaz"
+    }
+   ]
+  },
+  {
+   "name": "wrexham a.f.c. vs qpr standings",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "wrexham a.f.c. vs qpr standings"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Ukraine turns its long-range strikes on Russia's missile factories",
+     "url": "https://www.yahoo.com/news/world/articles/ukraine-turns-long-range-strikes-160620403.html"
+    },
+    {
+     "title": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
+     "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/"
+    },
+    {
+     "title": "Ukrainian Drone Strike Halts Plant for Four Months\u2014Disrupting 250 Iskander-M and All Yars Orders",
+     "url": "https://united24media.com/war-in-ukraine/ukrainian-drone-strike-halts-plant-for-four-months-disrupting-250-iskander-m-and-all-yars-orders-25353"
+    }
+   ]
+  },
+  {
+   "name": "Luigi Mangione",
+   "change": 2195.0,
+   "week": 1541.0,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "views": 7064
+    },
+    {
+     "date": "2026-12-13",
+     "views": 7908
+    },
+    {
+     "date": "2026-12-14",
+     "views": 9672
+    },
+    {
+     "date": "2026-12-15",
+     "views": 6247
+    },
+    {
+     "date": "2026-12-16",
+     "views": 4661
+    },
+    {
+     "date": "2026-12-17",
+     "views": 5051
+    },
+    {
+     "date": "2026-12-18",
+     "views": 115920
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Luigi_Mangione"
+    }
+   ]
+  },
+  {
+   "name": "Faizon Brandon",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "views": 65
+    },
+    {
+     "date": "2026-12-13",
+     "views": 58
+    },
+    {
+     "date": "2026-12-14",
+     "views": 44
+    },
+    {
+     "date": "2026-12-15",
+     "views": 69
+    },
+    {
+     "date": "2026-12-16",
+     "views": 58
+    },
+    {
+     "date": "2026-12-17",
+     "views": 75
+    },
+    {
+     "date": "2026-12-18",
+     "views": 82
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "faizon brandon"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Faizon_Brandon"
+    },
+    {
+     "title": "What's next for Vols QB Faizon Brandon after season-ending knee injury",
+     "url": "https://247sports.com/college/tennessee/article/tennessee-football-whats-next-for-vols-freshman-qb-after-season-ending-knee-injury-294540317/"
+    },
+    {
+     "title": "Faizon Brandon Injury: Will Volunteers QB Return to Tennessee Next Season?",
+     "url": "https://athlonsports.com/college-football/faizon-brandon-injury-will-volunteers-qb-return-to-tennessee-next-season"
+    },
+    {
+     "title": "Tennessee assistant coach makes it clear how the Vols feel about QB Faizon Brandon moving forward",
+     "url": "https://sports.yahoo.com/college-football/articles/tennessee-assistant-coach-makes-clear-163002673.html"
+    }
+   ]
+  },
+  {
+   "name": "Nick Cannon",
+   "change": 394.2,
+   "week": 103.4,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "views": 18719
+    },
+    {
+     "date": "2026-12-13",
+     "views": 16080
+    },
+    {
+     "date": "2026-12-14",
+     "views": 10902
+    },
+    {
+     "date": "2026-12-15",
+     "views": 9383
+    },
+    {
+     "date": "2026-12-16",
+     "views": 10589
+    },
+    {
+     "date": "2026-12-17",
+     "views": 7703
+    },
+    {
+     "date": "2026-12-18",
+     "views": 38067
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
+    }
+   ]
+  },
+  {
+   "name": "very high covid wastewater states",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 500,
+   "queries": [
+    "very high covid wastewater states"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "New COVID Map Shows States With \u2018Very High\u2019 Levels As Perijove Spreads",
+     "url": "https://www.newsweek.com/covid-map-states-very-high-levels-perijove-12842385"
+    },
+    {
+     "title": "Perijove COVID-19 Variant Spreads as Wastewater Activity Runs High",
+     "url": "https://www.ajmc.com/view/perijove-covid-19-variant-spreads-as-wastewater-activity-runs-high"
+    },
+    {
+     "title": "COVID is rising again. Why aren\u2019t more Americans getting seriously sick?",
+     "url": "https://www.cleveland.com/news/2026/12/covid-is-rising-again-why-arent-more-americans-getting-seriously-sick.html"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "faizon brandon",
+   "traffic": 500
+  },
+  {
+   "query": "very high covid wastewater states",
+   "traffic": 500
+  },
+  {
+   "query": "cortland football",
+   "traffic": 200
+  },
+  {
+   "query": "posiciones de manchester city contra hull city",
+   "traffic": 2000
+  },
+  {
+   "query": "wrexham a.f.c. vs qpr standings",
+   "traffic": 1000
+  },
+  {
+   "query": "ac milan",
+   "traffic": 1000
+  },
+  {
+   "query": "jim knowles",
+   "traffic": 200
+  },
+  {
+   "query": "costco tariff refunds lower prices",
+   "traffic": 200
+  },
+  {
+   "query": "iowa dolly parton",
+   "traffic": 200
+  },
+  {
+   "query": "lj phillips jr",
+   "traffic": 200
+  }
+ ]
+}

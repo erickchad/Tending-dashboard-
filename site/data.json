@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-18T18:08:56+00:00",
- "data_through": "2026-12-17",
+ "updated": "2026-12-19T17:39:37+00:00",
+ "data_through": "2026-12-18",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "Survivor 51",
-   "change": 960.5,
-   "week": 634.7,
+   "name": "Lucille Ball",
+   "change": 855.3,
+   "week": 1081.8,
    "history": [
     {
-     "date": "2026-12-11",
-     "views": 12609
-    },
-    {
      "date": "2026-12-12",
-     "views": 7763
+     "views": 4458
     },
     {
      "date": "2026-12-13",
-     "views": 6441
+     "views": 4898
     },
     {
      "date": "2026-12-14",
-     "views": 6392
+     "views": 4424
     },
     {
      "date": "2026-12-15",
-     "views": 6333
+     "views": 3607
     },
     {
      "date": "2026-12-16",
-     "views": 8735
+     "views": 4511
     },
     {
      "date": "2026-12-17",
-     "views": 92633
+     "views": 5515
+    },
+    {
+     "date": "2026-12-18",
+     "views": 52684
     }
    ],
    "traffic": null,
@@ -48,103 +48,69 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Survivor_51"
+     "url": "https://en.wikipedia.org/wiki/Lucille_Ball"
     }
    ]
   },
   {
-   "name": "William, Prince of Wales",
-   "change": 5.7,
-   "week": -13.7,
-   "history": [
-    {
-     "date": "2026-12-11",
-     "views": 6532
-    },
-    {
-     "date": "2026-12-12",
-     "views": 7058
-    },
-    {
-     "date": "2026-12-13",
-     "views": 5752
-    },
-    {
-     "date": "2026-12-14",
-     "views": 5472
-    },
-    {
-     "date": "2026-12-15",
-     "views": 5149
-    },
-    {
-     "date": "2026-12-16",
-     "views": 5336
-    },
-    {
-     "date": "2026-12-17",
-     "views": 5638
-    }
-   ],
-   "traffic": 5000,
+   "name": "posiciones de manchester city contra hull city",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
    "queries": [
-    "prince william"
+    "posiciones de manchester city contra hull city"
    ],
    "sources": [
-    "Wikipedia page views",
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/William%2C_Prince_of_Wales"
+     "title": "\u00a1EN VIVO! Manchester City enfrenta a Hull City en la Premier League",
+     "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17657315/manchester-city-vs-hull-city-premier-league-equipo-fecha-hora-y-tv-en-vivo"
     },
     {
-     "title": "See Photos of All of the Royals at King Charles\u2019s 2026 Christmas Lunch",
-     "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/"
+     "title": "Manchester City ante el objetivo de descontarle puntos al l\u00edder Arsenal",
+     "url": "https://www.eldia.com/deportes/manchester-city-ante-el-objetivo-de-descontarle-puntos-al-lider-arsenal-deportes_1797662524"
     },
     {
-     "title": "Harry and Meghan Didn\u2019t Attend Christmas Lunch With King Charles at Buckingham Palace",
-     "url": "https://www.vanityfair.com/story/harry-meghan-king-charles-christmas-dinner"
-    },
-    {
-     "title": "Meghan Markle and Prince Harry Bring Archie and Lilibet to West End Show as Royals Gather 2 Miles Away",
-     "url": "https://people.com/meghan-markle-prince-harry-bring-archie-lilibet-west-end-show-royals-gather-2-miles-away-12386301"
+     "title": "D\u00f3nde y c\u00f3mo ver en vivo y gratis Manchester City vs. Hull City hoy: TV y streaming online del partido de la Premier League 2026",
+     "url": "https://www.sportingnews.com/es/futbol/news/donde-como-ver-en-vivo-gratis-manchester-city-hull-premier-league-2026/f8dc018ca1e20479211942e5"
     }
    ]
   },
   {
-   "name": "Harvest now, decrypt later",
-   "change": 27174.0,
-   "week": 26323.7,
+   "name": "Genevi\u00e8ve Bujold",
+   "change": 11451.7,
+   "week": 5137.8,
    "history": [
     {
-     "date": "2026-12-11",
-     "views": 417
-    },
-    {
      "date": "2026-12-12",
-     "views": 268
+     "views": 891
     },
     {
      "date": "2026-12-13",
-     "views": 322
+     "views": 695
     },
     {
      "date": "2026-12-14",
-     "views": 399
+     "views": 626
     },
     {
      "date": "2026-12-15",
-     "views": 335
+     "views": 431
     },
     {
      "date": "2026-12-16",
+     "views": 381
+    },
+    {
+     "date": "2026-12-17",
      "views": 404
     },
     {
-     "date": "2026-12-17",
-     "views": 110187
+     "date": "2026-12-18",
+     "views": 46669
     }
    ],
    "traffic": null,
@@ -155,120 +121,47 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
+     "url": "https://en.wikipedia.org/wiki/Genevi%C3%A8ve_Bujold"
     }
    ]
   },
   {
-   "name": "blackhawks vs senators",
-   "change": null,
-   "week": null,
-   "history": [],
-   "traffic": 5000,
-   "queries": [
-    "blackhawks vs senators"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Tim St\u00fctzle is the toast of Germany, Ottawa and the NHL: \u2018He can really do it all\u2019",
-     "url": "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/"
-    },
-    {
-     "title": "Line Combinations: Senators And Blackhawks Align Their Chess Pieces For Battle In Germany",
-     "url": "https://sports.yahoo.com/nhl/articles/line-combinations-senators-blackhawks-align-170127670.html"
-    },
-    {
-     "title": "Bettman, Walsh of NHLPA, praise Dusseldorf\u2019s hosting of Global Series",
-     "url": "https://www.nhl.com/news/gary-bettman-marty-walsh-praise-dusseldorf-as-nhl-global-series-host"
-    }
-   ]
-  },
-  {
-   "name": "Mohamed Simakan",
-   "change": 6116.2,
-   "week": 36570.5,
-   "history": [
-    {
-     "date": "2026-12-11",
-     "views": 129
-    },
-    {
-     "date": "2026-12-12",
-     "views": 271
-    },
-    {
-     "date": "2026-12-13",
-     "views": 298
-    },
-    {
-     "date": "2026-12-14",
-     "views": 183
-    },
-    {
-     "date": "2026-12-15",
-     "views": 183
-    },
-    {
-     "date": "2026-12-16",
-     "views": 761
-    },
-    {
-     "date": "2026-12-17",
-     "views": 47305
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Mohamed_Simakan"
-    }
-   ]
-  },
-  {
-   "name": "Frosinone",
+   "name": "AC Milan",
    "change": null,
    "week": null,
    "history": [
     {
-     "date": "2026-12-11",
-     "views": 699
-    },
-    {
      "date": "2026-12-12",
-     "views": 376
+     "views": 2746
     },
     {
      "date": "2026-12-13",
-     "views": 472
+     "views": 3819
     },
     {
      "date": "2026-12-14",
-     "views": 402
+     "views": 3312
     },
     {
      "date": "2026-12-15",
-     "views": 333
+     "views": 2808
     },
     {
      "date": "2026-12-16",
-     "views": 230
+     "views": 4050
     },
     {
      "date": "2026-12-17",
-     "views": 312
+     "views": 2855
+    },
+    {
+     "date": "2026-12-18",
+     "views": 2777
     }
    ],
    "traffic": 1000,
    "queries": [
-    "frosinone - lazio"
+    "ac milan"
    ],
    "sources": [
     "Wikipedia page views",
@@ -277,54 +170,54 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Frosinone"
+     "url": "https://en.wikipedia.org/wiki/AC_Milan"
     },
     {
-     "title": "LIVE Frosinone-Lazio 0-0: ci Cal\u00f2 prova il destro, attento Mandas",
-     "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/frosinone-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml"
+     "title": "Preview: AC Milan vs Como - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-como-prediction-team-news-lineups_611313.html"
     },
     {
-     "title": "Perch\u00e9 Raimondo, Frattesi e Taylor non giocano titolari Frosinone-Lazio: infortunio, scelta tecnica o turnover? Sono in panchina?",
-     "url": "https://www.goal.com/it/notizie/perche-raimondo-frattesi-e-taylor-non-giocano-titolari-frosinone-lazio-infortunio-scelta-tecnica-o-turnover-sono-in-panchina/blt4b53bce023573521"
+     "title": "THE 44TH STEP",
+     "url": "https://sports.yahoo.com/soccer/articles/44th-step-110000950.html"
     },
     {
-     "title": "Serie A: in campo Frosinone-Lazio 0-0 DIRETTA",
-     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-in-campo-frosinone-lazio-0-0-diretta_f8d1d2b7-6d61-447a-963e-7430dfc07e62.html"
+     "title": "GdS: \u2018Battle of revolutions\u2019 \u2013 Amorim and Fabregas ready for exciting Milan-Como",
+     "url": "https://sempremilan.com/battle-revolutions-amorim-fabregas-milan-como"
     }
    ]
   },
   {
-   "name": "Howard Lutnick",
-   "change": 1000.3,
-   "week": 2771.7,
+   "name": "Desi Arnaz",
+   "change": 1344.0,
+   "week": 1901.1,
    "history": [
     {
-     "date": "2026-12-11",
-     "views": 5349
-    },
-    {
      "date": "2026-12-12",
-     "views": 6997
+     "views": 1980
     },
     {
      "date": "2026-12-13",
-     "views": 5733
+     "views": 2290
     },
     {
      "date": "2026-12-14",
-     "views": 5601
+     "views": 2062
     },
     {
      "date": "2026-12-15",
-     "views": 5424
+     "views": 1847
     },
     {
      "date": "2026-12-16",
-     "views": 13960
+     "views": 2174
     },
     {
      "date": "2026-12-17",
-     "views": 153606
+     "views": 2744
+    },
+    {
+     "date": "2026-12-18",
+     "views": 39622
     }
    ],
    "traffic": null,
@@ -335,69 +228,69 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+     "url": "https://en.wikipedia.org/wiki/Desi_Arnaz"
     }
    ]
   },
   {
-   "name": "playstation plus",
+   "name": "wrexham a.f.c. vs qpr standings",
    "change": null,
    "week": null,
    "history": [],
    "traffic": 1000,
    "queries": [
-    "playstation plus"
+    "wrexham a.f.c. vs qpr standings"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
-     "url": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/"
+     "title": "Ukraine turns its long-range strikes on Russia's missile factories",
+     "url": "https://www.yahoo.com/news/world/articles/ukraine-turns-long-range-strikes-160620403.html"
     },
     {
-     "title": "PlayStation Plus Officially Adds 10/10 Space RPG Masterpiece for Free",
-     "url": "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/"
+     "title": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
+     "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/"
     },
     {
-     "title": "'We Can't Wait to Show You What's Coming to PS Plus in 2027': Sony Hypes Big Year for PS5 Subscribers",
-     "url": "https://www.pushsquare.com/news/2026/12/we-cant-wait-to-show-you-whats-coming-to-ps-plus-in-2027-sony-hypes-big-year-for-ps5-subscribers"
+     "title": "Ukrainian Drone Strike Halts Plant for Four Months\u2014Disrupting 250 Iskander-M and All Yars Orders",
+     "url": "https://united24media.com/war-in-ukraine/ukrainian-drone-strike-halts-plant-for-four-months-disrupting-250-iskander-m-and-all-yars-orders-25353"
     }
    ]
   },
   {
-   "name": "House of Lords",
-   "change": 3620.2,
-   "week": 3268.7,
+   "name": "Luigi Mangione",
+   "change": 2195.0,
+   "week": 1541.0,
    "history": [
     {
-     "date": "2026-12-11",
-     "views": 1736
-    },
-    {
      "date": "2026-12-12",
-     "views": 1491
+     "views": 7064
     },
     {
      "date": "2026-12-13",
-     "views": 1581
+     "views": 7908
     },
     {
      "date": "2026-12-14",
-     "views": 1644
+     "views": 9672
     },
     {
      "date": "2026-12-15",
-     "views": 1684
+     "views": 6247
     },
     {
      "date": "2026-12-16",
-     "views": 1572
+     "views": 4661
     },
     {
      "date": "2026-12-17",
-     "views": 58481
+     "views": 5051
+    },
+    {
+     "date": "2026-12-18",
+     "views": 115920
     }
    ],
    "traffic": null,
@@ -408,77 +301,184 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/House_of_Lords"
+     "url": "https://en.wikipedia.org/wiki/Luigi_Mangione"
     }
    ]
   },
   {
-   "name": "c\u00e1rtel de jalisco nueva generaci\u00f3n",
+   "name": "Faizon Brandon",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "views": 65
+    },
+    {
+     "date": "2026-12-13",
+     "views": 58
+    },
+    {
+     "date": "2026-12-14",
+     "views": 44
+    },
+    {
+     "date": "2026-12-15",
+     "views": 69
+    },
+    {
+     "date": "2026-12-16",
+     "views": 58
+    },
+    {
+     "date": "2026-12-17",
+     "views": 75
+    },
+    {
+     "date": "2026-12-18",
+     "views": 82
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "faizon brandon"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Faizon_Brandon"
+    },
+    {
+     "title": "What's next for Vols QB Faizon Brandon after season-ending knee injury",
+     "url": "https://247sports.com/college/tennessee/article/tennessee-football-whats-next-for-vols-freshman-qb-after-season-ending-knee-injury-294540317/"
+    },
+    {
+     "title": "Faizon Brandon Injury: Will Volunteers QB Return to Tennessee Next Season?",
+     "url": "https://athlonsports.com/college-football/faizon-brandon-injury-will-volunteers-qb-return-to-tennessee-next-season"
+    },
+    {
+     "title": "Tennessee assistant coach makes it clear how the Vols feel about QB Faizon Brandon moving forward",
+     "url": "https://sports.yahoo.com/college-football/articles/tennessee-assistant-coach-makes-clear-163002673.html"
+    }
+   ]
+  },
+  {
+   "name": "Nick Cannon",
+   "change": 394.2,
+   "week": 103.4,
+   "history": [
+    {
+     "date": "2026-12-12",
+     "views": 18719
+    },
+    {
+     "date": "2026-12-13",
+     "views": 16080
+    },
+    {
+     "date": "2026-12-14",
+     "views": 10902
+    },
+    {
+     "date": "2026-12-15",
+     "views": 9383
+    },
+    {
+     "date": "2026-12-16",
+     "views": 10589
+    },
+    {
+     "date": "2026-12-17",
+     "views": 7703
+    },
+    {
+     "date": "2026-12-18",
+     "views": 38067
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Nick_Cannon"
+    }
+   ]
+  },
+  {
+   "name": "very high covid wastewater states",
    "change": null,
    "week": null,
    "history": [],
    "traffic": 500,
    "queries": [
-    "c\u00e1rtel de jalisco nueva generaci\u00f3n"
+    "very high covid wastewater states"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "EEUU desarticula red de lavado y tr\u00e1fico de drogas encabezada por mexicano",
-     "url": "https://aristeguinoticias.com/1612/mexico/eeuu-desarticula-red-de-lavado-y-trafico-de-drogas-encabezada-por-mexicano/"
+     "title": "New COVID Map Shows States With \u2018Very High\u2019 Levels As Perijove Spreads",
+     "url": "https://www.newsweek.com/covid-map-states-very-high-levels-perijove-12842385"
     },
     {
-     "title": "Decomisan 116 kilos de coca\u00edna a C\u00e1rtel Jalisco Nueva Generaci\u00f3n",
-     "url": "https://quepasamedia.com/noticias-locales/charlotte/cocaina-decomisan-116-kilos-a-cartel-jalisco-nueva-generacion/"
+     "title": "Perijove COVID-19 Variant Spreads as Wastewater Activity Runs High",
+     "url": "https://www.ajmc.com/view/perijove-covid-19-variant-spreads-as-wastewater-activity-runs-high"
     },
     {
-     "title": "As\u00ed operaba la red de tr\u00e1fico de coca\u00edna y fentanilo liderada por un mexicano en EEUU",
-     "url": "https://www.infobae.com/mexico/2026/12/17/asi-operaba-la-red-de-trafico-de-cocaina-y-fentanilo-liderada-por-un-mexicano-en-eeuu/"
+     "title": "COVID is rising again. Why aren\u2019t more Americans getting seriously sick?",
+     "url": "https://www.cleveland.com/news/2026/12/covid-is-rising-again-why-arent-more-americans-getting-seriously-sick.html"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "prince william",
-   "traffic": 5000
-  },
-  {
-   "query": "pat murphy",
-   "traffic": 200
-  },
-  {
-   "query": "blackhawks vs senators",
-   "traffic": 5000
-  },
-  {
-   "query": "c\u00e1rtel de jalisco nueva generaci\u00f3n",
+   "query": "faizon brandon",
    "traffic": 500
   },
   {
-   "query": "playstation plus",
-   "traffic": 1000
+   "query": "very high covid wastewater states",
+   "traffic": 500
   },
   {
-   "query": "sinkhole brooklyn",
+   "query": "cortland football",
    "traffic": 200
   },
   {
-   "query": "uic basketball",
-   "traffic": 200
+   "query": "posiciones de manchester city contra hull city",
+   "traffic": 2000
   },
   {
-   "query": "security clearance scheme",
-   "traffic": 50000
-  },
-  {
-   "query": "frosinone - lazio",
+   "query": "wrexham a.f.c. vs qpr standings",
    "traffic": 1000
   },
   {
-   "query": "ming tsai",
+   "query": "ac milan",
+   "traffic": 1000
+  },
+  {
+   "query": "jim knowles",
+   "traffic": 200
+  },
+  {
+   "query": "costco tariff refunds lower prices",
+   "traffic": 200
+  },
+  {
+   "query": "iowa dolly parton",
+   "traffic": 200
+  },
+  {
+   "query": "lj phillips jr",
    "traffic": 200
   }
  ]
