@@ -1,0 +1,485 @@
+{
+ "updated": "2026-12-20T17:47:03+00:00",
+ "data_through": "2026-12-19",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Delta Goodrem",
+   "change": 1494.7,
+   "week": 335.2,
+   "history": [
+    {
+     "date": "2026-12-13",
+     "views": 24909
+    },
+    {
+     "date": "2026-12-14",
+     "views": 6925
+    },
+    {
+     "date": "2026-12-15",
+     "views": 3481
+    },
+    {
+     "date": "2026-12-16",
+     "views": 6060
+    },
+    {
+     "date": "2026-12-17",
+     "views": 4250
+    },
+    {
+     "date": "2026-12-18",
+     "views": 6797
+    },
+    {
+     "date": "2026-12-19",
+     "views": 108393
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
+    }
+   ]
+  },
+  {
+   "name": "Adam Schefter",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-13",
+     "views": 312
+    },
+    {
+     "date": "2026-12-14",
+     "views": 397
+    },
+    {
+     "date": "2026-12-15",
+     "views": 209
+    },
+    {
+     "date": "2026-12-16",
+     "views": 203
+    },
+    {
+     "date": "2026-12-17",
+     "views": 290
+    },
+    {
+     "date": "2026-12-18",
+     "views": 210
+    },
+    {
+     "date": "2026-12-19",
+     "views": 94
+    }
+   ],
+   "traffic": 5000,
+   "queries": [
+    "adam schefter"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Adam_Schefter"
+    },
+    {
+     "title": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future",
+     "url": "https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving"
+    },
+    {
+     "title": "Rap: There\u2019s a chance Bucky returns in Week 17",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/rap-theres-a-chance-bucky-returns-in-week-17"
+    },
+    {
+     "title": "Bucky Irving Returned To Buccaneers Facilities Amid Retirement Speculation",
+     "url": "https://www.foxsports.com/stories/nfl/bucky-irving-buccaneers-latest-news"
+    }
+   ]
+  },
+  {
+   "name": "Bear Bachmeier",
+   "change": 4053.9,
+   "week": 25393.1,
+   "history": [
+    {
+     "date": "2026-12-13",
+     "views": 379
+    },
+    {
+     "date": "2026-12-14",
+     "views": 272
+    },
+    {
+     "date": "2026-12-15",
+     "views": 357
+    },
+    {
+     "date": "2026-12-16",
+     "views": 1510
+    },
+    {
+     "date": "2026-12-17",
+     "views": 762
+    },
+    {
+     "date": "2026-12-18",
+     "views": 2326
+    },
+    {
+     "date": "2026-12-19",
+     "views": 96619
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier"
+    }
+   ]
+  },
+  {
+   "name": "flyers vs bruins",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
+   "queries": [
+    "flyers vs bruins"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Need to Know: Bruins vs. Flyers",
+     "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-flyers-x1941"
+    },
+    {
+     "title": "Public Skate: Bruins vs. Flyers",
+     "url": "https://sports.yahoo.com/nhl/articles/public-skate-bruins-vs-flyers-170000590.html"
+    },
+    {
+     "title": "Philadelphia Flyers vs Boston Bruins Prediction, Picks & Odds | 20 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-boston-bruins-prediction-odds-2026-12-20/"
+    }
+   ]
+  },
+  {
+   "name": "Virat Kohli",
+   "change": 941.0,
+   "week": 10.8,
+   "history": [
+    {
+     "date": "2026-12-13",
+     "views": 72817
+    },
+    {
+     "date": "2026-12-14",
+     "views": 25299
+    },
+    {
+     "date": "2026-12-15",
+     "views": 9591
+    },
+    {
+     "date": "2026-12-16",
+     "views": 17252
+    },
+    {
+     "date": "2026-12-17",
+     "views": 8477
+    },
+    {
+     "date": "2026-12-18",
+     "views": 7748
+    },
+    {
+     "date": "2026-12-19",
+     "views": 80654
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
+    }
+   ]
+  },
+  {
+   "name": "Dexter Lawrence",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-13",
+     "views": 7095
+    },
+    {
+     "date": "2026-12-14",
+     "views": 3565
+    },
+    {
+     "date": "2026-12-15",
+     "views": 1312
+    },
+    {
+     "date": "2026-12-16",
+     "views": 633
+    },
+    {
+     "date": "2026-12-17",
+     "views": 584
+    },
+    {
+     "date": "2026-12-18",
+     "views": 433
+    },
+    {
+     "date": "2026-12-19",
+     "views": 325
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "dexter lawrence"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Dexter_Lawrence"
+    },
+    {
+     "title": "Bengals News: Amarius Mims and Dexter Lawrence deserve more Pro Bowl love",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-news/208797/bengals-news-amarius-mims-and-dexter-lawrence-deserve-more-pro-bowl-love"
+    },
+    {
+     "title": "Cincinnati Bengals Put 9 Players in Top 10 of Initial Pro Bowl Balloting Release",
+     "url": "https://www.si.com/nfl/bengals/onsi/cincinnati-bengals-put-9-players-in-top-10-of-initial-pro-bowl-balloting-release-01m9xfrtkefa"
+    },
+    {
+     "title": "2 of the Bengals\u2019 best players, who should be All-Pro favorites, are being disrespected in early Pro Bowl voting",
+     "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-pro-bowl-voting-dexter-lawrence-amarius-mims-disrespected/"
+    }
+   ]
+  },
+  {
+   "name": "Bigg Boss (Tamil TV series) season 10",
+   "change": 353.7,
+   "week": 275.4,
+   "history": [
+    {
+     "date": "2026-12-13",
+     "views": 24391
+    },
+    {
+     "date": "2026-12-14",
+     "views": 20935
+    },
+    {
+     "date": "2026-12-15",
+     "views": 17891
+    },
+    {
+     "date": "2026-12-16",
+     "views": 15407
+    },
+    {
+     "date": "2026-12-17",
+     "views": 14657
+    },
+    {
+     "date": "2026-12-18",
+     "views": 20180
+    },
+    {
+     "date": "2026-12-19",
+     "views": 91555
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Tamil_TV_series%29_season_10"
+    }
+   ]
+  },
+  {
+   "name": "budget airline shuts down forever",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "budget airline shuts down forever"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Major international airline ends flights after nearly 40 years",
+     "url": "https://www.newsnationnow.com/travel/asiana-airlines-korean-air-ends-flights-shutdown-international/"
+    },
+    {
+     "title": "38-year-old budget airline shuts down forever, cancels all flights",
+     "url": "https://www.thestreet.com/travel/38-year-old-budget-airline-shuts-down-forever-cancels-all-flights"
+    },
+    {
+     "title": "'Please don't forget Asiana': Stars, former flight attendant mourn airline's farewell",
+     "url": "https://www.koreatimes.co.kr/entertainment/20261219/please-dont-forget-asiana-stars-former-flight-attendant-mourn-airlines-farewell"
+    }
+   ]
+  },
+  {
+   "name": "Kirk Ferentz",
+   "change": 2639.0,
+   "week": 7407.4,
+   "history": [
+    {
+     "date": "2026-12-13",
+     "views": 1069
+    },
+    {
+     "date": "2026-12-14",
+     "views": 849
+    },
+    {
+     "date": "2026-12-15",
+     "views": 999
+    },
+    {
+     "date": "2026-12-16",
+     "views": 1034
+    },
+    {
+     "date": "2026-12-17",
+     "views": 1624
+    },
+    {
+     "date": "2026-12-18",
+     "views": 2930
+    },
+    {
+     "date": "2026-12-19",
+     "views": 80254
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Kirk_Ferentz"
+    }
+   ]
+  },
+  {
+   "name": "marvel multiverse after avengers doomsday",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 500,
+   "queries": [
+    "marvel multiverse after avengers doomsday"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Kevin Feige Teases \u201cStreamlined....Some-New, Some-Different\u201d MCU Reboot After \u2018Avengers: Secret Wars,\u2019 Says Kang Could Still Return",
+     "url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/"
+    },
+    {
+     "title": "All About the New Marvel Movies Coming in 2027",
+     "url": "https://people.com/marvel-movies-coming-in-2027-what-to-know-12364752"
+    },
+    {
+     "title": "Kevin Feige has Marvel movie ideas through 2042. Bring snacks.",
+     "url": "https://digg.com/entertainment/zb3uvm1g"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "adam schefter",
+   "traffic": 5000
+  },
+  {
+   "query": "dexter lawrence",
+   "traffic": 1000
+  },
+  {
+   "query": "posiciones de olympiacos contra panetolikos",
+   "traffic": 500
+  },
+  {
+   "query": "budget airline shuts down forever",
+   "traffic": 1000
+  },
+  {
+   "query": "drew brees",
+   "traffic": 200
+  },
+  {
+   "query": "marvel multiverse after avengers doomsday",
+   "traffic": 500
+  },
+  {
+   "query": "kyren williams",
+   "traffic": 200
+  },
+  {
+   "query": "lsu women's basketball",
+   "traffic": 200
+  },
+  {
+   "query": "manchester united standings",
+   "traffic": 200
+  },
+  {
+   "query": "flyers vs bruins",
+   "traffic": 2000
+  }
+ ]
+}
