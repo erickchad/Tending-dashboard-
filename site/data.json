@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-20T17:47:03+00:00",
- "data_through": "2026-12-19",
+ "updated": "2026-12-21T21:41:38+00:00",
+ "data_through": "2026-12-20",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "Delta Goodrem",
-   "change": 1494.7,
-   "week": 335.2,
+   "name": "Bigg Boss (Hindi TV series) season 20",
+   "change": 839.9,
+   "week": 1263.2,
    "history": [
     {
-     "date": "2026-12-13",
-     "views": 24909
-    },
-    {
      "date": "2026-12-14",
-     "views": 6925
+     "views": 45680
     },
     {
      "date": "2026-12-15",
-     "views": 3481
+     "views": 46386
     },
     {
      "date": "2026-12-16",
-     "views": 6060
+     "views": 37306
     },
     {
      "date": "2026-12-17",
-     "views": 4250
+     "views": 44870
     },
     {
      "date": "2026-12-18",
-     "views": 6797
+     "views": 44797
     },
     {
      "date": "2026-12-19",
-     "views": 108393
+     "views": 66249
+    },
+    {
+     "date": "2026-12-20",
+     "views": 622701
     }
    ],
    "traffic": null,
@@ -48,47 +48,47 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Hindi_TV_series%29_season_20"
     }
    ]
   },
   {
-   "name": "Adam Schefter",
+   "name": "EPL",
    "change": null,
    "week": null,
    "history": [
     {
-     "date": "2026-12-13",
-     "views": 312
-    },
-    {
      "date": "2026-12-14",
-     "views": 397
+     "views": 31
     },
     {
      "date": "2026-12-15",
-     "views": 209
+     "views": 23
     },
     {
      "date": "2026-12-16",
-     "views": 203
+     "views": 23
     },
     {
      "date": "2026-12-17",
-     "views": 290
+     "views": 26
     },
     {
      "date": "2026-12-18",
-     "views": 210
+     "views": 26
     },
     {
      "date": "2026-12-19",
-     "views": 94
+     "views": 29
+    },
+    {
+     "date": "2026-12-20",
+     "views": 39
     }
    ],
-   "traffic": 5000,
+   "traffic": 2000,
    "queries": [
-    "adam schefter"
+    "epl"
    ],
    "sources": [
     "Wikipedia page views",
@@ -97,54 +97,54 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Adam_Schefter"
+     "url": "https://en.wikipedia.org/wiki/EPL"
     },
     {
-     "title": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future",
-     "url": "https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving"
+     "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+     "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal"
     },
     {
-     "title": "Rap: There\u2019s a chance Bucky returns in Week 17",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/rap-theres-a-chance-bucky-returns-in-week-17"
+     "title": "Arsenal Analysed: How we managed to beat Man Utd",
+     "url": "https://www.arsenal.com/feature/arsenal-analysed-how-we-managed-to-beat-man-utd-aIqmF4O2PT3z"
     },
     {
-     "title": "Bucky Irving Returned To Buccaneers Facilities Amid Retirement Speculation",
-     "url": "https://www.foxsports.com/stories/nfl/bucky-irving-buccaneers-latest-news"
+     "title": "Manchester United and the reality of being bottom at Christmas",
+     "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas"
     }
    ]
   },
   {
-   "name": "Bear Bachmeier",
-   "change": 4053.9,
-   "week": 25393.1,
+   "name": "Antti Niemi (ice hockey)",
+   "change": 442311.1,
+   "week": 497612.5,
    "history": [
     {
-     "date": "2026-12-13",
-     "views": 379
-    },
-    {
      "date": "2026-12-14",
-     "views": 272
+     "views": 32
     },
     {
      "date": "2026-12-15",
-     "views": 357
+     "views": 33
     },
     {
      "date": "2026-12-16",
-     "views": 1510
+     "views": 44
     },
     {
      "date": "2026-12-17",
-     "views": 762
+     "views": 38
     },
     {
      "date": "2026-12-18",
-     "views": 2326
+     "views": 29
     },
     {
      "date": "2026-12-19",
-     "views": 96619
+     "views": 36
+    },
+    {
+     "date": "2026-12-20",
+     "views": 159268
     }
    ],
    "traffic": null,
@@ -155,120 +155,154 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier"
+     "url": "https://en.wikipedia.org/wiki/Antti_Niemi_%28ice_hockey%29"
     }
    ]
   },
   {
-   "name": "flyers vs bruins",
+   "name": "Stock",
    "change": null,
    "week": null,
-   "history": [],
+   "history": [
+    {
+     "date": "2026-12-14",
+     "views": 331
+    },
+    {
+     "date": "2026-12-15",
+     "views": 350
+    },
+    {
+     "date": "2026-12-16",
+     "views": 384
+    },
+    {
+     "date": "2026-12-17",
+     "views": 354
+    },
+    {
+     "date": "2026-12-18",
+     "views": 273
+    },
+    {
+     "date": "2026-12-19",
+     "views": 275
+    },
+    {
+     "date": "2026-12-20",
+     "views": 248
+    }
+   ],
    "traffic": 2000,
    "queries": [
-    "flyers vs bruins"
+    "stock"
    ],
    "sources": [
+    "Wikipedia page views",
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Need to Know: Bruins vs. Flyers",
-     "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-flyers-x1941"
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Stock"
     },
     {
-     "title": "Public Skate: Bruins vs. Flyers",
-     "url": "https://sports.yahoo.com/nhl/articles/public-skate-bruins-vs-flyers-170000590.html"
+     "title": "Stock market today: Dow, S&P 500, edge higher in kick off to shortened Christmas trading week",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
     },
     {
-     "title": "Philadelphia Flyers vs Boston Bruins Prediction, Picks & Odds | 20 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-boston-bruins-prediction-odds-2026-12-20/"
+     "title": "Dow ends up 220 points, S&P 500 and Nasdaq log fourth straight day of gains as megacap tech stocks climb",
+     "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/dow-ends-up-220-points-s-p-500-and-nasdaq-log-fourth-straight-day-of-gains-as-megacap-tech-stocks-climb-K2qJadc9K10rbU6SpzZe"
+    },
+    {
+     "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
+     "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
     }
    ]
   },
   {
-   "name": "Virat Kohli",
-   "change": 941.0,
-   "week": 10.8,
+   "name": "Beau Greaves",
+   "change": 1985.1,
+   "week": 1198.5,
    "history": [
     {
-     "date": "2026-12-13",
-     "views": 72817
-    },
-    {
      "date": "2026-12-14",
-     "views": 25299
+     "views": 6860
     },
     {
      "date": "2026-12-15",
-     "views": 9591
+     "views": 3162
     },
     {
      "date": "2026-12-16",
-     "views": 17252
+     "views": 3269
     },
     {
      "date": "2026-12-17",
+     "views": 2272
+    },
+    {
+     "date": "2026-12-18",
+     "views": 4446
+    },
+    {
+     "date": "2026-12-19",
+     "views": 4272
+    },
+    {
+     "date": "2026-12-20",
+     "views": 89076
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
+    }
+   ]
+  },
+  {
+   "name": "Ben Affleck",
+   "change": -4.6,
+   "week": 4.7,
+   "history": [
+    {
+     "date": "2026-12-14",
      "views": 8477
     },
     {
-     "date": "2026-12-18",
-     "views": 7748
-    },
-    {
-     "date": "2026-12-19",
-     "views": 80654
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
-    }
-   ]
-  },
-  {
-   "name": "Dexter Lawrence",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-13",
-     "views": 7095
-    },
-    {
-     "date": "2026-12-14",
-     "views": 3565
-    },
-    {
      "date": "2026-12-15",
-     "views": 1312
+     "views": 7201
     },
     {
      "date": "2026-12-16",
-     "views": 633
+     "views": 6884
     },
     {
      "date": "2026-12-17",
-     "views": 584
+     "views": 7526
     },
     {
      "date": "2026-12-18",
-     "views": 433
+     "views": 7374
     },
     {
      "date": "2026-12-19",
-     "views": 325
+     "views": 9301
+    },
+    {
+     "date": "2026-12-20",
+     "views": 8874
     }
    ],
-   "traffic": 1000,
+   "traffic": 500,
    "queries": [
-    "dexter lawrence"
+    "ben affleck"
    ],
    "sources": [
     "Wikipedia page views",
@@ -277,54 +311,54 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Dexter_Lawrence"
+     "url": "https://en.wikipedia.org/wiki/Ben_Affleck"
     },
     {
-     "title": "Bengals News: Amarius Mims and Dexter Lawrence deserve more Pro Bowl love",
-     "url": "https://www.cincyjungle.com/cincinnati-bengals-news/208797/bengals-news-amarius-mims-and-dexter-lawrence-deserve-more-pro-bowl-love"
+     "title": "Jennifer Lopez and Ben Affleck spark new romance rumors after divorce: \u2018Their chemistry has always been insane\u2019",
+     "url": "https://www.hola.com/us/celebrities/20261221942295/jennifer-lopez-ben-affleck-new-romance-rumors-after-divorce/"
     },
     {
-     "title": "Cincinnati Bengals Put 9 Players in Top 10 of Initial Pro Bowl Balloting Release",
-     "url": "https://www.si.com/nfl/bengals/onsi/cincinnati-bengals-put-9-players-in-top-10-of-initial-pro-bowl-balloting-release-01m9xfrtkefa"
+     "title": "Ben Affleck and Jennifer Lopez Reportedly Hooking Up: 'Their Chemistry Has Always Been Insane'",
+     "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/ben-affleck-jennifer-lopez-hookup"
     },
     {
-     "title": "2 of the Bengals\u2019 best players, who should be All-Pro favorites, are being disrespected in early Pro Bowl voting",
-     "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-pro-bowl-voting-dexter-lawrence-amarius-mims-disrespected/"
+     "title": "JOHNSON: Ben Affleck, Jennifer Lopez just can\u2019t quit each other: source",
+     "url": "https://www.nydailynews.com/2026/12/20/ben-affleck-jennifer-lopez-hookups-jensen-huang/"
     }
    ]
   },
   {
-   "name": "Bigg Boss (Tamil TV series) season 10",
-   "change": 353.7,
-   "week": 275.4,
+   "name": "John Tuggle",
+   "change": 387.0,
+   "week": 450.8,
    "history": [
     {
-     "date": "2026-12-13",
-     "views": 24391
-    },
-    {
      "date": "2026-12-14",
-     "views": 20935
+     "views": 19313
     },
     {
      "date": "2026-12-15",
-     "views": 17891
+     "views": 24731
     },
     {
      "date": "2026-12-16",
-     "views": 15407
+     "views": 16355
     },
     {
      "date": "2026-12-17",
-     "views": 14657
+     "views": 21091
     },
     {
      "date": "2026-12-18",
-     "views": 20180
+     "views": 17857
     },
     {
      "date": "2026-12-19",
-     "views": 91555
+     "views": 21846
+    },
+    {
+     "date": "2026-12-20",
+     "views": 106385
     }
    ],
    "traffic": null,
@@ -335,151 +369,219 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Tamil_TV_series%29_season_10"
+     "url": "https://en.wikipedia.org/wiki/John_Tuggle"
     }
    ]
   },
   {
-   "name": "budget airline shuts down forever",
+   "name": "Danny Welbeck",
    "change": null,
    "week": null,
-   "history": [],
-   "traffic": 1000,
-   "queries": [
-    "budget airline shuts down forever"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Major international airline ends flights after nearly 40 years",
-     "url": "https://www.newsnationnow.com/travel/asiana-airlines-korean-air-ends-flights-shutdown-international/"
-    },
-    {
-     "title": "38-year-old budget airline shuts down forever, cancels all flights",
-     "url": "https://www.thestreet.com/travel/38-year-old-budget-airline-shuts-down-forever-cancels-all-flights"
-    },
-    {
-     "title": "'Please don't forget Asiana': Stars, former flight attendant mourn airline's farewell",
-     "url": "https://www.koreatimes.co.kr/entertainment/20261219/please-dont-forget-asiana-stars-former-flight-attendant-mourn-airlines-farewell"
-    }
-   ]
-  },
-  {
-   "name": "Kirk Ferentz",
-   "change": 2639.0,
-   "week": 7407.4,
    "history": [
     {
-     "date": "2026-12-13",
-     "views": 1069
-    },
-    {
      "date": "2026-12-14",
-     "views": 849
+     "views": 1670
     },
     {
      "date": "2026-12-15",
-     "views": 999
+     "views": 1504
     },
     {
      "date": "2026-12-16",
-     "views": 1034
+     "views": 1141
     },
     {
      "date": "2026-12-17",
-     "views": 1624
+     "views": 1215
     },
     {
      "date": "2026-12-18",
-     "views": 2930
+     "views": 1033
     },
     {
      "date": "2026-12-19",
-     "views": 80254
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
+     "views": 1096
+    },
     {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Kirk_Ferentz"
+     "date": "2026-12-20",
+     "views": 1507
     }
-   ]
-  },
-  {
-   "name": "marvel multiverse after avengers doomsday",
-   "change": null,
-   "week": null,
-   "history": [],
+   ],
    "traffic": 500,
    "queries": [
-    "marvel multiverse after avengers doomsday"
+    "danny welbeck"
    ],
    "sources": [
+    "Wikipedia page views",
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Kevin Feige Teases \u201cStreamlined....Some-New, Some-Different\u201d MCU Reboot After \u2018Avengers: Secret Wars,\u2019 Says Kang Could Still Return",
-     "url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/"
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Danny_Welbeck"
     },
     {
-     "title": "All About the New Marvel Movies Coming in 2027",
-     "url": "https://people.com/marvel-movies-coming-in-2027-what-to-know-12364752"
+     "title": "Xabi Alonso happy to bank on Danny Welbeck as injuries hit Chelsea forward line",
+     "url": "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league"
     },
     {
-     "title": "Kevin Feige has Marvel movie ideas through 2042. Bring snacks.",
-     "url": "https://digg.com/entertainment/zb3uvm1g"
+     "title": "Alonso needs to bench ineffectual Chelsea striker Welbeck; he is hindering the team",
+     "url": "https://sports.yahoo.com/soccer/articles/alonso-needs-bench-ineffectual-chelsea-072500009.html"
+    },
+    {
+     "title": "Chelsea Fans Slam Ace Who Was \u2018Utterly Useless\u2019 vs Man City - They Want Him Gone",
+     "url": "https://www.yardbarker.com/soccer/articles/chelsea_fans_slam_ace_who_was_utterly_useless_vs_man_city_they_want_him_gone/s1_17898_44703280"
+    }
+   ]
+  },
+  {
+   "name": "Josh Allen",
+   "change": 481.0,
+   "week": -8.1,
+   "history": [
+    {
+     "date": "2026-12-14",
+     "views": 48139
+    },
+    {
+     "date": "2026-12-15",
+     "views": 11417
+    },
+    {
+     "date": "2026-12-16",
+     "views": 7819
+    },
+    {
+     "date": "2026-12-17",
+     "views": 6017
+    },
+    {
+     "date": "2026-12-18",
+     "views": 6197
+    },
+    {
+     "date": "2026-12-19",
+     "views": 7611
+    },
+    {
+     "date": "2026-12-20",
+     "views": 44218
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Josh_Allen"
+    }
+   ]
+  },
+  {
+   "name": "Edoardo Mapelli Mozzi",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-14",
+     "views": 412
+    },
+    {
+     "date": "2026-12-15",
+     "views": 342
+    },
+    {
+     "date": "2026-12-16",
+     "views": 482
+    },
+    {
+     "date": "2026-12-17",
+     "views": 546
+    },
+    {
+     "date": "2026-12-18",
+     "views": 392
+    },
+    {
+     "date": "2026-12-19",
+     "views": 736
+    },
+    {
+     "date": "2026-12-20",
+     "views": 628
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "edoardo mapelli mozzi"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Edoardo_Mapelli_Mozzi"
+    },
+    {
+     "title": "Princess Beatrice\u2019s Husband Leaves Sweet Comment on Kate Middleton and Prince William\u2019s Christmas Card",
+     "url": "https://people.com/princess-beatrice-husband-leaves-sweet-comment-kate-middleton-prince-william-christmas-card-12403205"
+    },
+    {
+     "title": "Princess Beatrice\u2019s Husband Shares Sweet Reaction to Kate Middleton and Prince William\u2019s Christmas Card",
+     "url": "https://parade.com/news/princess-beatrice-husband-edoardo-mapelli-mozzi-kate-middleton-prince-william-christmas-card"
+    },
+    {
+     "title": "Beatrice's husband 'moves closer' to Kate, William as Andrew's trial looms",
+     "url": "https://jang.com.pk/en/77992-beatrices-husband-moves-closer-to-kate-william-as-andrews-trial-looms-news"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "adam schefter",
-   "traffic": 5000
-  },
-  {
-   "query": "dexter lawrence",
-   "traffic": 1000
-  },
-  {
-   "query": "posiciones de olympiacos contra panetolikos",
+   "query": "porto fc",
    "traffic": 500
   },
   {
-   "query": "budget airline shuts down forever",
-   "traffic": 1000
-  },
-  {
-   "query": "drew brees",
+   "query": "tulsa basketball",
    "traffic": 200
   },
   {
-   "query": "marvel multiverse after avengers doomsday",
+   "query": "nvidia spacex anthropic stock outlook",
    "traffic": 500
   },
   {
-   "query": "kyren williams",
-   "traffic": 200
-  },
-  {
-   "query": "lsu women's basketball",
-   "traffic": 200
-  },
-  {
-   "query": "manchester united standings",
-   "traffic": 200
-  },
-  {
-   "query": "flyers vs bruins",
+   "query": "stock",
    "traffic": 2000
+  },
+  {
+   "query": "danny welbeck",
+   "traffic": 500
+  },
+  {
+   "query": "rio ave f.c. vs benfica standings",
+   "traffic": 200
+  },
+  {
+   "query": "edoardo mapelli mozzi",
+   "traffic": 500
+  },
+  {
+   "query": "epl",
+   "traffic": 2000
+  },
+  {
+   "query": "ben affleck",
+   "traffic": 500
+  },
+  {
+   "query": "iraq",
+   "traffic": 500
   }
  ]
 }
