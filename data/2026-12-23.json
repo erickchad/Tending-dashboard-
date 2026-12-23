@@ -1,0 +1,553 @@
+{
+ "updated": "2026-12-23T19:37:24+00:00",
+ "data_through": "2026-12-22",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "The Legend of Zelda (film)",
+   "change": 2996.5,
+   "week": 6494.2,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 2779
+    },
+    {
+     "date": "2026-12-17",
+     "views": 2710
+    },
+    {
+     "date": "2026-12-18",
+     "views": 6398
+    },
+    {
+     "date": "2026-12-19",
+     "views": 5534
+    },
+    {
+     "date": "2026-12-20",
+     "views": 4657
+    },
+    {
+     "date": "2026-12-21",
+     "views": 5918
+    },
+    {
+     "date": "2026-12-22",
+     "views": 183252
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_%28film%29"
+    }
+   ]
+  },
+  {
+   "name": "Lunch Winfield",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 14
+    },
+    {
+     "date": "2026-12-17",
+     "views": 15
+    },
+    {
+     "date": "2026-12-18",
+     "views": 12
+    },
+    {
+     "date": "2026-12-19",
+     "views": 9
+    },
+    {
+     "date": "2026-12-20",
+     "views": 7
+    },
+    {
+     "date": "2026-12-21",
+     "views": 11
+    },
+    {
+     "date": "2026-12-22",
+     "views": 20
+    }
+   ],
+   "traffic": 10000,
+   "queries": [
+    "lunch winfield"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Lunch_Winfield"
+    },
+    {
+     "title": "College football bowl game predictions: Picks for Pop-Tarts, Holiday and Duke's Mayo Bowl among others",
+     "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/"
+    },
+    {
+     "title": "Bowl game schedule today: Previewing four college football bowls on Dec. 23",
+     "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/23/college-football-bowl-games-schedule-today-dec-23/93319721007/"
+    },
+    {
+     "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Washington-Arizona State",
+     "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-washington-arizona-state-145256805.html"
+    }
+   ]
+  },
+  {
+   "name": "Tommy DeVito (American football)",
+   "change": 7394.7,
+   "week": 20970.1,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 1145
+    },
+    {
+     "date": "2026-12-17",
+     "views": 1126
+    },
+    {
+     "date": "2026-12-18",
+     "views": 1245
+    },
+    {
+     "date": "2026-12-19",
+     "views": 1616
+    },
+    {
+     "date": "2026-12-20",
+     "views": 1454
+    },
+    {
+     "date": "2026-12-21",
+     "views": 3219
+    },
+    {
+     "date": "2026-12-22",
+     "views": 241253
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_%28American_football%29"
+    }
+   ]
+  },
+  {
+   "name": "louisiana vs jax state",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 10000,
+   "queries": [
+    "louisiana vs jax state"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "College Football Picks, Predictions: Our 4 Best Bets for Wednesday, Dec. 23",
+     "url": "https://www.actionnetwork.com/ncaaf/college-football-picks-predictions-best-bets-ncaaf-wednesday-december-23"
+    },
+    {
+     "title": "Novig promo code CBSSPORTS: Get $50 bonus for Stanford-Oregon State, Liberty-New Mexico, college football",
+     "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-get-50-bonus-stanford-oregon-state-liberty-new-mexico-college-football/"
+    },
+    {
+     "title": "The $19M Business of the New Orleans Bowl",
+     "url": "https://bizneworleans.com/the-19m-business-of-the-new-orleans-bowl/"
+    }
+   ]
+  },
+  {
+   "name": "Sam Neill",
+   "change": 1018.7,
+   "week": 1275.7,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 6177
+    },
+    {
+     "date": "2026-12-17",
+     "views": 5314
+    },
+    {
+     "date": "2026-12-18",
+     "views": 5844
+    },
+    {
+     "date": "2026-12-19",
+     "views": 6769
+    },
+    {
+     "date": "2026-12-20",
+     "views": 8523
+    },
+    {
+     "date": "2026-12-21",
+     "views": 7596
+    },
+    {
+     "date": "2026-12-22",
+     "views": 84979
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Sam_Neill"
+    }
+   ]
+  },
+  {
+   "name": "Adam Silver",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 647
+    },
+    {
+     "date": "2026-12-17",
+     "views": 880
+    },
+    {
+     "date": "2026-12-18",
+     "views": 703
+    },
+    {
+     "date": "2026-12-19",
+     "views": 496
+    },
+    {
+     "date": "2026-12-20",
+     "views": 644
+    },
+    {
+     "date": "2026-12-21",
+     "views": 598
+    },
+    {
+     "date": "2026-12-22",
+     "views": 607
+    }
+   ],
+   "traffic": 5000,
+   "queries": [
+    "adam silver"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Adam_Silver"
+    },
+    {
+     "title": "NBA owners unanimously approve Las Vegas expansion team",
+     "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+    },
+    {
+     "title": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
+     "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/"
+    },
+    {
+     "title": "NBA approves new Las Vegas franchise worth reported $13bn",
+     "url": "https://www.bbc.com/sport/basketball/articles/cm9qqvpyd8ydo"
+    }
+   ]
+  },
+  {
+   "name": "Bo Bragason",
+   "change": 3481.6,
+   "week": 7457.3,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 1245
+    },
+    {
+     "date": "2026-12-17",
+     "views": 1201
+    },
+    {
+     "date": "2026-12-18",
+     "views": 2589
+    },
+    {
+     "date": "2026-12-19",
+     "views": 2489
+    },
+    {
+     "date": "2026-12-20",
+     "views": 2137
+    },
+    {
+     "date": "2026-12-21",
+     "views": 2627
+    },
+    {
+     "date": "2026-12-22",
+     "views": 94089
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Bo_Bragason"
+    }
+   ]
+  },
+  {
+   "name": "Arianna Roberson",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 50
+    },
+    {
+     "date": "2026-12-17",
+     "views": 246
+    },
+    {
+     "date": "2026-12-18",
+     "views": 195
+    },
+    {
+     "date": "2026-12-19",
+     "views": 347
+    },
+    {
+     "date": "2026-12-20",
+     "views": 748
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1078
+    },
+    {
+     "date": "2026-12-22",
+     "views": 1141
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "arianna roberson"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Arianna_Roberson"
+    },
+    {
+     "title": "\u201cMy Soulmate\u201d \u2013 Cooper Flagg Receives Adorable Birthday Wish From Girlfriend Arianna Roberson as Mavs Star Turns 20",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/soulmate-cooper-flagg-receives-adorable-160139694.html"
+    },
+    {
+     "title": "Mavericks Star Cooper Flagg\u2019s Girlfriend Turns Heads on His Birthday",
+     "url": "https://heavy.com/sports/nba/dallas-mavericks/mavericks-cooper-flagg-girlfriend/"
+    },
+    {
+     "title": "\"Most perfect human\" - Cooper Flagg's Girlfriend Arianna Roberson Shares Intimate Moments And Heartfelt Message On Mavericks Star's Birthday",
+     "url": "https://www.sportskeeda.com/basketball/news-most-perfect-human-cooper-flagg-s-girlfriend-arianna-roberson-shares-intimate-moments-with-heartfelt-message-on-mavericks-star-s-birthday"
+    }
+   ]
+  },
+  {
+   "name": "Benjamin Evan Ainsworth",
+   "change": 3552.0,
+   "week": 9007.7,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 905
+    },
+    {
+     "date": "2026-12-17",
+     "views": 888
+    },
+    {
+     "date": "2026-12-18",
+     "views": 2276
+    },
+    {
+     "date": "2026-12-19",
+     "views": 2114
+    },
+    {
+     "date": "2026-12-20",
+     "views": 1763
+    },
+    {
+     "date": "2026-12-21",
+     "views": 2257
+    },
+    {
+     "date": "2026-12-22",
+     "views": 82425
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Benjamin_Evan_Ainsworth"
+    }
+   ]
+  },
+  {
+   "name": "Avengers: Secret Wars",
+   "change": -17.6,
+   "week": -25.8,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "views": 163040
+    },
+    {
+     "date": "2026-12-17",
+     "views": 231356
+    },
+    {
+     "date": "2026-12-18",
+     "views": 262411
+    },
+    {
+     "date": "2026-12-19",
+     "views": 215420
+    },
+    {
+     "date": "2026-12-20",
+     "views": 174732
+    },
+    {
+     "date": "2026-12-21",
+     "views": 146937
+    },
+    {
+     "date": "2026-12-22",
+     "views": 121020
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "russo brothers avengers: secret wars"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
+    },
+    {
+     "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director\u2019s Cut",
+     "url": "https://www.cbr.com/russo-brothers-officially-address-possible-avengers-doomsday-directors-cut/"
+    },
+    {
+     "title": "No, \u2018Avengers: Doomsday\u2019 Didn\u2019t Cut Any Crucial Scenes",
+     "url": "https://gizmodo.com/no-avengers-doomsday-didnt-cut-any-crucial-scenes-2000856292"
+    },
+    {
+     "title": "Russo Brothers Say \u2018Avengers: Doomsday\u2019 Director\u2019s Cut Doesn\u2019t Exist, Explain Tony Stark Variant and Tease Tom Holland in \u2018Secret Wars\u2019: \u2018It Looks Like His Suit\u2019",
+     "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "ohio basketball",
+   "traffic": 200
+  },
+  {
+   "query": "steelers tight end contract ended",
+   "traffic": 200
+  },
+  {
+   "query": "cybercab",
+   "traffic": 500
+  },
+  {
+   "query": "arianna roberson",
+   "traffic": 1000
+  },
+  {
+   "query": "lunch winfield",
+   "traffic": 10000
+  },
+  {
+   "query": "jax state football",
+   "traffic": 1000
+  },
+  {
+   "query": "adam silver",
+   "traffic": 5000
+  },
+  {
+   "query": "russo brothers avengers: secret wars",
+   "traffic": 1000
+  },
+  {
+   "query": "cooper cousins",
+   "traffic": 500
+  },
+  {
+   "query": "louisiana vs jax state",
+   "traffic": 10000
+  }
+ ]
+}
