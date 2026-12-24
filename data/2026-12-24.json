@@ -1,0 +1,417 @@
+{
+ "updated": "2026-12-24T19:32:26+00:00",
+ "data_through": "2026-12-23",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Clint Eastwood",
+   "change": 37315.6,
+   "week": 43443.4,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "views": 9519
+    },
+    {
+     "date": "2026-12-18",
+     "views": 9660
+    },
+    {
+     "date": "2026-12-19",
+     "views": 10953
+    },
+    {
+     "date": "2026-12-20",
+     "views": 13157
+    },
+    {
+     "date": "2026-12-21",
+     "views": 15563
+    },
+    {
+     "date": "2026-12-22",
+     "views": 11078
+    },
+    {
+     "date": "2026-12-23",
+     "views": 4144898
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+    }
+   ]
+  },
+  {
+   "name": "nba games today",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 5000,
+   "queries": [
+    "nba games today"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
+     "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
+    },
+    {
+     "title": "NBA Christmas Day 2026: LeBron James among 5 most interesting players to watch",
+     "url": "https://sports.yahoo.com/nba/article/nba-christmas-day-2026-lebron-james-among-5-most-interesting-players-to-watch-150211695.html"
+    },
+    {
+     "title": "The NBA\u2019s Christmas Day lineup is here. Here\u2019s what to watch - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7886086/2026/12/24/nba-christmas-games-spurs-knicks/"
+    }
+   ]
+  },
+  {
+   "name": "Scott Eastwood",
+   "change": 12979.1,
+   "week": 16421.3,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "views": 2124
+    },
+    {
+     "date": "2026-12-18",
+     "views": 2214
+    },
+    {
+     "date": "2026-12-19",
+     "views": 2772
+    },
+    {
+     "date": "2026-12-20",
+     "views": 2744
+    },
+    {
+     "date": "2026-12-21",
+     "views": 3371
+    },
+    {
+     "date": "2026-12-22",
+     "views": 2683
+    },
+    {
+     "date": "2026-12-23",
+     "views": 350912
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Scott_Eastwood"
+    }
+   ]
+  },
+  {
+   "name": "bears injury report",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
+   "queries": [
+    "bears injury report"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Colston Loveland (knee) cleared to play in Week 16",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16"
+    },
+    {
+     "title": "Bears will get TE Colston Loveland back vs. the Packers",
+     "url": "https://sports.yahoo.com/nfl/articles/bears-te-colston-loveland-back-185626891.html"
+    },
+    {
+     "title": "Chicago Bears safeties Dillon Thieneman, Coby Bryant and Cam Lewis are full participants in practice",
+     "url": "https://www.chicagotribune.com/2026/12/23/chicago-bears-dillon-thieneman-concussion/"
+    }
+   ]
+  },
+  {
+   "name": "Sondra Locke",
+   "change": 21817.9,
+   "week": 22868.5,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "views": 1523
+    },
+    {
+     "date": "2026-12-18",
+     "views": 1533
+    },
+    {
+     "date": "2026-12-19",
+     "views": 1742
+    },
+    {
+     "date": "2026-12-20",
+     "views": 3265
+    },
+    {
+     "date": "2026-12-21",
+     "views": 3189
+    },
+    {
+     "date": "2026-12-22",
+     "views": 1596
+    },
+    {
+     "date": "2026-12-23",
+     "views": 349810
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Sondra_Locke"
+    }
+   ]
+  },
+  {
+   "name": "meghan markle princess lilibet video",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
+   "queries": [
+    "meghan markle princess lilibet video"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Princess Lilibet Looks So Grown Up in a New Holiday Post From Duchess Meghan",
+     "url": "https://www.harpersbazaar.com/celebrity/latest/a74790231/meghan-markle-shares-princess-lilibet-video-holiday-post-as-ever/"
+    },
+    {
+     "title": "Meghan shares festive Christmas video starring Princess Lilibet",
+     "url": "https://www.the-independent.com/bulletin/news/meghan-harry-holiday-post-christmas-video-lilibet-b3108077.html"
+    },
+    {
+     "title": "Meghan Markle Gives New Glimpse of Princess Lilibet, 5, in Cozy Holiday Video",
+     "url": "https://people.com/meghan-markle-gives-new-glimpse-princess-lilibet-5-cozy-holiday-video-12411339"
+    }
+   ]
+  },
+  {
+   "name": "Frances Fisher",
+   "change": 11488.4,
+   "week": 11364.8,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "views": 1970
+    },
+    {
+     "date": "2026-12-18",
+     "views": 2190
+    },
+    {
+     "date": "2026-12-19",
+     "views": 2177
+    },
+    {
+     "date": "2026-12-20",
+     "views": 2444
+    },
+    {
+     "date": "2026-12-21",
+     "views": 2771
+    },
+    {
+     "date": "2026-12-22",
+     "views": 1949
+    },
+    {
+     "date": "2026-12-23",
+     "views": 225857
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Frances_Fisher"
+    }
+   ]
+  },
+  {
+   "name": "ford suv toxic fumes recall",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "ford suv toxic fumes recall"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
+     "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561"
+    },
+    {
+     "title": "Ford warns gas leak tied to 2 deaths can also occur while moving",
+     "url": "https://www.detroitnews.com/story/business/autos/ford/2026/12/24/carbon-monoxide-leak-tied-to-deaths-can-occur-as-suvs-move-ford-warns/93373149007/"
+    },
+    {
+     "title": "College students found dead inside Ford Bronco died from carbon monoxide leak, lawsuit says",
+     "url": "https://www.azfamily.com/2026/12/23/college-students-found-dead-inside-ford-bronco-died-carbon-monoxide-leak-lawsuit-says/"
+    }
+   ]
+  },
+  {
+   "name": "Alison Eastwood",
+   "change": 23230.9,
+   "week": 28148.1,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "views": 669
+    },
+    {
+     "date": "2026-12-18",
+     "views": 1032
+    },
+    {
+     "date": "2026-12-19",
+     "views": 1243
+    },
+    {
+     "date": "2026-12-20",
+     "views": 978
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1108
+    },
+    {
+     "date": "2026-12-22",
+     "views": 810
+    },
+    {
+     "date": "2026-12-23",
+     "views": 188980
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Alison_Eastwood"
+    }
+   ]
+  },
+  {
+   "name": "scarlett johansson netflix sci-fi movie",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "scarlett johansson netflix sci-fi movie"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "\u2018Ray Gunn\u2019 Hits Netflix Top Movies List in First Week",
+     "url": "https://www.animationmagazine.net/2026/12/ray-gunn-hits-netflix-top-movies-list-in-first-week/"
+    },
+    {
+     "title": "Scarlett Johansson's New Netflix Sci-Fi Action Movie Scores 10 Million Hours Viewed in 1 Week",
+     "url": "https://movieweb.com/ray-gunn-scarlett-johansson-netflix-tudum-stream-december-2026/"
+    },
+    {
+     "title": "Ray Gunn And Wildwood Prove That One Golden Rule Of Animation Still Matters",
+     "url": "https://www.slashfilm.com/2345878/ray-gunn-wildwood-one-rule-animation/"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "ford suv toxic fumes recall",
+   "traffic": 1000
+  },
+  {
+   "query": "scarlett johansson netflix sci-fi movie",
+   "traffic": 1000
+  },
+  {
+   "query": "bears injury report",
+   "traffic": 2000
+  },
+  {
+   "query": "bitcoin zcash price rally anthropic",
+   "traffic": 500
+  },
+  {
+   "query": "pete hegseth",
+   "traffic": 500
+  },
+  {
+   "query": "msp airport",
+   "traffic": 200
+  },
+  {
+   "query": "nba games today",
+   "traffic": 5000
+  },
+  {
+   "query": "meghan markle princess lilibet video",
+   "traffic": 2000
+  },
+  {
+   "query": "xo kitty season 4",
+   "traffic": 500
+  },
+  {
+   "query": "ceramica cleopatra vs al ahly",
+   "traffic": 500
+  }
+ ]
+}
