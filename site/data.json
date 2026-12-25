@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-24T19:32:26+00:00",
- "data_through": "2026-12-23",
+ "updated": "2026-12-25T19:20:56+00:00",
+ "data_through": "2026-12-24",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "Clint Eastwood",
-   "change": 37315.6,
-   "week": 43443.4,
+   "name": "King (2026 film)",
+   "change": 763.3,
+   "week": 1288.8,
    "history": [
     {
-     "date": "2026-12-17",
-     "views": 9519
-    },
-    {
      "date": "2026-12-18",
-     "views": 9660
+     "views": 38642
     },
     {
      "date": "2026-12-19",
-     "views": 10953
+     "views": 36297
     },
     {
      "date": "2026-12-20",
-     "views": 13157
+     "views": 41201
     },
     {
      "date": "2026-12-21",
-     "views": 15563
+     "views": 40420
     },
     {
      "date": "2026-12-22",
-     "views": 11078
+     "views": 45834
     },
     {
      "date": "2026-12-23",
-     "views": 4144898
+     "views": 62161
+    },
+    {
+     "date": "2026-12-24",
+     "views": 536651
     }
    ],
    "traffic": null,
@@ -48,215 +48,103 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+     "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
     }
    ]
   },
   {
-   "name": "nba games today",
+   "name": "Celtics\u2013Heat rivalry",
    "change": null,
    "week": null,
-   "history": [],
-   "traffic": 5000,
-   "queries": [
-    "nba games today"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
-     "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
-    },
-    {
-     "title": "NBA Christmas Day 2026: LeBron James among 5 most interesting players to watch",
-     "url": "https://sports.yahoo.com/nba/article/nba-christmas-day-2026-lebron-james-among-5-most-interesting-players-to-watch-150211695.html"
-    },
-    {
-     "title": "The NBA\u2019s Christmas Day lineup is here. Here\u2019s what to watch - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7886086/2026/12/24/nba-christmas-games-spurs-knicks/"
-    }
-   ]
-  },
-  {
-   "name": "Scott Eastwood",
-   "change": 12979.1,
-   "week": 16421.3,
    "history": [
     {
-     "date": "2026-12-17",
-     "views": 2124
-    },
-    {
      "date": "2026-12-18",
-     "views": 2214
+     "views": 51
     },
     {
      "date": "2026-12-19",
-     "views": 2772
+     "views": 34
     },
     {
      "date": "2026-12-20",
-     "views": 2744
+     "views": 30
     },
     {
      "date": "2026-12-21",
-     "views": 3371
+     "views": 67
     },
     {
      "date": "2026-12-22",
-     "views": 2683
+     "views": 76
     },
     {
      "date": "2026-12-23",
-     "views": 350912
+     "views": 59
+    },
+    {
+     "date": "2026-12-24",
+     "views": 130
     }
    ],
-   "traffic": null,
-   "queries": [],
+   "traffic": 20000,
+   "queries": [
+    "heat vs celtics"
+   ],
    "sources": [
-    "Wikipedia page views"
+    "Wikipedia page views",
+    "Google Trends"
    ],
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Scott_Eastwood"
+     "url": "https://en.wikipedia.org/wiki/Celtics%E2%80%93Heat_rivalry"
+    },
+    {
+     "title": "Celtics vs. Heat Score, Live Updates, Highlights From NBA Christmas Day Game",
+     "url": "https://sports.yahoo.com/nba/articles/celtics-vs-heat-score-live-183001476.html"
+    },
+    {
+     "title": "12/25 Game Preview: Heat at Celtics",
+     "url": "https://www.nba.com/celtics/news/gamepreview-20261225-miabos"
+    },
+    {
+     "title": "Celtics, Heat get good injury news ahead of Christmas Day game",
+     "url": "https://www.celticsblog.com/boston-celtics-news/153197/celtics-heat-christmas-day"
     }
    ]
   },
   {
-   "name": "bears injury report",
-   "change": null,
-   "week": null,
-   "history": [],
-   "traffic": 2000,
-   "queries": [
-    "bears injury report"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Colston Loveland (knee) cleared to play in Week 16",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/colston-loveland-knee-cleared-to-play-in-week-16"
-    },
-    {
-     "title": "Bears will get TE Colston Loveland back vs. the Packers",
-     "url": "https://sports.yahoo.com/nfl/articles/bears-te-colston-loveland-back-185626891.html"
-    },
-    {
-     "title": "Chicago Bears safeties Dillon Thieneman, Coby Bryant and Cam Lewis are full participants in practice",
-     "url": "https://www.chicagotribune.com/2026/12/23/chicago-bears-dillon-thieneman-concussion/"
-    }
-   ]
-  },
-  {
-   "name": "Sondra Locke",
-   "change": 21817.9,
-   "week": 22868.5,
+   "name": "Hail Mary (2026 film)",
+   "change": 637.5,
+   "week": 3206.0,
    "history": [
     {
-     "date": "2026-12-17",
-     "views": 1523
-    },
-    {
      "date": "2026-12-18",
-     "views": 1533
+     "views": 1470
     },
     {
      "date": "2026-12-19",
-     "views": 1742
+     "views": 1727
     },
     {
      "date": "2026-12-20",
-     "views": 3265
+     "views": 2001
     },
     {
      "date": "2026-12-21",
-     "views": 3189
-    },
-    {
-     "date": "2026-12-22",
-     "views": 1596
-    },
-    {
-     "date": "2026-12-23",
-     "views": 349810
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Sondra_Locke"
-    }
-   ]
-  },
-  {
-   "name": "meghan markle princess lilibet video",
-   "change": null,
-   "week": null,
-   "history": [],
-   "traffic": 2000,
-   "queries": [
-    "meghan markle princess lilibet video"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Princess Lilibet Looks So Grown Up in a New Holiday Post From Duchess Meghan",
-     "url": "https://www.harpersbazaar.com/celebrity/latest/a74790231/meghan-markle-shares-princess-lilibet-video-holiday-post-as-ever/"
-    },
-    {
-     "title": "Meghan shares festive Christmas video starring Princess Lilibet",
-     "url": "https://www.the-independent.com/bulletin/news/meghan-harry-holiday-post-christmas-video-lilibet-b3108077.html"
-    },
-    {
-     "title": "Meghan Markle Gives New Glimpse of Princess Lilibet, 5, in Cozy Holiday Video",
-     "url": "https://people.com/meghan-markle-gives-new-glimpse-princess-lilibet-5-cozy-holiday-video-12411339"
-    }
-   ]
-  },
-  {
-   "name": "Frances Fisher",
-   "change": 11488.4,
-   "week": 11364.8,
-   "history": [
-    {
-     "date": "2026-12-17",
-     "views": 1970
-    },
-    {
-     "date": "2026-12-18",
-     "views": 2190
-    },
-    {
-     "date": "2026-12-19",
-     "views": 2177
-    },
-    {
-     "date": "2026-12-20",
      "views": 2444
     },
     {
-     "date": "2026-12-21",
-     "views": 2771
-    },
-    {
      "date": "2026-12-22",
-     "views": 1949
+     "views": 2654
     },
     {
      "date": "2026-12-23",
-     "views": 225857
+     "views": 6590
+    },
+    {
+     "date": "2026-12-24",
+     "views": 48598
     }
    ],
    "traffic": null,
@@ -267,69 +155,103 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Frances_Fisher"
+     "url": "https://en.wikipedia.org/wiki/Hail_Mary_%282026_film%29"
     }
    ]
   },
   {
-   "name": "ford suv toxic fumes recall",
+   "name": "Jonathan Gannon",
    "change": null,
    "week": null,
-   "history": [],
-   "traffic": 1000,
-   "queries": [
-    "ford suv toxic fumes recall"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
-     "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561"
-    },
-    {
-     "title": "Ford warns gas leak tied to 2 deaths can also occur while moving",
-     "url": "https://www.detroitnews.com/story/business/autos/ford/2026/12/24/carbon-monoxide-leak-tied-to-deaths-can-occur-as-suvs-move-ford-warns/93373149007/"
-    },
-    {
-     "title": "College students found dead inside Ford Bronco died from carbon monoxide leak, lawsuit says",
-     "url": "https://www.azfamily.com/2026/12/23/college-students-found-dead-inside-ford-bronco-died-carbon-monoxide-leak-lawsuit-says/"
-    }
-   ]
-  },
-  {
-   "name": "Alison Eastwood",
-   "change": 23230.9,
-   "week": 28148.1,
    "history": [
     {
-     "date": "2026-12-17",
-     "views": 669
-    },
-    {
      "date": "2026-12-18",
-     "views": 1032
+     "views": 140
     },
     {
      "date": "2026-12-19",
-     "views": 1243
+     "views": 138
     },
     {
      "date": "2026-12-20",
-     "views": 978
+     "views": 200
     },
     {
      "date": "2026-12-21",
-     "views": 1108
+     "views": 277
     },
     {
      "date": "2026-12-22",
-     "views": 810
+     "views": 178
     },
     {
      "date": "2026-12-23",
-     "views": 188980
+     "views": 142
+    },
+    {
+     "date": "2026-12-24",
+     "views": 164
+    }
+   ],
+   "traffic": 10000,
+   "queries": [
+    "jonathan gannon"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Jonathan_Gannon"
+    },
+    {
+     "title": "How to Watch, Listen to & Stream Vikings vs. Commanders in 2026 Week 16 Game",
+     "url": "https://www.vikings.com/news/how-to-watch-listen-to-stream-commanders-week-16-2026"
+    },
+    {
+     "title": "Chicago Bears running back D'Andre Swift's first catch moves chains on 10-yard gain",
+     "url": "https://www.nfl.com/videos/d-andre-swift-s-first-catch-moves-chains-on-10-yard-gain"
+    },
+    {
+     "title": "24.1 million watched Lions-Vikings on Sunday night",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/24-1-million-watched-lions-vikings-on-sunday-night"
+    }
+   ]
+  },
+  {
+   "name": "International Space Station",
+   "change": 4716.9,
+   "week": 5510.9,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 1723
+    },
+    {
+     "date": "2026-12-19",
+     "views": 1407
+    },
+    {
+     "date": "2026-12-20",
+     "views": 1400
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1729
+    },
+    {
+     "date": "2026-12-22",
+     "views": 1989
+    },
+    {
+     "date": "2026-12-23",
+     "views": 2007
+    },
+    {
+     "date": "2026-12-24",
+     "views": 96676
     }
    ],
    "traffic": null,
@@ -340,78 +262,292 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Alison_Eastwood"
+     "url": "https://en.wikipedia.org/wiki/International_Space_Station"
     }
    ]
   },
   {
-   "name": "scarlett johansson netflix sci-fi movie",
+   "name": "Christian Watson",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 318
+    },
+    {
+     "date": "2026-12-19",
+     "views": 304
+    },
+    {
+     "date": "2026-12-20",
+     "views": 934
+    },
+    {
+     "date": "2026-12-21",
+     "views": 409
+    },
+    {
+     "date": "2026-12-22",
+     "views": 313
+    },
+    {
+     "date": "2026-12-23",
+     "views": 364
+    },
+    {
+     "date": "2026-12-24",
+     "views": 499
+    }
+   ],
+   "traffic": 2000,
+   "queries": [
+    "christian watson"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Christian_Watson"
+    },
+    {
+     "title": "Who will find the end zone? Top predicted TD scorers for Week 16",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50874239/nfl-week-16-touchdown-betting-odds-scoring-predictions"
+    },
+    {
+     "title": "Week 16 NFL best bets: Christian Watson, James Cook will deliver touchdowns on Christmas",
+     "url": "https://www.cbssports.com/nfl/news/week-16-nfl-best-bets-christian-watson-james-cook-deliver-touchdowns-christmas/"
+    },
+    {
+     "title": "NFL Expert Picks for Week 16",
+     "url": "https://www.sbnation.com/nfl/1140960/nfl-picks-week-15"
+    }
+   ]
+  },
+  {
+   "name": "Cloudbuster",
+   "change": 68954.0,
+   "week": 99978.3,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 69
+    },
+    {
+     "date": "2026-12-19",
+     "views": 110
+    },
+    {
+     "date": "2026-12-20",
+     "views": 105
+    },
+    {
+     "date": "2026-12-21",
+     "views": 86
+    },
+    {
+     "date": "2026-12-22",
+     "views": 139
+    },
+    {
+     "date": "2026-12-23",
+     "views": 100
+    },
+    {
+     "date": "2026-12-24",
+     "views": 69054
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Cloudbuster"
+    }
+   ]
+  },
+  {
+   "name": "Matthew Golden",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 440
+    },
+    {
+     "date": "2026-12-19",
+     "views": 272
+    },
+    {
+     "date": "2026-12-20",
+     "views": 610
+    },
+    {
+     "date": "2026-12-21",
+     "views": 444
+    },
+    {
+     "date": "2026-12-22",
+     "views": 317
+    },
+    {
+     "date": "2026-12-23",
+     "views": 400
+    },
+    {
+     "date": "2026-12-24",
+     "views": 283
+    }
+   ],
+   "traffic": 2000,
+   "queries": [
+    "matthew golden"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Matthew_Golden"
+    },
+    {
+     "title": "WRs Christian Watson, Matthew Golden on pace to make Packers history",
+     "url": "https://www.packers.com/news/wrs-christian-watson-matthew-golden-on-pace-to-make-packers-history-dec-19-2026"
+    },
+    {
+     "title": "Record Watch: Packers WR Eyes a 30-Year-Old Team Record",
+     "url": "https://lastwordonsports.com/nfl/2026/12/21/record-watch-packers-wr-eyes-30-year-old-team-record/"
+    },
+    {
+     "title": "Watson & Golden Set to Torch Bears Secondary",
+     "url": "https://sports.yahoo.com/general/videos/watson-golden-set-torch-bears-155008513.html"
+    }
+   ]
+  },
+  {
+   "name": "Induced demand",
+   "change": 94387.9,
+   "week": 77087.3,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 71
+    },
+    {
+     "date": "2026-12-19",
+     "views": 47
+    },
+    {
+     "date": "2026-12-20",
+     "views": 39
+    },
+    {
+     "date": "2026-12-21",
+     "views": 58
+    },
+    {
+     "date": "2026-12-22",
+     "views": 42
+    },
+    {
+     "date": "2026-12-23",
+     "views": 58
+    },
+    {
+     "date": "2026-12-24",
+     "views": 54803
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Induced_demand"
+    }
+   ]
+  },
+  {
+   "name": "super bowl 2027",
    "change": null,
    "week": null,
    "history": [],
-   "traffic": 1000,
+   "traffic": 2000,
    "queries": [
-    "scarlett johansson netflix sci-fi movie"
+    "super bowl 2027"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "\u2018Ray Gunn\u2019 Hits Netflix Top Movies List in First Week",
-     "url": "https://www.animationmagazine.net/2026/12/ray-gunn-hits-netflix-top-movies-list-in-first-week/"
+     "title": "Updated Super Bowl odds entering Week 16: Our best bets with three weeks left in the NFL regular season",
+     "url": "https://www.foxnews.com/outkick-betting/updated-super-bowl-odds-entering-week-16-best-bets-three-weeks-left-nfl-regular-season"
     },
     {
-     "title": "Scarlett Johansson's New Netflix Sci-Fi Action Movie Scores 10 Million Hours Viewed in 1 Week",
-     "url": "https://movieweb.com/ray-gunn-scarlett-johansson-netflix-tudum-stream-december-2026/"
+     "title": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
+     "url": "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/"
     },
     {
-     "title": "Ray Gunn And Wildwood Prove That One Golden Rule Of Animation Still Matters",
-     "url": "https://www.slashfilm.com/2345878/ray-gunn-wildwood-one-rule-animation/"
+     "title": "Lions Strengthen Super Bowl Case as Bengals Lose Momentum",
+     "url": "https://cwibc.co.id/en/lions-bengals-super-bowl-race"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "ford suv toxic fumes recall",
-   "traffic": 1000
-  },
-  {
-   "query": "scarlett johansson netflix sci-fi movie",
-   "traffic": 1000
-  },
-  {
-   "query": "bears injury report",
+   "query": "matthew golden",
    "traffic": 2000
   },
   {
-   "query": "bitcoin zcash price rally anthropic",
-   "traffic": 500
+   "query": "christian watson",
+   "traffic": 2000
   },
   {
-   "query": "pete hegseth",
-   "traffic": 500
+   "query": "super bowl 2027",
+   "traffic": 2000
   },
   {
-   "query": "msp airport",
+   "query": "tyron hopper",
+   "traffic": 1000
+  },
+  {
+   "query": "greta gerwig",
+   "traffic": 1000
+  },
+  {
+   "query": "jonathan gannon",
+   "traffic": 10000
+  },
+  {
+   "query": "wemby injury",
+   "traffic": 1000
+  },
+  {
+   "query": "coinbase exploit 80 million",
    "traffic": 200
   },
   {
-   "query": "nba games today",
-   "traffic": 5000
+   "query": "heat vs celtics",
+   "traffic": 20000
   },
   {
-   "query": "meghan markle princess lilibet video",
-   "traffic": 2000
-  },
-  {
-   "query": "xo kitty season 4",
-   "traffic": 500
-  },
-  {
-   "query": "ceramica cleopatra vs al ahly",
-   "traffic": 500
+   "query": "xavier mckinney",
+   "traffic": 1000
   }
  ]
 }

@@ -1,0 +1,553 @@
+{
+ "updated": "2026-12-25T19:20:56+00:00",
+ "data_through": "2026-12-24",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "King (2026 film)",
+   "change": 763.3,
+   "week": 1288.8,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 38642
+    },
+    {
+     "date": "2026-12-19",
+     "views": 36297
+    },
+    {
+     "date": "2026-12-20",
+     "views": 41201
+    },
+    {
+     "date": "2026-12-21",
+     "views": 40420
+    },
+    {
+     "date": "2026-12-22",
+     "views": 45834
+    },
+    {
+     "date": "2026-12-23",
+     "views": 62161
+    },
+    {
+     "date": "2026-12-24",
+     "views": 536651
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
+    }
+   ]
+  },
+  {
+   "name": "Celtics\u2013Heat rivalry",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 51
+    },
+    {
+     "date": "2026-12-19",
+     "views": 34
+    },
+    {
+     "date": "2026-12-20",
+     "views": 30
+    },
+    {
+     "date": "2026-12-21",
+     "views": 67
+    },
+    {
+     "date": "2026-12-22",
+     "views": 76
+    },
+    {
+     "date": "2026-12-23",
+     "views": 59
+    },
+    {
+     "date": "2026-12-24",
+     "views": 130
+    }
+   ],
+   "traffic": 20000,
+   "queries": [
+    "heat vs celtics"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Celtics%E2%80%93Heat_rivalry"
+    },
+    {
+     "title": "Celtics vs. Heat Score, Live Updates, Highlights From NBA Christmas Day Game",
+     "url": "https://sports.yahoo.com/nba/articles/celtics-vs-heat-score-live-183001476.html"
+    },
+    {
+     "title": "12/25 Game Preview: Heat at Celtics",
+     "url": "https://www.nba.com/celtics/news/gamepreview-20261225-miabos"
+    },
+    {
+     "title": "Celtics, Heat get good injury news ahead of Christmas Day game",
+     "url": "https://www.celticsblog.com/boston-celtics-news/153197/celtics-heat-christmas-day"
+    }
+   ]
+  },
+  {
+   "name": "Hail Mary (2026 film)",
+   "change": 637.5,
+   "week": 3206.0,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 1470
+    },
+    {
+     "date": "2026-12-19",
+     "views": 1727
+    },
+    {
+     "date": "2026-12-20",
+     "views": 2001
+    },
+    {
+     "date": "2026-12-21",
+     "views": 2444
+    },
+    {
+     "date": "2026-12-22",
+     "views": 2654
+    },
+    {
+     "date": "2026-12-23",
+     "views": 6590
+    },
+    {
+     "date": "2026-12-24",
+     "views": 48598
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Hail_Mary_%282026_film%29"
+    }
+   ]
+  },
+  {
+   "name": "Jonathan Gannon",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 140
+    },
+    {
+     "date": "2026-12-19",
+     "views": 138
+    },
+    {
+     "date": "2026-12-20",
+     "views": 200
+    },
+    {
+     "date": "2026-12-21",
+     "views": 277
+    },
+    {
+     "date": "2026-12-22",
+     "views": 178
+    },
+    {
+     "date": "2026-12-23",
+     "views": 142
+    },
+    {
+     "date": "2026-12-24",
+     "views": 164
+    }
+   ],
+   "traffic": 10000,
+   "queries": [
+    "jonathan gannon"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Jonathan_Gannon"
+    },
+    {
+     "title": "How to Watch, Listen to & Stream Vikings vs. Commanders in 2026 Week 16 Game",
+     "url": "https://www.vikings.com/news/how-to-watch-listen-to-stream-commanders-week-16-2026"
+    },
+    {
+     "title": "Chicago Bears running back D'Andre Swift's first catch moves chains on 10-yard gain",
+     "url": "https://www.nfl.com/videos/d-andre-swift-s-first-catch-moves-chains-on-10-yard-gain"
+    },
+    {
+     "title": "24.1 million watched Lions-Vikings on Sunday night",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/24-1-million-watched-lions-vikings-on-sunday-night"
+    }
+   ]
+  },
+  {
+   "name": "International Space Station",
+   "change": 4716.9,
+   "week": 5510.9,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 1723
+    },
+    {
+     "date": "2026-12-19",
+     "views": 1407
+    },
+    {
+     "date": "2026-12-20",
+     "views": 1400
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1729
+    },
+    {
+     "date": "2026-12-22",
+     "views": 1989
+    },
+    {
+     "date": "2026-12-23",
+     "views": 2007
+    },
+    {
+     "date": "2026-12-24",
+     "views": 96676
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/International_Space_Station"
+    }
+   ]
+  },
+  {
+   "name": "Christian Watson",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 318
+    },
+    {
+     "date": "2026-12-19",
+     "views": 304
+    },
+    {
+     "date": "2026-12-20",
+     "views": 934
+    },
+    {
+     "date": "2026-12-21",
+     "views": 409
+    },
+    {
+     "date": "2026-12-22",
+     "views": 313
+    },
+    {
+     "date": "2026-12-23",
+     "views": 364
+    },
+    {
+     "date": "2026-12-24",
+     "views": 499
+    }
+   ],
+   "traffic": 2000,
+   "queries": [
+    "christian watson"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Christian_Watson"
+    },
+    {
+     "title": "Who will find the end zone? Top predicted TD scorers for Week 16",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50874239/nfl-week-16-touchdown-betting-odds-scoring-predictions"
+    },
+    {
+     "title": "Week 16 NFL best bets: Christian Watson, James Cook will deliver touchdowns on Christmas",
+     "url": "https://www.cbssports.com/nfl/news/week-16-nfl-best-bets-christian-watson-james-cook-deliver-touchdowns-christmas/"
+    },
+    {
+     "title": "NFL Expert Picks for Week 16",
+     "url": "https://www.sbnation.com/nfl/1140960/nfl-picks-week-15"
+    }
+   ]
+  },
+  {
+   "name": "Cloudbuster",
+   "change": 68954.0,
+   "week": 99978.3,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 69
+    },
+    {
+     "date": "2026-12-19",
+     "views": 110
+    },
+    {
+     "date": "2026-12-20",
+     "views": 105
+    },
+    {
+     "date": "2026-12-21",
+     "views": 86
+    },
+    {
+     "date": "2026-12-22",
+     "views": 139
+    },
+    {
+     "date": "2026-12-23",
+     "views": 100
+    },
+    {
+     "date": "2026-12-24",
+     "views": 69054
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Cloudbuster"
+    }
+   ]
+  },
+  {
+   "name": "Matthew Golden",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 440
+    },
+    {
+     "date": "2026-12-19",
+     "views": 272
+    },
+    {
+     "date": "2026-12-20",
+     "views": 610
+    },
+    {
+     "date": "2026-12-21",
+     "views": 444
+    },
+    {
+     "date": "2026-12-22",
+     "views": 317
+    },
+    {
+     "date": "2026-12-23",
+     "views": 400
+    },
+    {
+     "date": "2026-12-24",
+     "views": 283
+    }
+   ],
+   "traffic": 2000,
+   "queries": [
+    "matthew golden"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Matthew_Golden"
+    },
+    {
+     "title": "WRs Christian Watson, Matthew Golden on pace to make Packers history",
+     "url": "https://www.packers.com/news/wrs-christian-watson-matthew-golden-on-pace-to-make-packers-history-dec-19-2026"
+    },
+    {
+     "title": "Record Watch: Packers WR Eyes a 30-Year-Old Team Record",
+     "url": "https://lastwordonsports.com/nfl/2026/12/21/record-watch-packers-wr-eyes-30-year-old-team-record/"
+    },
+    {
+     "title": "Watson & Golden Set to Torch Bears Secondary",
+     "url": "https://sports.yahoo.com/general/videos/watson-golden-set-torch-bears-155008513.html"
+    }
+   ]
+  },
+  {
+   "name": "Induced demand",
+   "change": 94387.9,
+   "week": 77087.3,
+   "history": [
+    {
+     "date": "2026-12-18",
+     "views": 71
+    },
+    {
+     "date": "2026-12-19",
+     "views": 47
+    },
+    {
+     "date": "2026-12-20",
+     "views": 39
+    },
+    {
+     "date": "2026-12-21",
+     "views": 58
+    },
+    {
+     "date": "2026-12-22",
+     "views": 42
+    },
+    {
+     "date": "2026-12-23",
+     "views": 58
+    },
+    {
+     "date": "2026-12-24",
+     "views": 54803
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Induced_demand"
+    }
+   ]
+  },
+  {
+   "name": "super bowl 2027",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
+   "queries": [
+    "super bowl 2027"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Updated Super Bowl odds entering Week 16: Our best bets with three weeks left in the NFL regular season",
+     "url": "https://www.foxnews.com/outkick-betting/updated-super-bowl-odds-entering-week-16-best-bets-three-weeks-left-nfl-regular-season"
+    },
+    {
+     "title": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
+     "url": "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/"
+    },
+    {
+     "title": "Lions Strengthen Super Bowl Case as Bengals Lose Momentum",
+     "url": "https://cwibc.co.id/en/lions-bengals-super-bowl-race"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "matthew golden",
+   "traffic": 2000
+  },
+  {
+   "query": "christian watson",
+   "traffic": 2000
+  },
+  {
+   "query": "super bowl 2027",
+   "traffic": 2000
+  },
+  {
+   "query": "tyron hopper",
+   "traffic": 1000
+  },
+  {
+   "query": "greta gerwig",
+   "traffic": 1000
+  },
+  {
+   "query": "jonathan gannon",
+   "traffic": 10000
+  },
+  {
+   "query": "wemby injury",
+   "traffic": 1000
+  },
+  {
+   "query": "coinbase exploit 80 million",
+   "traffic": 200
+  },
+  {
+   "query": "heat vs celtics",
+   "traffic": 20000
+  },
+  {
+   "query": "xavier mckinney",
+   "traffic": 1000
+  }
+ ]
+}
