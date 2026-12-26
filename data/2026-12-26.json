@@ -1,0 +1,519 @@
+{
+ "updated": "2026-12-26T18:06:21+00:00",
+ "data_through": "2026-12-25",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Harry Potter (TV series)",
+   "change": 779.0,
+   "week": 1988.4,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 21357
+    },
+    {
+     "date": "2026-12-20",
+     "views": 24254
+    },
+    {
+     "date": "2026-12-21",
+     "views": 23909
+    },
+    {
+     "date": "2026-12-22",
+     "views": 29756
+    },
+    {
+     "date": "2026-12-23",
+     "views": 29911
+    },
+    {
+     "date": "2026-12-24",
+     "views": 50744
+    },
+    {
+     "date": "2026-12-25",
+     "views": 446017
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
+    }
+   ]
+  },
+  {
+   "name": "trail blazers vs wizards",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 20000,
+   "queries": [
+    "trail blazers vs wizards"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Portland Trail Blazers vs Washington Wizards Prediction, Picks & Odds | NBA Saturday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-washington-wizards-prediction-odds-6019993/"
+    },
+    {
+     "title": "Portland Trail Blazers Injury Report vs. Washington Wizards (Dec. 26)",
+     "url": "https://sports.yahoo.com/nba/articles/portland-trail-blazers-injury-report-163254421.html"
+    },
+    {
+     "title": "Preview: Wizards host Trail Blazers on Saturday",
+     "url": "https://www.bulletsforever.com/washington-wizards-preview/75036/washington-wizards-portland-trail-blazers-nba-game-preview"
+    }
+   ]
+  },
+  {
+   "name": "That's Not Me (The Beach Boys song)",
+   "change": 354477.1,
+   "week": 326484.2,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 38
+    },
+    {
+     "date": "2026-12-20",
+     "views": 36
+    },
+    {
+     "date": "2026-12-21",
+     "views": 29
+    },
+    {
+     "date": "2026-12-22",
+     "views": 23
+    },
+    {
+     "date": "2026-12-23",
+     "views": 35
+    },
+    {
+     "date": "2026-12-24",
+     "views": 35
+    },
+    {
+     "date": "2026-12-25",
+     "views": 124102
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/That%27s_Not_Me_%28The_Beach_Boys_song%29"
+    }
+   ]
+  },
+  {
+   "name": "ipswich town vs brentford f.c. standings",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 5000,
+   "queries": [
+    "ipswich town vs brentford f.c. standings"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Hull City vs Liverpool: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t"
+    },
+    {
+     "title": "Ipswich 0-0 Brentford (Dec 26, 2026) Game Analysis",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879196"
+    },
+    {
+     "title": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
+     "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score"
+    }
+   ]
+  },
+  {
+   "name": "Bel Powley",
+   "change": 3538.5,
+   "week": 5759.8,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 1864
+    },
+    {
+     "date": "2026-12-20",
+     "views": 1903
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1833
+    },
+    {
+     "date": "2026-12-22",
+     "views": 2927
+    },
+    {
+     "date": "2026-12-23",
+     "views": 2344
+    },
+    {
+     "date": "2026-12-24",
+     "views": 3002
+    },
+    {
+     "date": "2026-12-25",
+     "views": 109227
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Bel_Powley"
+    }
+   ]
+  },
+  {
+   "name": "Anthony Davis",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 2364
+    },
+    {
+     "date": "2026-12-20",
+     "views": 1809
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1565
+    },
+    {
+     "date": "2026-12-22",
+     "views": 1498
+    },
+    {
+     "date": "2026-12-23",
+     "views": 2442
+    },
+    {
+     "date": "2026-12-24",
+     "views": 1565
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1699
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "anthony davis"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+    },
+    {
+     "title": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+     "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+    },
+    {
+     "title": "Are Anthony Davis, Kyshawn George playing today? Wizards vs. Trail Blazers injury report",
+     "url": "https://sports.yahoo.com/nba/articles/anthony-davis-kyshawn-george-playing-162523427.html"
+    },
+    {
+     "title": "Wizards Notes: Davis, Coulibaly, George, Riley, Dybantsa, Ukomadu",
+     "url": "https://www.hoopsrumors.com/2026/12/wizards-notes-davis-coulibaly-george-riley-dybantsa-ukomadu.html"
+    }
+   ]
+  },
+  {
+   "name": "Janet McTeer",
+   "change": 1028.4,
+   "week": 1453.1,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 5240
+    },
+    {
+     "date": "2026-12-20",
+     "views": 6389
+    },
+    {
+     "date": "2026-12-21",
+     "views": 6831
+    },
+    {
+     "date": "2026-12-22",
+     "views": 7151
+    },
+    {
+     "date": "2026-12-23",
+     "views": 6571
+    },
+    {
+     "date": "2026-12-24",
+     "views": 7212
+    },
+    {
+     "date": "2026-12-25",
+     "views": 81383
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Janet_McTeer"
+    }
+   ]
+  },
+  {
+   "name": "Chip Kelly",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 925
+    },
+    {
+     "date": "2026-12-20",
+     "views": 828
+    },
+    {
+     "date": "2026-12-21",
+     "views": 894
+    },
+    {
+     "date": "2026-12-22",
+     "views": 801
+    },
+    {
+     "date": "2026-12-23",
+     "views": 699
+    },
+    {
+     "date": "2026-12-24",
+     "views": 657
+    },
+    {
+     "date": "2026-12-25",
+     "views": 716
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "chip kelly"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Chip_Kelly"
+    },
+    {
+     "title": "Oregon Ducks discuss coach Dan Lanning and offensive coordinator Chip Kelly's personal alignment",
+     "url": "https://sports.yahoo.com/general/videos/oregon-ducks-discuss-coach-dan-061832030.html"
+    },
+    {
+     "title": "Oregon's hire of Chip Kelly was MASSIVE for Duck fans after letdown of '26 season, stage set for '27",
+     "url": "https://www.centraloregondaily.com/sports/oregon_ducks/oregons-hire-of-chip-kelly-was-massive-for-duck-fans-after-letdown-of-26-season/video_6940bb39-892c-579f-b511-4b57b0de3011.html"
+    },
+    {
+     "title": "Column: Chip Kelly\u2019s Oregon homecoming isn\u2019t about nostalgia",
+     "url": "https://www.heraldandnews.com/sports/column-chip-kelly-s-oregon-homecoming-isn-t-about-nostalgia/article_5ce1fe5e-841e-4631-b51c-83551d23f906.html"
+    }
+   ]
+  },
+  {
+   "name": "Lewis Cope",
+   "change": 33094.9,
+   "week": 6730.8,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 1142
+    },
+    {
+     "date": "2026-12-20",
+     "views": 661
+    },
+    {
+     "date": "2026-12-21",
+     "views": 313
+    },
+    {
+     "date": "2026-12-22",
+     "views": 251
+    },
+    {
+     "date": "2026-12-23",
+     "views": 210
+    },
+    {
+     "date": "2026-12-24",
+     "views": 235
+    },
+    {
+     "date": "2026-12-25",
+     "views": 78008
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Lewis_Cope"
+    }
+   ]
+  },
+  {
+   "name": "Jason Statham",
+   "change": 21.6,
+   "week": 12.1,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 11175
+    },
+    {
+     "date": "2026-12-20",
+     "views": 13200
+    },
+    {
+     "date": "2026-12-21",
+     "views": 10077
+    },
+    {
+     "date": "2026-12-22",
+     "views": 8663
+    },
+    {
+     "date": "2026-12-23",
+     "views": 9881
+    },
+    {
+     "date": "2026-12-24",
+     "views": 10301
+    },
+    {
+     "date": "2026-12-25",
+     "views": 12522
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "jason statham"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Jason_Statham"
+    },
+    {
+     "title": "Jason Statham Takes on a \u2018Tulsa King\u2019 Star in Free Streaming\u2019s Newest Thriller",
+     "url": "https://collider.com/jason-statham-homefront-streaming-plex-january-2026/"
+    },
+    {
+     "title": "Jason Statham's 100-Minute \"Rambo Meets The Equalizer\" Action Thriller Is Being Wiped From Free Streaming",
+     "url": "https://movieweb.com/redemption-jason-statham-leaving-tubi-december-29/"
+    },
+    {
+     "title": "Jason Statham Meets 'Reacher' in 100-Minute Action Thriller That Shoots Onto Netflix Next Month",
+     "url": "https://www.imdb.com/news/ni66156533/?ref_=int_nwr_4"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "jo frost",
+   "traffic": 200
+  },
+  {
+   "query": "sophie cunningham omitted viral list",
+   "traffic": 200
+  },
+  {
+   "query": "amazon action movie streaming success",
+   "traffic": 200
+  },
+  {
+   "query": "anthony davis",
+   "traffic": 1000
+  },
+  {
+   "query": "jason statham",
+   "traffic": 1000
+  },
+  {
+   "query": "chip kelly",
+   "traffic": 1000
+  },
+  {
+   "query": "virginia tech football",
+   "traffic": 500
+  },
+  {
+   "query": "ipswich town vs brentford f.c. standings",
+   "traffic": 5000
+  },
+  {
+   "query": "trail blazers vs wizards",
+   "traffic": 20000
+  },
+  {
+   "query": "taylor sheridan tulsa king season 5",
+   "traffic": 1000
+  }
+ ]
+}

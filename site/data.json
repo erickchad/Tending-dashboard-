@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-25T19:20:56+00:00",
- "data_through": "2026-12-24",
+ "updated": "2026-12-26T18:06:21+00:00",
+ "data_through": "2026-12-25",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "King (2026 film)",
-   "change": 763.3,
-   "week": 1288.8,
+   "name": "Harry Potter (TV series)",
+   "change": 779.0,
+   "week": 1988.4,
    "history": [
     {
-     "date": "2026-12-18",
-     "views": 38642
-    },
-    {
      "date": "2026-12-19",
-     "views": 36297
+     "views": 21357
     },
     {
      "date": "2026-12-20",
-     "views": 41201
+     "views": 24254
     },
     {
      "date": "2026-12-21",
-     "views": 40420
+     "views": 23909
     },
     {
      "date": "2026-12-22",
-     "views": 45834
+     "views": 29756
     },
     {
      "date": "2026-12-23",
-     "views": 62161
+     "views": 29911
     },
     {
      "date": "2026-12-24",
-     "views": 536651
+     "views": 50744
+    },
+    {
+     "date": "2026-12-25",
+     "views": 446017
     }
    ],
    "traffic": null,
@@ -48,505 +48,471 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29"
     }
    ]
   },
   {
-   "name": "Celtics\u2013Heat rivalry",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-18",
-     "views": 51
-    },
-    {
-     "date": "2026-12-19",
-     "views": 34
-    },
-    {
-     "date": "2026-12-20",
-     "views": 30
-    },
-    {
-     "date": "2026-12-21",
-     "views": 67
-    },
-    {
-     "date": "2026-12-22",
-     "views": 76
-    },
-    {
-     "date": "2026-12-23",
-     "views": 59
-    },
-    {
-     "date": "2026-12-24",
-     "views": 130
-    }
-   ],
-   "traffic": 20000,
-   "queries": [
-    "heat vs celtics"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Celtics%E2%80%93Heat_rivalry"
-    },
-    {
-     "title": "Celtics vs. Heat Score, Live Updates, Highlights From NBA Christmas Day Game",
-     "url": "https://sports.yahoo.com/nba/articles/celtics-vs-heat-score-live-183001476.html"
-    },
-    {
-     "title": "12/25 Game Preview: Heat at Celtics",
-     "url": "https://www.nba.com/celtics/news/gamepreview-20261225-miabos"
-    },
-    {
-     "title": "Celtics, Heat get good injury news ahead of Christmas Day game",
-     "url": "https://www.celticsblog.com/boston-celtics-news/153197/celtics-heat-christmas-day"
-    }
-   ]
-  },
-  {
-   "name": "Hail Mary (2026 film)",
-   "change": 637.5,
-   "week": 3206.0,
-   "history": [
-    {
-     "date": "2026-12-18",
-     "views": 1470
-    },
-    {
-     "date": "2026-12-19",
-     "views": 1727
-    },
-    {
-     "date": "2026-12-20",
-     "views": 2001
-    },
-    {
-     "date": "2026-12-21",
-     "views": 2444
-    },
-    {
-     "date": "2026-12-22",
-     "views": 2654
-    },
-    {
-     "date": "2026-12-23",
-     "views": 6590
-    },
-    {
-     "date": "2026-12-24",
-     "views": 48598
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Hail_Mary_%282026_film%29"
-    }
-   ]
-  },
-  {
-   "name": "Jonathan Gannon",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-18",
-     "views": 140
-    },
-    {
-     "date": "2026-12-19",
-     "views": 138
-    },
-    {
-     "date": "2026-12-20",
-     "views": 200
-    },
-    {
-     "date": "2026-12-21",
-     "views": 277
-    },
-    {
-     "date": "2026-12-22",
-     "views": 178
-    },
-    {
-     "date": "2026-12-23",
-     "views": 142
-    },
-    {
-     "date": "2026-12-24",
-     "views": 164
-    }
-   ],
-   "traffic": 10000,
-   "queries": [
-    "jonathan gannon"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Jonathan_Gannon"
-    },
-    {
-     "title": "How to Watch, Listen to & Stream Vikings vs. Commanders in 2026 Week 16 Game",
-     "url": "https://www.vikings.com/news/how-to-watch-listen-to-stream-commanders-week-16-2026"
-    },
-    {
-     "title": "Chicago Bears running back D'Andre Swift's first catch moves chains on 10-yard gain",
-     "url": "https://www.nfl.com/videos/d-andre-swift-s-first-catch-moves-chains-on-10-yard-gain"
-    },
-    {
-     "title": "24.1 million watched Lions-Vikings on Sunday night",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/24-1-million-watched-lions-vikings-on-sunday-night"
-    }
-   ]
-  },
-  {
-   "name": "International Space Station",
-   "change": 4716.9,
-   "week": 5510.9,
-   "history": [
-    {
-     "date": "2026-12-18",
-     "views": 1723
-    },
-    {
-     "date": "2026-12-19",
-     "views": 1407
-    },
-    {
-     "date": "2026-12-20",
-     "views": 1400
-    },
-    {
-     "date": "2026-12-21",
-     "views": 1729
-    },
-    {
-     "date": "2026-12-22",
-     "views": 1989
-    },
-    {
-     "date": "2026-12-23",
-     "views": 2007
-    },
-    {
-     "date": "2026-12-24",
-     "views": 96676
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/International_Space_Station"
-    }
-   ]
-  },
-  {
-   "name": "Christian Watson",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-18",
-     "views": 318
-    },
-    {
-     "date": "2026-12-19",
-     "views": 304
-    },
-    {
-     "date": "2026-12-20",
-     "views": 934
-    },
-    {
-     "date": "2026-12-21",
-     "views": 409
-    },
-    {
-     "date": "2026-12-22",
-     "views": 313
-    },
-    {
-     "date": "2026-12-23",
-     "views": 364
-    },
-    {
-     "date": "2026-12-24",
-     "views": 499
-    }
-   ],
-   "traffic": 2000,
-   "queries": [
-    "christian watson"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Christian_Watson"
-    },
-    {
-     "title": "Who will find the end zone? Top predicted TD scorers for Week 16",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50874239/nfl-week-16-touchdown-betting-odds-scoring-predictions"
-    },
-    {
-     "title": "Week 16 NFL best bets: Christian Watson, James Cook will deliver touchdowns on Christmas",
-     "url": "https://www.cbssports.com/nfl/news/week-16-nfl-best-bets-christian-watson-james-cook-deliver-touchdowns-christmas/"
-    },
-    {
-     "title": "NFL Expert Picks for Week 16",
-     "url": "https://www.sbnation.com/nfl/1140960/nfl-picks-week-15"
-    }
-   ]
-  },
-  {
-   "name": "Cloudbuster",
-   "change": 68954.0,
-   "week": 99978.3,
-   "history": [
-    {
-     "date": "2026-12-18",
-     "views": 69
-    },
-    {
-     "date": "2026-12-19",
-     "views": 110
-    },
-    {
-     "date": "2026-12-20",
-     "views": 105
-    },
-    {
-     "date": "2026-12-21",
-     "views": 86
-    },
-    {
-     "date": "2026-12-22",
-     "views": 139
-    },
-    {
-     "date": "2026-12-23",
-     "views": 100
-    },
-    {
-     "date": "2026-12-24",
-     "views": 69054
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Cloudbuster"
-    }
-   ]
-  },
-  {
-   "name": "Matthew Golden",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-18",
-     "views": 440
-    },
-    {
-     "date": "2026-12-19",
-     "views": 272
-    },
-    {
-     "date": "2026-12-20",
-     "views": 610
-    },
-    {
-     "date": "2026-12-21",
-     "views": 444
-    },
-    {
-     "date": "2026-12-22",
-     "views": 317
-    },
-    {
-     "date": "2026-12-23",
-     "views": 400
-    },
-    {
-     "date": "2026-12-24",
-     "views": 283
-    }
-   ],
-   "traffic": 2000,
-   "queries": [
-    "matthew golden"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Matthew_Golden"
-    },
-    {
-     "title": "WRs Christian Watson, Matthew Golden on pace to make Packers history",
-     "url": "https://www.packers.com/news/wrs-christian-watson-matthew-golden-on-pace-to-make-packers-history-dec-19-2026"
-    },
-    {
-     "title": "Record Watch: Packers WR Eyes a 30-Year-Old Team Record",
-     "url": "https://lastwordonsports.com/nfl/2026/12/21/record-watch-packers-wr-eyes-30-year-old-team-record/"
-    },
-    {
-     "title": "Watson & Golden Set to Torch Bears Secondary",
-     "url": "https://sports.yahoo.com/general/videos/watson-golden-set-torch-bears-155008513.html"
-    }
-   ]
-  },
-  {
-   "name": "Induced demand",
-   "change": 94387.9,
-   "week": 77087.3,
-   "history": [
-    {
-     "date": "2026-12-18",
-     "views": 71
-    },
-    {
-     "date": "2026-12-19",
-     "views": 47
-    },
-    {
-     "date": "2026-12-20",
-     "views": 39
-    },
-    {
-     "date": "2026-12-21",
-     "views": 58
-    },
-    {
-     "date": "2026-12-22",
-     "views": 42
-    },
-    {
-     "date": "2026-12-23",
-     "views": 58
-    },
-    {
-     "date": "2026-12-24",
-     "views": 54803
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Induced_demand"
-    }
-   ]
-  },
-  {
-   "name": "super bowl 2027",
+   "name": "trail blazers vs wizards",
    "change": null,
    "week": null,
    "history": [],
-   "traffic": 2000,
+   "traffic": 20000,
    "queries": [
-    "super bowl 2027"
+    "trail blazers vs wizards"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Updated Super Bowl odds entering Week 16: Our best bets with three weeks left in the NFL regular season",
-     "url": "https://www.foxnews.com/outkick-betting/updated-super-bowl-odds-entering-week-16-best-bets-three-weeks-left-nfl-regular-season"
+     "title": "Portland Trail Blazers vs Washington Wizards Prediction, Picks & Odds | NBA Saturday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-washington-wizards-prediction-odds-6019993/"
     },
     {
-     "title": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
-     "url": "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/"
+     "title": "Portland Trail Blazers Injury Report vs. Washington Wizards (Dec. 26)",
+     "url": "https://sports.yahoo.com/nba/articles/portland-trail-blazers-injury-report-163254421.html"
     },
     {
-     "title": "Lions Strengthen Super Bowl Case as Bengals Lose Momentum",
-     "url": "https://cwibc.co.id/en/lions-bengals-super-bowl-race"
+     "title": "Preview: Wizards host Trail Blazers on Saturday",
+     "url": "https://www.bulletsforever.com/washington-wizards-preview/75036/washington-wizards-portland-trail-blazers-nba-game-preview"
+    }
+   ]
+  },
+  {
+   "name": "That's Not Me (The Beach Boys song)",
+   "change": 354477.1,
+   "week": 326484.2,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 38
+    },
+    {
+     "date": "2026-12-20",
+     "views": 36
+    },
+    {
+     "date": "2026-12-21",
+     "views": 29
+    },
+    {
+     "date": "2026-12-22",
+     "views": 23
+    },
+    {
+     "date": "2026-12-23",
+     "views": 35
+    },
+    {
+     "date": "2026-12-24",
+     "views": 35
+    },
+    {
+     "date": "2026-12-25",
+     "views": 124102
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/That%27s_Not_Me_%28The_Beach_Boys_song%29"
+    }
+   ]
+  },
+  {
+   "name": "ipswich town vs brentford f.c. standings",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 5000,
+   "queries": [
+    "ipswich town vs brentford f.c. standings"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Hull City vs Liverpool: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0p87t"
+    },
+    {
+     "title": "Ipswich 0-0 Brentford (Dec 26, 2026) Game Analysis",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879196"
+    },
+    {
+     "title": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
+     "url": "https://www.skysports.com/football/live-blog/13626718/ipswich-vs-brentford-live-premier-league-match-updates-team-news-and-score"
+    }
+   ]
+  },
+  {
+   "name": "Bel Powley",
+   "change": 3538.5,
+   "week": 5759.8,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 1864
+    },
+    {
+     "date": "2026-12-20",
+     "views": 1903
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1833
+    },
+    {
+     "date": "2026-12-22",
+     "views": 2927
+    },
+    {
+     "date": "2026-12-23",
+     "views": 2344
+    },
+    {
+     "date": "2026-12-24",
+     "views": 3002
+    },
+    {
+     "date": "2026-12-25",
+     "views": 109227
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Bel_Powley"
+    }
+   ]
+  },
+  {
+   "name": "Anthony Davis",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 2364
+    },
+    {
+     "date": "2026-12-20",
+     "views": 1809
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1565
+    },
+    {
+     "date": "2026-12-22",
+     "views": 1498
+    },
+    {
+     "date": "2026-12-23",
+     "views": 2442
+    },
+    {
+     "date": "2026-12-24",
+     "views": 1565
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1699
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "anthony davis"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+    },
+    {
+     "title": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+     "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days"
+    },
+    {
+     "title": "Are Anthony Davis, Kyshawn George playing today? Wizards vs. Trail Blazers injury report",
+     "url": "https://sports.yahoo.com/nba/articles/anthony-davis-kyshawn-george-playing-162523427.html"
+    },
+    {
+     "title": "Wizards Notes: Davis, Coulibaly, George, Riley, Dybantsa, Ukomadu",
+     "url": "https://www.hoopsrumors.com/2026/12/wizards-notes-davis-coulibaly-george-riley-dybantsa-ukomadu.html"
+    }
+   ]
+  },
+  {
+   "name": "Janet McTeer",
+   "change": 1028.4,
+   "week": 1453.1,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 5240
+    },
+    {
+     "date": "2026-12-20",
+     "views": 6389
+    },
+    {
+     "date": "2026-12-21",
+     "views": 6831
+    },
+    {
+     "date": "2026-12-22",
+     "views": 7151
+    },
+    {
+     "date": "2026-12-23",
+     "views": 6571
+    },
+    {
+     "date": "2026-12-24",
+     "views": 7212
+    },
+    {
+     "date": "2026-12-25",
+     "views": 81383
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Janet_McTeer"
+    }
+   ]
+  },
+  {
+   "name": "Chip Kelly",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 925
+    },
+    {
+     "date": "2026-12-20",
+     "views": 828
+    },
+    {
+     "date": "2026-12-21",
+     "views": 894
+    },
+    {
+     "date": "2026-12-22",
+     "views": 801
+    },
+    {
+     "date": "2026-12-23",
+     "views": 699
+    },
+    {
+     "date": "2026-12-24",
+     "views": 657
+    },
+    {
+     "date": "2026-12-25",
+     "views": 716
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "chip kelly"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Chip_Kelly"
+    },
+    {
+     "title": "Oregon Ducks discuss coach Dan Lanning and offensive coordinator Chip Kelly's personal alignment",
+     "url": "https://sports.yahoo.com/general/videos/oregon-ducks-discuss-coach-dan-061832030.html"
+    },
+    {
+     "title": "Oregon's hire of Chip Kelly was MASSIVE for Duck fans after letdown of '26 season, stage set for '27",
+     "url": "https://www.centraloregondaily.com/sports/oregon_ducks/oregons-hire-of-chip-kelly-was-massive-for-duck-fans-after-letdown-of-26-season/video_6940bb39-892c-579f-b511-4b57b0de3011.html"
+    },
+    {
+     "title": "Column: Chip Kelly\u2019s Oregon homecoming isn\u2019t about nostalgia",
+     "url": "https://www.heraldandnews.com/sports/column-chip-kelly-s-oregon-homecoming-isn-t-about-nostalgia/article_5ce1fe5e-841e-4631-b51c-83551d23f906.html"
+    }
+   ]
+  },
+  {
+   "name": "Lewis Cope",
+   "change": 33094.9,
+   "week": 6730.8,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 1142
+    },
+    {
+     "date": "2026-12-20",
+     "views": 661
+    },
+    {
+     "date": "2026-12-21",
+     "views": 313
+    },
+    {
+     "date": "2026-12-22",
+     "views": 251
+    },
+    {
+     "date": "2026-12-23",
+     "views": 210
+    },
+    {
+     "date": "2026-12-24",
+     "views": 235
+    },
+    {
+     "date": "2026-12-25",
+     "views": 78008
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Lewis_Cope"
+    }
+   ]
+  },
+  {
+   "name": "Jason Statham",
+   "change": 21.6,
+   "week": 12.1,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "views": 11175
+    },
+    {
+     "date": "2026-12-20",
+     "views": 13200
+    },
+    {
+     "date": "2026-12-21",
+     "views": 10077
+    },
+    {
+     "date": "2026-12-22",
+     "views": 8663
+    },
+    {
+     "date": "2026-12-23",
+     "views": 9881
+    },
+    {
+     "date": "2026-12-24",
+     "views": 10301
+    },
+    {
+     "date": "2026-12-25",
+     "views": 12522
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "jason statham"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Jason_Statham"
+    },
+    {
+     "title": "Jason Statham Takes on a \u2018Tulsa King\u2019 Star in Free Streaming\u2019s Newest Thriller",
+     "url": "https://collider.com/jason-statham-homefront-streaming-plex-january-2026/"
+    },
+    {
+     "title": "Jason Statham's 100-Minute \"Rambo Meets The Equalizer\" Action Thriller Is Being Wiped From Free Streaming",
+     "url": "https://movieweb.com/redemption-jason-statham-leaving-tubi-december-29/"
+    },
+    {
+     "title": "Jason Statham Meets 'Reacher' in 100-Minute Action Thriller That Shoots Onto Netflix Next Month",
+     "url": "https://www.imdb.com/news/ni66156533/?ref_=int_nwr_4"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "matthew golden",
-   "traffic": 2000
-  },
-  {
-   "query": "christian watson",
-   "traffic": 2000
-  },
-  {
-   "query": "super bowl 2027",
-   "traffic": 2000
-  },
-  {
-   "query": "tyron hopper",
-   "traffic": 1000
-  },
-  {
-   "query": "greta gerwig",
-   "traffic": 1000
-  },
-  {
-   "query": "jonathan gannon",
-   "traffic": 10000
-  },
-  {
-   "query": "wemby injury",
-   "traffic": 1000
-  },
-  {
-   "query": "coinbase exploit 80 million",
+   "query": "jo frost",
    "traffic": 200
   },
   {
-   "query": "heat vs celtics",
+   "query": "sophie cunningham omitted viral list",
+   "traffic": 200
+  },
+  {
+   "query": "amazon action movie streaming success",
+   "traffic": 200
+  },
+  {
+   "query": "anthony davis",
+   "traffic": 1000
+  },
+  {
+   "query": "jason statham",
+   "traffic": 1000
+  },
+  {
+   "query": "chip kelly",
+   "traffic": 1000
+  },
+  {
+   "query": "virginia tech football",
+   "traffic": 500
+  },
+  {
+   "query": "ipswich town vs brentford f.c. standings",
+   "traffic": 5000
+  },
+  {
+   "query": "trail blazers vs wizards",
    "traffic": 20000
   },
   {
-   "query": "xavier mckinney",
+   "query": "taylor sheridan tulsa king season 5",
    "traffic": 1000
   }
  ]
