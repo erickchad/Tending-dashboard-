@@ -1,0 +1,519 @@
+{
+ "updated": "2026-12-27T18:29:46+00:00",
+ "data_through": "2026-12-26",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Jaxon Smith-Njigba",
+   "change": 1889.0,
+   "week": 463.1,
+   "history": [
+    {
+     "date": "2026-12-20",
+     "views": 9999
+    },
+    {
+     "date": "2026-12-21",
+     "views": 3888
+    },
+    {
+     "date": "2026-12-22",
+     "views": 2392
+    },
+    {
+     "date": "2026-12-23",
+     "views": 2123
+    },
+    {
+     "date": "2026-12-24",
+     "views": 2905
+    },
+    {
+     "date": "2026-12-25",
+     "views": 2831
+    },
+    {
+     "date": "2026-12-26",
+     "views": 56309
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Jaxon_Smith-Njigba"
+    }
+   ]
+  },
+  {
+   "name": "David Bailey",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-20",
+     "views": 372
+    },
+    {
+     "date": "2026-12-21",
+     "views": 338
+    },
+    {
+     "date": "2026-12-22",
+     "views": 307
+    },
+    {
+     "date": "2026-12-23",
+     "views": 274
+    },
+    {
+     "date": "2026-12-24",
+     "views": 314
+    },
+    {
+     "date": "2026-12-25",
+     "views": 421
+    },
+    {
+     "date": "2026-12-26",
+     "views": 409
+    }
+   ],
+   "traffic": 5000,
+   "queries": [
+    "david bailey"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/David_Bailey"
+    },
+    {
+     "title": "Kearse rooting for Jets' Bailey to break his rookie sack record",
+     "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record"
+    },
+    {
+     "title": "Jevon Kearse actively rooting for Jets' David Bailey to break NFL rookie sack record",
+     "url": "https://sports.yahoo.com/nfl/article/jevon-kearse-actively-rooting-for-jets-david-bailey-to-break-nfl-rookie-sack-record-231527129.html"
+    },
+    {
+     "title": "Jets' David Bailey: Set to play in Week 16",
+     "url": "https://www.cbssports.com/fantasy/football/news/jets-david-bailey-set-to-play-in-week-16/"
+    }
+   ]
+  },
+  {
+   "name": "Akane Araki",
+   "change": 41328.9,
+   "week": 25257.3,
+   "history": [
+    {
+     "date": "2026-12-20",
+     "views": 232
+    },
+    {
+     "date": "2026-12-21",
+     "views": 77
+    },
+    {
+     "date": "2026-12-22",
+     "views": 29
+    },
+    {
+     "date": "2026-12-23",
+     "views": 442
+    },
+    {
+     "date": "2026-12-24",
+     "views": 53
+    },
+    {
+     "date": "2026-12-25",
+     "views": 142
+    },
+    {
+     "date": "2026-12-26",
+     "views": 58829
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Akane_Araki"
+    }
+   ]
+  },
+  {
+   "name": "palace vs arsenal",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 5000,
+   "queries": [
+    "palace vs arsenal"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Crystal Palace v Arsenal: Premier League \u2013 live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live"
+    },
+    {
+     "title": "Arsenal face off with Crystal Palace in the English Premier League today - Here\u2019s how fans can stream the mat",
+     "url": "https://www.oregonlive.com/tv/2026/12/arsenal-face-off-with-crystal-palace-in-the-english-premier-league-today-heres-how-fans-can-stream-the-match-for-free.html"
+    },
+    {
+     "title": "Preview: Crystal Palace v Arsenal",
+     "url": "https://www.arsenal.com/news/preview-crystal-palace-v-arsenal-aCR755K7hsl8"
+    }
+   ]
+  },
+  {
+   "name": "Dominic McLaughlin",
+   "change": 802.3,
+   "week": 3034.4,
+   "history": [
+    {
+     "date": "2026-12-20",
+     "views": 3791
+    },
+    {
+     "date": "2026-12-21",
+     "views": 3391
+    },
+    {
+     "date": "2026-12-22",
+     "views": 4624
+    },
+    {
+     "date": "2026-12-23",
+     "views": 3190
+    },
+    {
+     "date": "2026-12-24",
+     "views": 1557
+    },
+    {
+     "date": "2026-12-25",
+     "views": 13169
+    },
+    {
+     "date": "2026-12-26",
+     "views": 118825
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin"
+    }
+   ]
+  },
+  {
+   "name": "Jacoby Brissett",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-20",
+     "views": 5755
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1368
+    },
+    {
+     "date": "2026-12-22",
+     "views": 813
+    },
+    {
+     "date": "2026-12-23",
+     "views": 498
+    },
+    {
+     "date": "2026-12-24",
+     "views": 476
+    },
+    {
+     "date": "2026-12-25",
+     "views": 523
+    },
+    {
+     "date": "2026-12-26",
+     "views": 585
+    }
+   ],
+   "traffic": 2000,
+   "queries": [
+    "jacoby brissett"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Jacoby_Brissett"
+    },
+    {
+     "title": "How will the Browns pressure QB Jacoby Brissett? | Burning Questions",
+     "url": "https://www.clevelandbrowns.com/news/how-will-the-browns-pressure-qb-jacoby-brissett-burning-questions"
+    },
+    {
+     "title": "Ravens' Jacoby Brissett: Could start final three games",
+     "url": "https://www.cbssports.com/fantasy/football/news/ravens-jacoby-brissett-could-start-final-three-games/"
+    },
+    {
+     "title": "Jacoby Brissett Expected to be starter rest of season",
+     "url": "https://www.thefantasyfootballers.com/news/655400/jacoby-brissett-expected-to-be-starter-rest-of-season/"
+    }
+   ]
+  },
+  {
+   "name": "2026 Chandigarh Municipal Corporation election",
+   "change": 929.8,
+   "week": 7343.6,
+   "history": [
+    {
+     "date": "2026-12-20",
+     "views": 1038
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1666
+    },
+    {
+     "date": "2026-12-22",
+     "views": 3499
+    },
+    {
+     "date": "2026-12-23",
+     "views": 10064
+    },
+    {
+     "date": "2026-12-24",
+     "views": 7981
+    },
+    {
+     "date": "2026-12-25",
+     "views": 7503
+    },
+    {
+     "date": "2026-12-26",
+     "views": 77265
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election"
+    }
+   ]
+  },
+  {
+   "name": "Lamar Jackson",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-20",
+     "views": 2643
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1895
+    },
+    {
+     "date": "2026-12-22",
+     "views": 1580
+    },
+    {
+     "date": "2026-12-23",
+     "views": 1537
+    },
+    {
+     "date": "2026-12-24",
+     "views": 1597
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1678
+    },
+    {
+     "date": "2026-12-26",
+     "views": 2206
+    }
+   ],
+   "traffic": 2000,
+   "queries": [
+    "lamar jackson"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Lamar_Jackson"
+    },
+    {
+     "title": "Lamar Jackson Has 'Power to Dictate' Trade or New Contract, Ravens Rumors Reveal amid Injury Rehab",
+     "url": "https://bleacherreport.com/articles/25549310-lamar-jackson-has-power-dictate-trade-or-new-contract-ravens-rumors-reveal-amid-injury-rehab"
+    },
+    {
+     "title": "Lamar Jackson (thumb) likely done for the year",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/lamar-jackson-thumb-likely-done-for-the-year"
+    },
+    {
+     "title": "Lamar Jackson\u2019s Future With Ravens Remains Uncertain; Latest On HC Jesse Minter",
+     "url": "https://www.profootballrumors.com/2026/12/lamar-jacksons-future-with-ravens-remains-uncertain-latest-on-hc-jesse-minter"
+    }
+   ]
+  },
+  {
+   "name": "Zakk Wylde",
+   "change": 3477.5,
+   "week": 12030.4,
+   "history": [
+    {
+     "date": "2026-12-20",
+     "views": 1016
+    },
+    {
+     "date": "2026-12-21",
+     "views": 1155
+    },
+    {
+     "date": "2026-12-22",
+     "views": 1084
+    },
+    {
+     "date": "2026-12-23",
+     "views": 1492
+    },
+    {
+     "date": "2026-12-24",
+     "views": 1745
+    },
+    {
+     "date": "2026-12-25",
+     "views": 3445
+    },
+    {
+     "date": "2026-12-26",
+     "views": 123245
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Zakk_Wylde"
+    }
+   ]
+  },
+  {
+   "name": "patriots game today",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
+   "queries": [
+    "patriots game today"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
+     "url": "https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week"
+    },
+    {
+     "title": "NFL Network: Drake Maye expected to practice this week, could play in Patriots' regular-season finale",
+     "url": "https://www.nfl.com/news/patriots-qb-drake-maye-practice-week-18-fibula"
+    },
+    {
+     "title": "Report: Drake Maye is likely to practice next week",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-drake-make-is-likely-to-practice-next-week"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "palace vs arsenal",
+   "traffic": 5000
+  },
+  {
+   "query": "jacoby brissett",
+   "traffic": 2000
+  },
+  {
+   "query": "lamar jackson",
+   "traffic": 2000
+  },
+  {
+   "query": "emeka egbuka",
+   "traffic": 500
+  },
+  {
+   "query": "patriots game today",
+   "traffic": 2000
+  },
+  {
+   "query": "drew allar",
+   "traffic": 500
+  },
+  {
+   "query": "david bailey",
+   "traffic": 5000
+  },
+  {
+   "query": "calais campbell",
+   "traffic": 200
+  },
+  {
+   "query": "silvio rodr\u00edguez",
+   "traffic": 200
+  },
+  {
+   "query": "jaycee horn",
+   "traffic": 200
+  }
+ ]
+}
