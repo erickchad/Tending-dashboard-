@@ -1,0 +1,519 @@
+{
+ "updated": "2026-12-29T20:48:09+00:00",
+ "data_through": "2026-12-28",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Jarman Impey",
+   "change": 1333227.3,
+   "week": 1629522.2,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 9
+    },
+    {
+     "date": "2026-12-23",
+     "views": 11
+    },
+    {
+     "date": "2026-12-24",
+     "views": 12
+    },
+    {
+     "date": "2026-12-25",
+     "views": 15
+    },
+    {
+     "date": "2026-12-26",
+     "views": 21
+    },
+    {
+     "date": "2026-12-27",
+     "views": 11
+    },
+    {
+     "date": "2026-12-28",
+     "views": 146666
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Jarman_Impey"
+    }
+   ]
+  },
+  {
+   "name": "benfica vs sporting",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "benfica vs sporting"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Preview: Benfica vs Sporting Lisbon - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html"
+    },
+    {
+     "title": "Jhon Dur\u00e1n wins fitness race for Lisbon derby against Luis Javier Su\u00e1rez",
+     "url": "https://onefootball.com/en/news/jhon-duran-wins-fitness-race-for-lisbon-derby-against-luis-javier-suarez-44038084"
+    },
+    {
+     "title": "Paulo Fonseca, 800th match: Sporting won't go to the Luz to defend",
+     "url": "https://www.tufutbolero.com/en/news/paulo-fonseca-800th-match-sporting-won-t-go-to-the-luz-to-f420a3"
+    }
+   ]
+  },
+  {
+   "name": "Paul Anka",
+   "change": 2933.8,
+   "week": 3786.6,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 2622
+    },
+    {
+     "date": "2026-12-23",
+     "views": 2353
+    },
+    {
+     "date": "2026-12-24",
+     "views": 2509
+    },
+    {
+     "date": "2026-12-25",
+     "views": 2570
+    },
+    {
+     "date": "2026-12-26",
+     "views": 2722
+    },
+    {
+     "date": "2026-12-27",
+     "views": 3359
+    },
+    {
+     "date": "2026-12-28",
+     "views": 101907
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Paul_Anka"
+    }
+   ]
+  },
+  {
+   "name": "Championship",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 44
+    },
+    {
+     "date": "2026-12-23",
+     "views": 35
+    },
+    {
+     "date": "2026-12-24",
+     "views": 20
+    },
+    {
+     "date": "2026-12-25",
+     "views": 27
+    },
+    {
+     "date": "2026-12-26",
+     "views": 73
+    },
+    {
+     "date": "2026-12-27",
+     "views": 42
+    },
+    {
+     "date": "2026-12-28",
+     "views": 34
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "championship"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Championship"
+    },
+    {
+     "title": "World Darts Championship LIVE! Latest scores, highlights with Luke Littler, Beau Greaves and Michael van Gerwen in action at Alexandra Palace",
+     "url": "https://www.skysports.com/darts/live-blog/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace"
+    },
+    {
+     "title": "PDC World Darts last 16: Beau Greaves v Rob Cross, Luke Littler v Cor Dekker \u2013 live",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live"
+    },
+    {
+     "title": "World Darts Championship LIVE: Updates, scores as Beau Greaves, Luke Littler take to the stage",
+     "url": "https://www.espn.com/darts/story/_/id/50910525/world-darts-championship-live-luke-littler-beau-greaves-fourth-round"
+    }
+   ]
+  },
+  {
+   "name": "Gerard Gallant",
+   "change": 84346.7,
+   "week": 55375.9,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 137
+    },
+    {
+     "date": "2026-12-23",
+     "views": 135
+    },
+    {
+     "date": "2026-12-24",
+     "views": 95
+    },
+    {
+     "date": "2026-12-25",
+     "views": 60
+    },
+    {
+     "date": "2026-12-26",
+     "views": 97
+    },
+    {
+     "date": "2026-12-27",
+     "views": 90
+    },
+    {
+     "date": "2026-12-28",
+     "views": 76002
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Gerard_Gallant"
+    }
+   ]
+  },
+  {
+   "name": "Ger\u00f3nimo Rulli",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 287
+    },
+    {
+     "date": "2026-12-23",
+     "views": 428
+    },
+    {
+     "date": "2026-12-24",
+     "views": 432
+    },
+    {
+     "date": "2026-12-25",
+     "views": 356
+    },
+    {
+     "date": "2026-12-26",
+     "views": 4950
+    },
+    {
+     "date": "2026-12-27",
+     "views": 5051
+    },
+    {
+     "date": "2026-12-28",
+     "views": 1875
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "ger\u00f3nimo rulli"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Ger%C3%B3nimo_Rulli"
+    },
+    {
+     "title": "LIVE Premier League | Brighton naast Tottenham, Donnarumma is na blunders basisplaats kwijt bij Manchester City",
+     "url": "https://www.telegraaf.nl/sport/voetbal/live-premier-league-brighton-naast-tottenham-donnarumma-is-na-blunders-basisplaats-kwijt-bij-manchester-city/166841701.html"
+    },
+    {
+     "title": "LIVE Premier League | Brighton maakt gelijk tegen Spurs na verrassende vrije trap, Leeds United virtueel vierde",
+     "url": "https://www.ad.nl/voetbal/brighton-maakt-gelijk-tegen-spurs-na-verrassende-vrije-trap~a30ffe95/"
+    },
+    {
+     "title": "Praat mee op VP: 4 Nederlanders in de basis bij Tottenham Hotspur - Brighton",
+     "url": "https://voetbal.headliner.nl/item/praat-mee-op-vp-4-nederlanders-in-de-basis-bij-tottenham-hotspur-brighton-voetbalprimeur-723646"
+    }
+   ]
+  },
+  {
+   "name": "Andy Garcia",
+   "change": 1388.3,
+   "week": 2802.3,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 1683
+    },
+    {
+     "date": "2026-12-23",
+     "views": 3009
+    },
+    {
+     "date": "2026-12-24",
+     "views": 2809
+    },
+    {
+     "date": "2026-12-25",
+     "views": 2104
+    },
+    {
+     "date": "2026-12-26",
+     "views": 3244
+    },
+    {
+     "date": "2026-12-27",
+     "views": 3282
+    },
+    {
+     "date": "2026-12-28",
+     "views": 48845
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Andy_Garcia"
+    }
+   ]
+  },
+  {
+   "name": "Washington Supreme Court",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 23
+    },
+    {
+     "date": "2026-12-23",
+     "views": 31
+    },
+    {
+     "date": "2026-12-24",
+     "views": 23
+    },
+    {
+     "date": "2026-12-25",
+     "views": 17
+    },
+    {
+     "date": "2026-12-26",
+     "views": 15
+    },
+    {
+     "date": "2026-12-27",
+     "views": 20
+    },
+    {
+     "date": "2026-12-28",
+     "views": 19
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "washington supreme court"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Washington_Supreme_Court"
+    },
+    {
+     "title": "Washington Supreme Court commissioner denies emergency bid to keep males out of girls' sports",
+     "url": "https://www.foxnews.com/outkick-sports/washington-supreme-court-commissioner-denies-emergency-bid-keep-males-out-girls-sports"
+    },
+    {
+     "title": "Boys in girls\u2019 sports? Seattle schools superintendent says yes",
+     "url": "https://www.thecollegefix.com/boys-in-girls-sports-seattle-schools-superintendent-says-yes/"
+    },
+    {
+     "title": "Letter to the editor: Battle Ground\u2019s school board owes every student an explanation",
+     "url": "http://www.thereflector.com/stories/letter-to-the-editor-battle-grounds-school-board-owes-every-student-an-explanation,425377"
+    }
+   ]
+  },
+  {
+   "name": "Barbara Mandrell",
+   "change": 2336.2,
+   "week": 12132.5,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 566
+    },
+    {
+     "date": "2026-12-23",
+     "views": 893
+    },
+    {
+     "date": "2026-12-24",
+     "views": 1112
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1689
+    },
+    {
+     "date": "2026-12-26",
+     "views": 1713
+    },
+    {
+     "date": "2026-12-27",
+     "views": 2842
+    },
+    {
+     "date": "2026-12-28",
+     "views": 69236
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Barbara_Mandrell"
+    }
+   ]
+  },
+  {
+   "name": "usc vs wisconsin",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 500,
+   "queries": [
+    "usc vs wisconsin"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Pingeton welcomes Big Ten challenge as Badgers prepare for USC",
+     "url": "https://www.channel3000.com/news/pingeton-welcomes-big-ten-challenge-as-badgers-prepare-for-usc/article_3b3bcbc8-3563-43d9-b125-cd8b28f5b477.html"
+    },
+    {
+     "title": "USC women's basketball begins a four-game mini-season",
+     "url": "https://sports.yahoo.com/womens-college-basketball/articles/usc-womens-basketball-begins-four-133537855.html"
+    },
+    {
+     "title": "How to watch No. 4 USC vs. Wisconsin: TV, live stream info, storylines for Tuesday\u2019s game",
+     "url": "https://www.nbcsports.com/womens-college-basketball/news/how-to-watch-no-4-usc-vs-wisconsin-tv-live-stream-info-storylines-for-tuesdays-game"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "popular donut chain closes stores",
+   "traffic": 200
+  },
+  {
+   "query": "donnie walsh lived life fullest",
+   "traffic": 500
+  },
+  {
+   "query": "dartmouth basketball",
+   "traffic": 200
+  },
+  {
+   "query": "benfica vs sporting",
+   "traffic": 1000
+  },
+  {
+   "query": "usc vs wisconsin",
+   "traffic": 500
+  },
+  {
+   "query": "washington supreme court",
+   "traffic": 500
+  },
+  {
+   "query": "barry cutler",
+   "traffic": 5000
+  },
+  {
+   "query": "championship",
+   "traffic": 500
+  },
+  {
+   "query": "x2 roller coaster tear down",
+   "traffic": 200
+  },
+  {
+   "query": "ger\u00f3nimo rulli",
+   "traffic": 500
+  }
+ ]
+}

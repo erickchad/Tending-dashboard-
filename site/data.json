@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-28T23:24:03+00:00",
- "data_through": "2026-12-27",
+ "updated": "2026-12-29T20:48:09+00:00",
+ "data_through": "2026-12-28",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "Beau Greaves",
-   "change": 3713.6,
-   "week": 191.5,
+   "name": "Jarman Impey",
+   "change": 1333227.3,
+   "week": 1629522.2,
    "history": [
     {
-     "date": "2026-12-21",
-     "views": 43219
-    },
-    {
      "date": "2026-12-22",
-     "views": 10513
+     "views": 9
     },
     {
      "date": "2026-12-23",
-     "views": 5717
+     "views": 11
     },
     {
      "date": "2026-12-24",
-     "views": 3419
+     "views": 12
     },
     {
      "date": "2026-12-25",
-     "views": 2267
+     "views": 15
     },
     {
      "date": "2026-12-26",
-     "views": 3303
+     "views": 21
     },
     {
      "date": "2026-12-27",
-     "views": 125964
+     "views": 11
+    },
+    {
+     "date": "2026-12-28",
+     "views": 146666
     }
    ],
    "traffic": null,
@@ -48,47 +48,120 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
+     "url": "https://en.wikipedia.org/wiki/Jarman_Impey"
     }
    ]
   },
   {
-   "name": "Nayib Bukele",
+   "name": "benfica vs sporting",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "benfica vs sporting"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Preview: Benfica vs Sporting Lisbon - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html"
+    },
+    {
+     "title": "Jhon Dur\u00e1n wins fitness race for Lisbon derby against Luis Javier Su\u00e1rez",
+     "url": "https://onefootball.com/en/news/jhon-duran-wins-fitness-race-for-lisbon-derby-against-luis-javier-suarez-44038084"
+    },
+    {
+     "title": "Paulo Fonseca, 800th match: Sporting won't go to the Luz to defend",
+     "url": "https://www.tufutbolero.com/en/news/paulo-fonseca-800th-match-sporting-won-t-go-to-the-luz-to-f420a3"
+    }
+   ]
+  },
+  {
+   "name": "Paul Anka",
+   "change": 2933.8,
+   "week": 3786.6,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 2622
+    },
+    {
+     "date": "2026-12-23",
+     "views": 2353
+    },
+    {
+     "date": "2026-12-24",
+     "views": 2509
+    },
+    {
+     "date": "2026-12-25",
+     "views": 2570
+    },
+    {
+     "date": "2026-12-26",
+     "views": 2722
+    },
+    {
+     "date": "2026-12-27",
+     "views": 3359
+    },
+    {
+     "date": "2026-12-28",
+     "views": 101907
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Paul_Anka"
+    }
+   ]
+  },
+  {
+   "name": "Championship",
    "change": null,
    "week": null,
    "history": [
     {
-     "date": "2026-12-21",
-     "views": 3000
-    },
-    {
      "date": "2026-12-22",
-     "views": 4017
+     "views": 44
     },
     {
      "date": "2026-12-23",
-     "views": 3637
+     "views": 35
     },
     {
      "date": "2026-12-24",
-     "views": 3526
+     "views": 20
     },
     {
      "date": "2026-12-25",
-     "views": 4226
+     "views": 27
     },
     {
      "date": "2026-12-26",
-     "views": 5205
+     "views": 73
     },
     {
      "date": "2026-12-27",
-     "views": 4383
+     "views": 42
+    },
+    {
+     "date": "2026-12-28",
+     "views": 34
     }
    ],
-   "traffic": 10000,
+   "traffic": 500,
    "queries": [
-    "nayib bukele"
+    "championship"
    ],
    "sources": [
     "Wikipedia page views",
@@ -97,54 +170,54 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Nayib_Bukele"
+     "url": "https://en.wikipedia.org/wiki/Championship"
     },
     {
-     "title": "Estados Unidos lanza un ataque contra Cuba, en vivo",
-     "url": "https://cnnespanol.cnn.com/2026/12/28/mundo/live-news/estados-unidos-lanza-un-ataque-contra-cuba-live-trax"
+     "title": "World Darts Championship LIVE! Latest scores, highlights with Luke Littler, Beau Greaves and Michael van Gerwen in action at Alexandra Palace",
+     "url": "https://www.skysports.com/darts/live-blog/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace"
     },
     {
-     "title": "D\u00edaz-Canel asegura que Cuba no es una amenaza y miles de cubanos marchan contra los ataques",
-     "url": "https://www.univision.com/noticias/america-latina/miles-de-cubanos-marchan-contra-los-ataques-de-eeuu-diaz-canel-asegura-que-cuba-no-es-una-amenaza"
+     "title": "PDC World Darts last 16: Beau Greaves v Rob Cross, Luke Littler v Cor Dekker \u2013 live",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live"
     },
     {
-     "title": "El exilio cubano en Miami, rendido ante el ataque a la isla: \u201cTrump les va a meter mano\u201d",
-     "url": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html"
+     "title": "World Darts Championship LIVE: Updates, scores as Beau Greaves, Luke Littler take to the stage",
+     "url": "https://www.espn.com/darts/story/_/id/50910525/world-darts-championship-live-luke-littler-beau-greaves-fourth-round"
     }
    ]
   },
   {
-   "name": "Will Howard (American football)",
-   "change": 1386.0,
-   "week": 264.8,
+   "name": "Gerard Gallant",
+   "change": 84346.7,
+   "week": 55375.9,
    "history": [
     {
-     "date": "2026-12-21",
-     "views": 14118
-    },
-    {
      "date": "2026-12-22",
-     "views": 18608
+     "views": 137
     },
     {
      "date": "2026-12-23",
-     "views": 6771
+     "views": 135
     },
     {
      "date": "2026-12-24",
-     "views": 6677
+     "views": 95
     },
     {
      "date": "2026-12-25",
-     "views": 4148
+     "views": 60
     },
     {
      "date": "2026-12-26",
-     "views": 3466
+     "views": 97
     },
     {
      "date": "2026-12-27",
-     "views": 51505
+     "views": 90
+    },
+    {
+     "date": "2026-12-28",
+     "views": 76002
     }
    ],
    "traffic": null,
@@ -155,69 +228,103 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Will_Howard_%28American_football%29"
+     "url": "https://en.wikipedia.org/wiki/Gerard_Gallant"
     }
    ]
   },
   {
-   "name": "gardner-webb vs south carolina",
+   "name": "Ger\u00f3nimo Rulli",
    "change": null,
    "week": null,
-   "history": [],
-   "traffic": 2000,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 287
+    },
+    {
+     "date": "2026-12-23",
+     "views": 428
+    },
+    {
+     "date": "2026-12-24",
+     "views": 432
+    },
+    {
+     "date": "2026-12-25",
+     "views": 356
+    },
+    {
+     "date": "2026-12-26",
+     "views": 4950
+    },
+    {
+     "date": "2026-12-27",
+     "views": 5051
+    },
+    {
+     "date": "2026-12-28",
+     "views": 1875
+    }
+   ],
+   "traffic": 500,
    "queries": [
-    "gardner-webb vs south carolina"
+    "ger\u00f3nimo rulli"
    ],
    "sources": [
+    "Wikipedia page views",
     "Google Trends"
    ],
    "links": [
     {
-     "title": "No. 1 South Carolina vs. Gardner-Webb preview : Last one before SEC play",
-     "url": "https://247sports.com/college/south-carolina/article/preview-gamecocks-womens-basketball-dawn-staley--294895515/"
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Ger%C3%B3nimo_Rulli"
     },
     {
-     "title": "Women\u2019s Hoops Final Pre-SEC Tuneup Set for Monday",
-     "url": "https://gamecocksonline.com/news/2026/12/27/womens-hoops-final-pre-sec-tuneup-set-for-monday/"
+     "title": "LIVE Premier League | Brighton naast Tottenham, Donnarumma is na blunders basisplaats kwijt bij Manchester City",
+     "url": "https://www.telegraaf.nl/sport/voetbal/live-premier-league-brighton-naast-tottenham-donnarumma-is-na-blunders-basisplaats-kwijt-bij-manchester-city/166841701.html"
     },
     {
-     "title": "South Carolina women's basketball: Five Things to Watch - Gardner-Webb",
-     "url": "https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-womens-basketball-five-things-to-watch-gardner-webb/"
+     "title": "LIVE Premier League | Brighton maakt gelijk tegen Spurs na verrassende vrije trap, Leeds United virtueel vierde",
+     "url": "https://www.ad.nl/voetbal/brighton-maakt-gelijk-tegen-spurs-na-verrassende-vrije-trap~a30ffe95/"
+    },
+    {
+     "title": "Praat mee op VP: 4 Nederlanders in de basis bij Tottenham Hotspur - Brighton",
+     "url": "https://voetbal.headliner.nl/item/praat-mee-op-vp-4-nederlanders-in-de-basis-bij-tottenham-hotspur-brighton-voetbalprimeur-723646"
     }
    ]
   },
   {
-   "name": "A Tale of Two Cities",
-   "change": 690.2,
-   "week": 1406.4,
+   "name": "Andy Garcia",
+   "change": 1388.3,
+   "week": 2802.3,
    "history": [
     {
-     "date": "2026-12-21",
-     "views": 3217
-    },
-    {
      "date": "2026-12-22",
-     "views": 2775
+     "views": 1683
     },
     {
      "date": "2026-12-23",
-     "views": 2552
+     "views": 3009
     },
     {
      "date": "2026-12-24",
-     "views": 2715
+     "views": 2809
     },
     {
      "date": "2026-12-25",
-     "views": 4198
+     "views": 2104
     },
     {
      "date": "2026-12-26",
-     "views": 6133
+     "views": 3244
     },
     {
      "date": "2026-12-27",
-     "views": 48460
+     "views": 3282
+    },
+    {
+     "date": "2026-12-28",
+     "views": 48845
     }
    ],
    "traffic": null,
@@ -228,69 +335,103 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities"
+     "url": "https://en.wikipedia.org/wiki/Andy_Garcia"
     }
    ]
   },
   {
-   "name": "oilers vs capitals",
+   "name": "Washington Supreme Court",
    "change": null,
    "week": null,
-   "history": [],
-   "traffic": 1000,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "views": 23
+    },
+    {
+     "date": "2026-12-23",
+     "views": 31
+    },
+    {
+     "date": "2026-12-24",
+     "views": 23
+    },
+    {
+     "date": "2026-12-25",
+     "views": 17
+    },
+    {
+     "date": "2026-12-26",
+     "views": 15
+    },
+    {
+     "date": "2026-12-27",
+     "views": 20
+    },
+    {
+     "date": "2026-12-28",
+     "views": 19
+    }
+   ],
+   "traffic": 500,
    "queries": [
-    "oilers vs capitals"
+    "washington supreme court"
    ],
    "sources": [
+    "Wikipedia page views",
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Capitals morning skate: Injury updates on three players, Carbery on line-matching against McDavid, and Thompson continues long start streak against Oilers",
-     "url": "https://russianmachineneverbreaks.com/2026/12/28/capitals-morning-skate-injury-updates-carbery-line-matching-mcdavid-thompson-starts-oilers/"
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Washington_Supreme_Court"
     },
     {
-     "title": "First Shift | Dec. 28 vs. EDM",
-     "url": "https://www.nhl.com/capitals/video/first-shift-dec-28-vs-edm-6410258133112"
+     "title": "Washington Supreme Court commissioner denies emergency bid to keep males out of girls' sports",
+     "url": "https://www.foxnews.com/outkick-sports/washington-supreme-court-commissioner-denies-emergency-bid-keep-males-out-girls-sports"
     },
     {
-     "title": "NHL Predictions and Moneyline Picks: Monday, Dec. 28",
-     "url": "https://www.covers.com/nhl/moneyline-picks-dec-28-2026"
+     "title": "Boys in girls\u2019 sports? Seattle schools superintendent says yes",
+     "url": "https://www.thecollegefix.com/boys-in-girls-sports-seattle-schools-superintendent-says-yes/"
+    },
+    {
+     "title": "Letter to the editor: Battle Ground\u2019s school board owes every student an explanation",
+     "url": "http://www.thereflector.com/stories/letter-to-the-editor-battle-grounds-school-board-owes-every-student-an-explanation,425377"
     }
    ]
   },
   {
-   "name": "Bigg Boss Kannada season 13",
-   "change": 645.9,
-   "week": 1352.4,
+   "name": "Barbara Mandrell",
+   "change": 2336.2,
+   "week": 12132.5,
    "history": [
     {
-     "date": "2026-12-21",
-     "views": 6282
-    },
-    {
      "date": "2026-12-22",
-     "views": 8300
+     "views": 566
     },
     {
      "date": "2026-12-23",
-     "views": 12220
+     "views": 893
     },
     {
      "date": "2026-12-24",
-     "views": 4713
+     "views": 1112
     },
     {
      "date": "2026-12-25",
-     "views": 4233
+     "views": 1689
     },
     {
      "date": "2026-12-26",
-     "views": 12233
+     "views": 1713
     },
     {
      "date": "2026-12-27",
-     "views": 91240
+     "views": 2842
+    },
+    {
+     "date": "2026-12-28",
+     "views": 69236
     }
    ],
    "traffic": null,
@@ -301,150 +442,77 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_Kannada_season_13"
+     "url": "https://en.wikipedia.org/wiki/Barbara_Mandrell"
     }
    ]
   },
   {
-   "name": "red wings vs sabres",
+   "name": "usc vs wisconsin",
    "change": null,
    "week": null,
    "history": [],
-   "traffic": 1000,
+   "traffic": 500,
    "queries": [
-    "red wings vs sabres"
+    "usc vs wisconsin"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Detroit Red Wings vs Buffalo Sabres Prediction, Picks & Odds | 28 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/detroit-red-wings-vs-buffalo-sabres-prediction-odds-2026-12-28/"
+     "title": "Pingeton welcomes Big Ten challenge as Badgers prepare for USC",
+     "url": "https://www.channel3000.com/news/pingeton-welcomes-big-ten-challenge-as-badgers-prepare-for-usc/article_3b3bcbc8-3563-43d9-b125-cd8b28f5b477.html"
     },
     {
-     "title": "PREVIEW: Red Wings continue three-game road trip, aim to slow surging Sabres on Monday",
-     "url": "https://www.nhl.com/redwings/news/preview-red-wings-continue-three-game-road-trip-aim-to-slow-surging-sabres-on-monday"
+     "title": "USC women's basketball begins a four-game mini-season",
+     "url": "https://sports.yahoo.com/womens-college-basketball/articles/usc-womens-basketball-begins-four-133537855.html"
     },
     {
-     "title": "Red Wings at Sabres: Notes, Lines, Goalies, How to Watch",
-     "url": "https://sports.yahoo.com/nhl/articles/red-wings-sabres-notes-lines-183447263.html"
-    }
-   ]
-  },
-  {
-   "name": "2027 PDC World Darts Championship",
-   "change": 303.8,
-   "week": 5.3,
-   "history": [
-    {
-     "date": "2026-12-21",
-     "views": 97065
-    },
-    {
-     "date": "2026-12-22",
-     "views": 96379
-    },
-    {
-     "date": "2026-12-23",
-     "views": 98623
-    },
-    {
-     "date": "2026-12-24",
-     "views": 41722
-    },
-    {
-     "date": "2026-12-25",
-     "views": 20071
-    },
-    {
-     "date": "2026-12-26",
-     "views": 25316
-    },
-    {
-     "date": "2026-12-27",
-     "views": 102214
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-    }
-   ]
-  },
-  {
-   "name": "sharks vs jets",
-   "change": null,
-   "week": null,
-   "history": [],
-   "traffic": 1000,
-   "queries": [
-    "sharks vs jets"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "San Jose Sharks vs Winnipeg Jets Prediction, Picks & Odds | 28 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-winnipeg-jets-prediction-odds-2026-12-28/"
-    },
-    {
-     "title": "Sharks at Jets projected lineups",
-     "url": "https://www.nhl.com/news/san-jose-sharks-winnipeg-jets-game-preview-december-28-2026"
-    },
-    {
-     "title": "Line Combinations: Jets vs. Sharks",
-     "url": "https://sports.yahoo.com/nhl/articles/line-combinations-jets-vs-sharks-173319399.html"
+     "title": "How to watch No. 4 USC vs. Wisconsin: TV, live stream info, storylines for Tuesday\u2019s game",
+     "url": "https://www.nbcsports.com/womens-college-basketball/news/how-to-watch-no-4-usc-vs-wisconsin-tv-live-stream-info-storylines-for-tuesdays-game"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "red wings vs sabres",
-   "traffic": 1000
-  },
-  {
-   "query": "sharks vs jets",
-   "traffic": 1000
-  },
-  {
-   "query": "lightning vs hurricanes",
-   "traffic": 500
-  },
-  {
-   "query": "predators vs panthers",
-   "traffic": 500
-  },
-  {
-   "query": "oilers vs capitals",
-   "traffic": 1000
-  },
-  {
-   "query": "nayib bukele",
-   "traffic": 10000
-  },
-  {
-   "query": "gardner-webb vs south carolina",
-   "traffic": 2000
-  },
-  {
-   "query": "carretera",
-   "traffic": 500
-  },
-  {
-   "query": "miami airport",
+   "query": "popular donut chain closes stores",
    "traffic": 200
   },
   {
-   "query": "what is the onion",
+   "query": "donnie walsh lived life fullest",
+   "traffic": 500
+  },
+  {
+   "query": "dartmouth basketball",
+   "traffic": 200
+  },
+  {
+   "query": "benfica vs sporting",
+   "traffic": 1000
+  },
+  {
+   "query": "usc vs wisconsin",
+   "traffic": 500
+  },
+  {
+   "query": "washington supreme court",
+   "traffic": 500
+  },
+  {
+   "query": "barry cutler",
+   "traffic": 5000
+  },
+  {
+   "query": "championship",
+   "traffic": 500
+  },
+  {
+   "query": "x2 roller coaster tear down",
+   "traffic": 200
+  },
+  {
+   "query": "ger\u00f3nimo rulli",
    "traffic": 500
   }
  ]
