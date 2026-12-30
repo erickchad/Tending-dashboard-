@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-29T20:48:09+00:00",
- "data_through": "2026-12-28",
+ "updated": "2026-12-30T23:34:54+00:00",
+ "data_through": "2026-12-29",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "Jarman Impey",
-   "change": 1333227.3,
-   "week": 1629522.2,
+   "name": "Draymond Green",
+   "change": 3024.6,
+   "week": 4130.8,
    "history": [
     {
-     "date": "2026-12-22",
-     "views": 9
-    },
-    {
      "date": "2026-12-23",
-     "views": 11
+     "views": 1144
     },
     {
      "date": "2026-12-24",
-     "views": 12
+     "views": 996
     },
     {
      "date": "2026-12-25",
-     "views": 15
+     "views": 984
     },
     {
      "date": "2026-12-26",
-     "views": 21
+     "views": 2072
     },
     {
      "date": "2026-12-27",
-     "views": 11
+     "views": 1535
     },
     {
      "date": "2026-12-28",
-     "views": 146666
+     "views": 1549
+    },
+    {
+     "date": "2026-12-29",
+     "views": 48400
     }
    ],
    "traffic": null,
@@ -48,471 +48,403 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Jarman_Impey"
+     "url": "https://en.wikipedia.org/wiki/Draymond_Green"
     }
    ]
   },
   {
-   "name": "benfica vs sporting",
+   "name": "pelicans vs pistons",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 10000,
+   "queries": [
+    "pelicans vs pistons"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
+     "url": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans"
+    },
+    {
+     "title": "Jalen Duren injury update: Pistons C returning vs Pelicans tonight",
+     "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/30/jalen-duren-injury-update-pistons-pelicans-tonight/93429395007/"
+    },
+    {
+     "title": "Detroit Pistons Injury Report: Jalen Duren's Status Upgraded Vs. Pelicans",
+     "url": "https://www.si.com/nba/pistons/onsi/detroit-pistons-injury-report-jalen-duren-s-status-upgraded-vs-pelicans-01mb1r0a7a31"
+    }
+   ]
+  },
+  {
+   "name": "Anthony Davis",
+   "change": 2297.8,
+   "week": 1684.1,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "views": 2442
+    },
+    {
+     "date": "2026-12-24",
+     "views": 1565
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1699
+    },
+    {
+     "date": "2026-12-26",
+     "views": 1676
+    },
+    {
+     "date": "2026-12-27",
+     "views": 1628
+    },
+    {
+     "date": "2026-12-28",
+     "views": 1817
+    },
+    {
+     "date": "2026-12-29",
+     "views": 43568
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+    }
+   ]
+  },
+  {
+   "name": "college football playoffs schedule",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
+   "queries": [
+    "college football playoffs schedule"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+     "url": "https://www.ncaa.com/news/football/article/2026-12-30/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+    },
+    {
+     "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Kentucky-Penn State",
+     "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-kentucky-penn-state-142529736.html"
+    },
+    {
+     "title": "College football bowl game predictions: Odds, spread, picks for Pop-Tarts, Holiday and more",
+     "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/"
+    }
+   ]
+  },
+  {
+   "name": "J. J. McCarthy",
+   "change": 1287.8,
+   "week": 2780.0,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "views": 1501
+    },
+    {
+     "date": "2026-12-24",
+     "views": 1081
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1302
+    },
+    {
+     "date": "2026-12-26",
+     "views": 1439
+    },
+    {
+     "date": "2026-12-27",
+     "views": 2461
+    },
+    {
+     "date": "2026-12-28",
+     "views": 3115
+    },
+    {
+     "date": "2026-12-29",
+     "views": 43229
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/J._J._McCarthy"
+    }
+   ]
+  },
+  {
+   "name": "penn state football coach",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
+   "queries": [
+    "penn state football coach"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Ohio State is set to hire Indiana's Buddha Williams as defensive line coach",
+     "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-is-set-to-hire-indianas-buddha-williams-as-defensive-line-coach-295026501/"
+    },
+    {
+     "title": "Ohio State defensive line coach Larry Johnson retires",
+     "url": "https://www.espn.com/college-football/story/_/id/50920920/ohio-state-defensive-line-coach-larry-johnson-retires"
+    },
+    {
+     "title": "Indiana football loses staff member at key position to Ohio State. What we know",
+     "url": "https://sports.yahoo.com/college-football/articles/indiana-football-loses-staff-member-224405574.html"
+    }
+   ]
+  },
+  {
+   "name": "Mazzy Star",
+   "change": 1427.0,
+   "week": 4265.7,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "views": 1689
+    },
+    {
+     "date": "2026-12-24",
+     "views": 1683
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1409
+    },
+    {
+     "date": "2026-12-26",
+     "views": 1630
+    },
+    {
+     "date": "2026-12-27",
+     "views": 1820
+    },
+    {
+     "date": "2026-12-28",
+     "views": 4829
+    },
+    {
+     "date": "2026-12-29",
+     "views": 73737
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
+    }
+   ]
+  },
+  {
+   "name": "William Shatner",
+   "change": -11.8,
+   "week": -28.0,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "views": 11762
+    },
+    {
+     "date": "2026-12-24",
+     "views": 7637
+    },
+    {
+     "date": "2026-12-25",
+     "views": 8436
+    },
+    {
+     "date": "2026-12-26",
+     "views": 9604
+    },
+    {
+     "date": "2026-12-27",
+     "views": 15005
+    },
+    {
+     "date": "2026-12-28",
+     "views": 9609
+    },
+    {
+     "date": "2026-12-29",
+     "views": 8474
+    }
+   ],
+   "traffic": 1000,
+   "queries": [
+    "william shatner"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/William_Shatner"
+    },
+    {
+     "title": "William Shatner, 95, Apologizes for Calling Gordon Ramsay English, Then Jokes About Scottish Food",
+     "url": "https://parade.com/celebrities/william-shatner-95-apologizes-for-calling-gordon-ramsay-english-then-jokes-about-scottish-food"
+    },
+    {
+     "title": "William Shatner Apologizes for Calling Gordon Ramsay English, Then Jokes About the Dish Behind the Chef\u2019s 5-0 Loss",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/william-shatner-apologizes-calling-gordon-183047664.html"
+    },
+    {
+     "title": "TV legend slammed by fans after calling Gordon Ramsay \u2018English\u2019 in bizarre food debate",
+     "url": "https://www.thescottishsun.co.uk/tvandshowbiz/17254271/tv-legend-slammed-gordon-ramsay-english/"
+    }
+   ]
+  },
+  {
+   "name": "Hope Sandoval",
+   "change": 1152.9,
+   "week": 2141.2,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "views": 2174
+    },
+    {
+     "date": "2026-12-24",
+     "views": 2227
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1828
+    },
+    {
+     "date": "2026-12-26",
+     "views": 2076
+    },
+    {
+     "date": "2026-12-27",
+     "views": 2270
+    },
+    {
+     "date": "2026-12-28",
+     "views": 3889
+    },
+    {
+     "date": "2026-12-29",
+     "views": 48724
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Hope_Sandoval"
+    }
+   ]
+  },
+  {
+   "name": "sabres vs panthers",
    "change": null,
    "week": null,
    "history": [],
    "traffic": 1000,
    "queries": [
-    "benfica vs sporting"
+    "sabres vs panthers"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Preview: Benfica vs Sporting Lisbon - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-sporting-lisbon-prediction-team-news-lineups_611907.html"
+     "title": "Sabres at Panthers | How to watch, lineup notes, and storylines",
+     "url": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-florida-panthers-lineup-storylines-x0974"
     },
     {
-     "title": "Jhon Dur\u00e1n wins fitness race for Lisbon derby against Luis Javier Su\u00e1rez",
-     "url": "https://onefootball.com/en/news/jhon-duran-wins-fitness-race-for-lisbon-derby-against-luis-javier-suarez-44038084"
+     "title": "How to watch Buffalo Sabres vs. Florida Panthers: Live stream NHL, TV channel",
+     "url": "https://sports.yahoo.com/nhl/articles/watch-buffalo-sabres-vs-florida-223000679.html"
     },
     {
-     "title": "Paulo Fonseca, 800th match: Sporting won't go to the Luz to defend",
-     "url": "https://www.tufutbolero.com/en/news/paulo-fonseca-800th-match-sporting-won-t-go-to-the-luz-to-f420a3"
-    }
-   ]
-  },
-  {
-   "name": "Paul Anka",
-   "change": 2933.8,
-   "week": 3786.6,
-   "history": [
-    {
-     "date": "2026-12-22",
-     "views": 2622
-    },
-    {
-     "date": "2026-12-23",
-     "views": 2353
-    },
-    {
-     "date": "2026-12-24",
-     "views": 2509
-    },
-    {
-     "date": "2026-12-25",
-     "views": 2570
-    },
-    {
-     "date": "2026-12-26",
-     "views": 2722
-    },
-    {
-     "date": "2026-12-27",
-     "views": 3359
-    },
-    {
-     "date": "2026-12-28",
-     "views": 101907
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Paul_Anka"
-    }
-   ]
-  },
-  {
-   "name": "Championship",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-22",
-     "views": 44
-    },
-    {
-     "date": "2026-12-23",
-     "views": 35
-    },
-    {
-     "date": "2026-12-24",
-     "views": 20
-    },
-    {
-     "date": "2026-12-25",
-     "views": 27
-    },
-    {
-     "date": "2026-12-26",
-     "views": 73
-    },
-    {
-     "date": "2026-12-27",
-     "views": 42
-    },
-    {
-     "date": "2026-12-28",
-     "views": 34
-    }
-   ],
-   "traffic": 500,
-   "queries": [
-    "championship"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Championship"
-    },
-    {
-     "title": "World Darts Championship LIVE! Latest scores, highlights with Luke Littler, Beau Greaves and Michael van Gerwen in action at Alexandra Palace",
-     "url": "https://www.skysports.com/darts/live-blog/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace"
-    },
-    {
-     "title": "PDC World Darts last 16: Beau Greaves v Rob Cross, Luke Littler v Cor Dekker \u2013 live",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live"
-    },
-    {
-     "title": "World Darts Championship LIVE: Updates, scores as Beau Greaves, Luke Littler take to the stage",
-     "url": "https://www.espn.com/darts/story/_/id/50910525/world-darts-championship-live-luke-littler-beau-greaves-fourth-round"
-    }
-   ]
-  },
-  {
-   "name": "Gerard Gallant",
-   "change": 84346.7,
-   "week": 55375.9,
-   "history": [
-    {
-     "date": "2026-12-22",
-     "views": 137
-    },
-    {
-     "date": "2026-12-23",
-     "views": 135
-    },
-    {
-     "date": "2026-12-24",
-     "views": 95
-    },
-    {
-     "date": "2026-12-25",
-     "views": 60
-    },
-    {
-     "date": "2026-12-26",
-     "views": 97
-    },
-    {
-     "date": "2026-12-27",
-     "views": 90
-    },
-    {
-     "date": "2026-12-28",
-     "views": 76002
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Gerard_Gallant"
-    }
-   ]
-  },
-  {
-   "name": "Ger\u00f3nimo Rulli",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-22",
-     "views": 287
-    },
-    {
-     "date": "2026-12-23",
-     "views": 428
-    },
-    {
-     "date": "2026-12-24",
-     "views": 432
-    },
-    {
-     "date": "2026-12-25",
-     "views": 356
-    },
-    {
-     "date": "2026-12-26",
-     "views": 4950
-    },
-    {
-     "date": "2026-12-27",
-     "views": 5051
-    },
-    {
-     "date": "2026-12-28",
-     "views": 1875
-    }
-   ],
-   "traffic": 500,
-   "queries": [
-    "ger\u00f3nimo rulli"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Ger%C3%B3nimo_Rulli"
-    },
-    {
-     "title": "LIVE Premier League | Brighton naast Tottenham, Donnarumma is na blunders basisplaats kwijt bij Manchester City",
-     "url": "https://www.telegraaf.nl/sport/voetbal/live-premier-league-brighton-naast-tottenham-donnarumma-is-na-blunders-basisplaats-kwijt-bij-manchester-city/166841701.html"
-    },
-    {
-     "title": "LIVE Premier League | Brighton maakt gelijk tegen Spurs na verrassende vrije trap, Leeds United virtueel vierde",
-     "url": "https://www.ad.nl/voetbal/brighton-maakt-gelijk-tegen-spurs-na-verrassende-vrije-trap~a30ffe95/"
-    },
-    {
-     "title": "Praat mee op VP: 4 Nederlanders in de basis bij Tottenham Hotspur - Brighton",
-     "url": "https://voetbal.headliner.nl/item/praat-mee-op-vp-4-nederlanders-in-de-basis-bij-tottenham-hotspur-brighton-voetbalprimeur-723646"
-    }
-   ]
-  },
-  {
-   "name": "Andy Garcia",
-   "change": 1388.3,
-   "week": 2802.3,
-   "history": [
-    {
-     "date": "2026-12-22",
-     "views": 1683
-    },
-    {
-     "date": "2026-12-23",
-     "views": 3009
-    },
-    {
-     "date": "2026-12-24",
-     "views": 2809
-    },
-    {
-     "date": "2026-12-25",
-     "views": 2104
-    },
-    {
-     "date": "2026-12-26",
-     "views": 3244
-    },
-    {
-     "date": "2026-12-27",
-     "views": 3282
-    },
-    {
-     "date": "2026-12-28",
-     "views": 48845
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Andy_Garcia"
-    }
-   ]
-  },
-  {
-   "name": "Washington Supreme Court",
-   "change": null,
-   "week": null,
-   "history": [
-    {
-     "date": "2026-12-22",
-     "views": 23
-    },
-    {
-     "date": "2026-12-23",
-     "views": 31
-    },
-    {
-     "date": "2026-12-24",
-     "views": 23
-    },
-    {
-     "date": "2026-12-25",
-     "views": 17
-    },
-    {
-     "date": "2026-12-26",
-     "views": 15
-    },
-    {
-     "date": "2026-12-27",
-     "views": 20
-    },
-    {
-     "date": "2026-12-28",
-     "views": 19
-    }
-   ],
-   "traffic": 500,
-   "queries": [
-    "washington supreme court"
-   ],
-   "sources": [
-    "Wikipedia page views",
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Washington_Supreme_Court"
-    },
-    {
-     "title": "Washington Supreme Court commissioner denies emergency bid to keep males out of girls' sports",
-     "url": "https://www.foxnews.com/outkick-sports/washington-supreme-court-commissioner-denies-emergency-bid-keep-males-out-girls-sports"
-    },
-    {
-     "title": "Boys in girls\u2019 sports? Seattle schools superintendent says yes",
-     "url": "https://www.thecollegefix.com/boys-in-girls-sports-seattle-schools-superintendent-says-yes/"
-    },
-    {
-     "title": "Letter to the editor: Battle Ground\u2019s school board owes every student an explanation",
-     "url": "http://www.thereflector.com/stories/letter-to-the-editor-battle-grounds-school-board-owes-every-student-an-explanation,425377"
-    }
-   ]
-  },
-  {
-   "name": "Barbara Mandrell",
-   "change": 2336.2,
-   "week": 12132.5,
-   "history": [
-    {
-     "date": "2026-12-22",
-     "views": 566
-    },
-    {
-     "date": "2026-12-23",
-     "views": 893
-    },
-    {
-     "date": "2026-12-24",
-     "views": 1112
-    },
-    {
-     "date": "2026-12-25",
-     "views": 1689
-    },
-    {
-     "date": "2026-12-26",
-     "views": 1713
-    },
-    {
-     "date": "2026-12-27",
-     "views": 2842
-    },
-    {
-     "date": "2026-12-28",
-     "views": 69236
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Barbara_Mandrell"
-    }
-   ]
-  },
-  {
-   "name": "usc vs wisconsin",
-   "change": null,
-   "week": null,
-   "history": [],
-   "traffic": 500,
-   "queries": [
-    "usc vs wisconsin"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Pingeton welcomes Big Ten challenge as Badgers prepare for USC",
-     "url": "https://www.channel3000.com/news/pingeton-welcomes-big-ten-challenge-as-badgers-prepare-for-usc/article_3b3bcbc8-3563-43d9-b125-cd8b28f5b477.html"
-    },
-    {
-     "title": "USC women's basketball begins a four-game mini-season",
-     "url": "https://sports.yahoo.com/womens-college-basketball/articles/usc-womens-basketball-begins-four-133537855.html"
-    },
-    {
-     "title": "How to watch No. 4 USC vs. Wisconsin: TV, live stream info, storylines for Tuesday\u2019s game",
-     "url": "https://www.nbcsports.com/womens-college-basketball/news/how-to-watch-no-4-usc-vs-wisconsin-tv-live-stream-info-storylines-for-tuesdays-game"
+     "title": "Buffalo Sabres vs Florida Panthers Prediction, Picks & Odds | 30 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/buffalo-sabres-vs-florida-panthers-prediction-odds-2026-12-30/"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "popular donut chain closes stores",
-   "traffic": 200
-  },
-  {
-   "query": "donnie walsh lived life fullest",
+   "query": "judge allows trump golf vote",
    "traffic": 500
   },
   {
-   "query": "dartmouth basketball",
+   "query": "flooding death valley",
+   "traffic": 500
+  },
+  {
+   "query": "penn state football coach",
+   "traffic": 2000
+  },
+  {
+   "query": "fiesta bowl 2027",
    "traffic": 200
   },
   {
-   "query": "benfica vs sporting",
+   "query": "pelicans vs pistons",
+   "traffic": 10000
+  },
+  {
+   "query": "sabres vs panthers",
    "traffic": 1000
   },
   {
-   "query": "usc vs wisconsin",
+   "query": "william shatner",
+   "traffic": 1000
+  },
+  {
+   "query": "st john's vs providence",
    "traffic": 500
   },
   {
-   "query": "washington supreme court",
-   "traffic": 500
+   "query": "college football playoffs schedule",
+   "traffic": 2000
   },
   {
-   "query": "barry cutler",
-   "traffic": 5000
-  },
-  {
-   "query": "championship",
-   "traffic": 500
-  },
-  {
-   "query": "x2 roller coaster tear down",
-   "traffic": 200
-  },
-  {
-   "query": "ger\u00f3nimo rulli",
+   "query": "meet the fockers 2026",
    "traffic": 500
   }
  ]
