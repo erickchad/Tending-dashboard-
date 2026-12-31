@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-30T23:34:54+00:00",
- "data_through": "2026-12-29",
+ "updated": "2026-12-31T20:33:37+00:00",
+ "data_through": "2026-12-30",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "Draymond Green",
-   "change": 3024.6,
-   "week": 4130.8,
+   "name": "Chizaram Ezenwata",
+   "change": 155596.2,
+   "week": 139489.7,
    "history": [
     {
-     "date": "2026-12-23",
-     "views": 1144
-    },
-    {
      "date": "2026-12-24",
-     "views": 996
+     "views": 29
     },
     {
      "date": "2026-12-25",
-     "views": 984
+     "views": 24
     },
     {
      "date": "2026-12-26",
-     "views": 2072
+     "views": 26
     },
     {
      "date": "2026-12-27",
-     "views": 1535
+     "views": 40
     },
     {
      "date": "2026-12-28",
-     "views": 1549
+     "views": 41
     },
     {
      "date": "2026-12-29",
-     "views": 48400
+     "views": 26
+    },
+    {
+     "date": "2026-12-30",
+     "views": 40481
     }
    ],
    "traffic": null,
@@ -48,266 +48,47 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Draymond_Green"
+     "url": "https://en.wikipedia.org/wiki/Chizaram_Ezenwata"
     }
    ]
   },
   {
-   "name": "pelicans vs pistons",
+   "name": "Nuggets\u2013Timberwolves rivalry",
    "change": null,
    "week": null,
-   "history": [],
-   "traffic": 10000,
-   "queries": [
-    "pelicans vs pistons"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-     "url": "https://www.espn.com/nba/story/_/id/50923822/pistons-center-jalen-duren-return-wednesday-vs-pelicans"
-    },
-    {
-     "title": "Jalen Duren injury update: Pistons C returning vs Pelicans tonight",
-     "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/30/jalen-duren-injury-update-pistons-pelicans-tonight/93429395007/"
-    },
-    {
-     "title": "Detroit Pistons Injury Report: Jalen Duren's Status Upgraded Vs. Pelicans",
-     "url": "https://www.si.com/nba/pistons/onsi/detroit-pistons-injury-report-jalen-duren-s-status-upgraded-vs-pelicans-01mb1r0a7a31"
-    }
-   ]
-  },
-  {
-   "name": "Anthony Davis",
-   "change": 2297.8,
-   "week": 1684.1,
    "history": [
     {
-     "date": "2026-12-23",
-     "views": 2442
-    },
-    {
      "date": "2026-12-24",
-     "views": 1565
+     "views": 21
     },
     {
      "date": "2026-12-25",
-     "views": 1699
+     "views": 36
     },
     {
      "date": "2026-12-26",
-     "views": 1676
+     "views": 40
     },
     {
      "date": "2026-12-27",
-     "views": 1628
+     "views": 25
     },
     {
      "date": "2026-12-28",
-     "views": 1817
+     "views": 71
     },
     {
      "date": "2026-12-29",
-     "views": 43568
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
+     "views": 281
+    },
     {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+     "date": "2026-12-30",
+     "views": 89
     }
-   ]
-  },
-  {
-   "name": "college football playoffs schedule",
-   "change": null,
-   "week": null,
-   "history": [],
-   "traffic": 2000,
+   ],
+   "traffic": 5000,
    "queries": [
-    "college football playoffs schedule"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
-     "url": "https://www.ncaa.com/news/football/article/2026-12-30/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-    },
-    {
-     "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Kentucky-Penn State",
-     "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-kentucky-penn-state-142529736.html"
-    },
-    {
-     "title": "College football bowl game predictions: Odds, spread, picks for Pop-Tarts, Holiday and more",
-     "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/"
-    }
-   ]
-  },
-  {
-   "name": "J. J. McCarthy",
-   "change": 1287.8,
-   "week": 2780.0,
-   "history": [
-    {
-     "date": "2026-12-23",
-     "views": 1501
-    },
-    {
-     "date": "2026-12-24",
-     "views": 1081
-    },
-    {
-     "date": "2026-12-25",
-     "views": 1302
-    },
-    {
-     "date": "2026-12-26",
-     "views": 1439
-    },
-    {
-     "date": "2026-12-27",
-     "views": 2461
-    },
-    {
-     "date": "2026-12-28",
-     "views": 3115
-    },
-    {
-     "date": "2026-12-29",
-     "views": 43229
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/J._J._McCarthy"
-    }
-   ]
-  },
-  {
-   "name": "penn state football coach",
-   "change": null,
-   "week": null,
-   "history": [],
-   "traffic": 2000,
-   "queries": [
-    "penn state football coach"
-   ],
-   "sources": [
-    "Google Trends"
-   ],
-   "links": [
-    {
-     "title": "Ohio State is set to hire Indiana's Buddha Williams as defensive line coach",
-     "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-is-set-to-hire-indianas-buddha-williams-as-defensive-line-coach-295026501/"
-    },
-    {
-     "title": "Ohio State defensive line coach Larry Johnson retires",
-     "url": "https://www.espn.com/college-football/story/_/id/50920920/ohio-state-defensive-line-coach-larry-johnson-retires"
-    },
-    {
-     "title": "Indiana football loses staff member at key position to Ohio State. What we know",
-     "url": "https://sports.yahoo.com/college-football/articles/indiana-football-loses-staff-member-224405574.html"
-    }
-   ]
-  },
-  {
-   "name": "Mazzy Star",
-   "change": 1427.0,
-   "week": 4265.7,
-   "history": [
-    {
-     "date": "2026-12-23",
-     "views": 1689
-    },
-    {
-     "date": "2026-12-24",
-     "views": 1683
-    },
-    {
-     "date": "2026-12-25",
-     "views": 1409
-    },
-    {
-     "date": "2026-12-26",
-     "views": 1630
-    },
-    {
-     "date": "2026-12-27",
-     "views": 1820
-    },
-    {
-     "date": "2026-12-28",
-     "views": 4829
-    },
-    {
-     "date": "2026-12-29",
-     "views": 73737
-    }
-   ],
-   "traffic": null,
-   "queries": [],
-   "sources": [
-    "Wikipedia page views"
-   ],
-   "links": [
-    {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Mazzy_Star"
-    }
-   ]
-  },
-  {
-   "name": "William Shatner",
-   "change": -11.8,
-   "week": -28.0,
-   "history": [
-    {
-     "date": "2026-12-23",
-     "views": 11762
-    },
-    {
-     "date": "2026-12-24",
-     "views": 7637
-    },
-    {
-     "date": "2026-12-25",
-     "views": 8436
-    },
-    {
-     "date": "2026-12-26",
-     "views": 9604
-    },
-    {
-     "date": "2026-12-27",
-     "views": 15005
-    },
-    {
-     "date": "2026-12-28",
-     "views": 9609
-    },
-    {
-     "date": "2026-12-29",
-     "views": 8474
-    }
-   ],
-   "traffic": 1000,
-   "queries": [
-    "william shatner"
+    "nuggets vs timberwolves"
    ],
    "sources": [
     "Wikipedia page views",
@@ -316,54 +97,54 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/William_Shatner"
+     "url": "https://en.wikipedia.org/wiki/Nuggets%E2%80%93Timberwolves_rivalry"
     },
     {
-     "title": "William Shatner, 95, Apologizes for Calling Gordon Ramsay English, Then Jokes About Scottish Food",
-     "url": "https://parade.com/celebrities/william-shatner-95-apologizes-for-calling-gordon-ramsay-english-then-jokes-about-scottish-food"
+     "title": "Game Preview #35: Wolves vs. Nuggets Discussion Thread",
+     "url": "https://www.canishoopus.com/timberwolves-game-previews/73517/game-preview-35-minnesota-timberwolves-vs-denver-nuggets-discussion-thread"
     },
     {
-     "title": "William Shatner Apologizes for Calling Gordon Ramsay English, Then Jokes About the Dish Behind the Chef\u2019s 5-0 Loss",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/william-shatner-apologizes-calling-gordon-183047664.html"
+     "title": "Yahoo Perfect 5: Nikola Joki\u0107 and Jamal Murray lead my Nuggets-Timberwolves lineup for Thursday",
+     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-nikola-jokic-and-jamal-murray-lead-my-nuggets-timberwolves-lineup-for-thursday-192651003.html"
     },
     {
-     "title": "TV legend slammed by fans after calling Gordon Ramsay \u2018English\u2019 in bizarre food debate",
-     "url": "https://www.thescottishsun.co.uk/tvandshowbiz/17254271/tv-legend-slammed-gordon-ramsay-english/"
+     "title": "Rudy Gobert, Jaden McDaniels and the Wolves continue magical hold over the Nuggets - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7895751/2026/12/29/rudy-gobert-jaden-mcdaniels-timberwolves-win-nuggets/"
     }
    ]
   },
   {
-   "name": "Hope Sandoval",
-   "change": 1152.9,
-   "week": 2141.2,
+   "name": "Gene Wilder",
+   "change": 496.1,
+   "week": 1306.8,
    "history": [
     {
-     "date": "2026-12-23",
-     "views": 2174
-    },
-    {
      "date": "2026-12-24",
-     "views": 2227
+     "views": 3862
     },
     {
      "date": "2026-12-25",
-     "views": 1828
+     "views": 5101
     },
     {
      "date": "2026-12-26",
-     "views": 2076
+     "views": 5466
     },
     {
      "date": "2026-12-27",
-     "views": 2270
+     "views": 4291
     },
     {
      "date": "2026-12-28",
-     "views": 3889
+     "views": 25310
     },
     {
      "date": "2026-12-29",
-     "views": 48724
+     "views": 9115
+    },
+    {
+     "date": "2026-12-30",
+     "views": 54332
     }
    ],
    "traffic": null,
@@ -374,78 +155,365 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Hope_Sandoval"
+     "url": "https://en.wikipedia.org/wiki/Gene_Wilder"
     }
    ]
   },
   {
-   "name": "sabres vs panthers",
+   "name": "stock market futures",
    "change": null,
    "week": null,
    "history": [],
    "traffic": 1000,
    "queries": [
-    "sabres vs panthers"
+    "stock market futures"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Sabres at Panthers | How to watch, lineup notes, and storylines",
-     "url": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-florida-panthers-lineup-storylines-x0974"
+     "title": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026"
     },
     {
-     "title": "How to watch Buffalo Sabres vs. Florida Panthers: Live stream NHL, TV channel",
-     "url": "https://sports.yahoo.com/nhl/articles/watch-buffalo-sabres-vs-florida-223000679.html"
+     "title": "Oil prices jump as President Trump reportedly weighs military strikes on Iran",
+     "url": "https://www.foxbusiness.com/video/6410357363112"
     },
     {
-     "title": "Buffalo Sabres vs Florida Panthers Prediction, Picks & Odds | 30 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/buffalo-sabres-vs-florida-panthers-prediction-odds-2026-12-30/"
+     "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
+     "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html"
+    }
+   ]
+  },
+  {
+   "name": "Green",
+   "change": 2878.9,
+   "week": 3395.3,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 1373
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1408
+    },
+    {
+     "date": "2026-12-26",
+     "views": 1512
+    },
+    {
+     "date": "2026-12-27",
+     "views": 1829
+    },
+    {
+     "date": "2026-12-28",
+     "views": 1530
+    },
+    {
+     "date": "2026-12-29",
+     "views": 1611
+    },
+    {
+     "date": "2026-12-30",
+     "views": 47990
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Green"
+    }
+   ]
+  },
+  {
+   "name": "tennessee vs texas a&m",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 500,
+   "queries": [
+    "tennessee vs texas a&m"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "WBB Preview: RV/RV Lady Vols at Texas A&M",
+     "url": "https://utsports.com/news/2026/12/29/womens-basketball-wbb-preview-rv-rv-lady-vols-at-texas-am"
+    },
+    {
+     "title": "Lady Vols and Aggies to start SEC play",
+     "url": "https://247sports.com/college/tennessee/article/lady-vols-and-aggies-to-start-sec-play-295035847/"
+    },
+    {
+     "title": "Lady Vols basketball vs Texas A&M live updates, score, how to watch SEC opener",
+     "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/womens-basketball/2026/12/31/lady-vols-basketball-vs-texas-am-live-updates-score-sec--live/93388222007/"
+    }
+   ]
+  },
+  {
+   "name": "Di\u00f3genes (footballer, born 2001)",
+   "change": 3886.1,
+   "week": 1566050.0,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 10
+    },
+    {
+     "date": "2026-12-25",
+     "views": 12
+    },
+    {
+     "date": "2026-12-26",
+     "views": 11
+    },
+    {
+     "date": "2026-12-27",
+     "views": 23
+    },
+    {
+     "date": "2026-12-28",
+     "views": 11
+    },
+    {
+     "date": "2026-12-29",
+     "views": 3929
+    },
+    {
+     "date": "2026-12-30",
+     "views": 156615
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_%28footballer%2C_born_2001%29"
+    }
+   ]
+  },
+  {
+   "name": "Brandon Miller (basketball, born 2002)",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 450
+    },
+    {
+     "date": "2026-12-25",
+     "views": 159
+    },
+    {
+     "date": "2026-12-26",
+     "views": 381
+    },
+    {
+     "date": "2026-12-27",
+     "views": 414
+    },
+    {
+     "date": "2026-12-28",
+     "views": 738
+    },
+    {
+     "date": "2026-12-29",
+     "views": 380
+    },
+    {
+     "date": "2026-12-30",
+     "views": 438
+    }
+   ],
+   "traffic": 200,
+   "queries": [
+    "brandon miller"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Brandon_Miller_%28basketball%2C_born_2002%29"
+    },
+    {
+     "title": "Brandon Miller takes leadership role with surging Charlotte Hornets",
+     "url": "https://andscape.com/features/brandon-miller-hornets-stats-2026-27-lamelo-ball-trade/"
+    },
+    {
+     "title": "Charles Lee Sees Growth in Brandon Miller\u2019s Game Reads",
+     "url": "https://roundtable.io/sports/nba/hornets/news/charles-lee-sees-growth-in-brandon-miller-s-game-reads"
+    },
+    {
+     "title": "Brandon Miller Named Eastern Conference Player Of The Week",
+     "url": "https://hornets.com/news/brandon-miller-named-eastern-conference-player-of-the-week-2"
+    }
+   ]
+  },
+  {
+   "name": "Michael A. Hess",
+   "change": 11254.1,
+   "week": 102087.1,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 62
+    },
+    {
+     "date": "2026-12-25",
+     "views": 69
+    },
+    {
+     "date": "2026-12-26",
+     "views": 92
+    },
+    {
+     "date": "2026-12-27",
+     "views": 83
+    },
+    {
+     "date": "2026-12-28",
+     "views": 106
+    },
+    {
+     "date": "2026-12-29",
+     "views": 558
+    },
+    {
+     "date": "2026-12-30",
+     "views": 63356
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Michael_A._Hess"
+    }
+   ]
+  },
+  {
+   "name": "Jake Renfro",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 6
+    },
+    {
+     "date": "2026-12-25",
+     "views": 8
+    },
+    {
+     "date": "2026-12-26",
+     "views": 184
+    },
+    {
+     "date": "2026-12-27",
+     "views": 22
+    },
+    {
+     "date": "2026-12-28",
+     "views": 12
+    },
+    {
+     "date": "2026-12-29",
+     "views": 7
+    },
+    {
+     "date": "2026-12-30",
+     "views": 2
+    }
+   ],
+   "traffic": 200,
+   "queries": [
+    "jake renfro"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Jake_Renfro"
+    },
+    {
+     "title": "Illini center Jake Renfro announces return for 2027 season",
+     "url": "https://247sports.com/college/illinois/article/illinois-football-center-jake-renfro-return-2027-eighth-season-of-college-football-illinois-head-coach-bret-bielema-294468308/"
+    },
+    {
+     "title": "Illinois center Jake Renfro to return with waiver for eighth season of eligibility in 2027",
+     "url": "https://sports.yahoo.com/college-football/articles/illinois-center-jake-renfro-return-190146188.html"
+    },
+    {
+     "title": "Illinois Starter Makes Rare 8th-Year Decision",
+     "url": "https://heavy.com/sports/mens-college-basketball/illinois-fighting-illini/illinois-jake-renfro-eighth-season-return/"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "judge allows trump golf vote",
+   "query": "tennessee vs texas a&m",
    "traffic": 500
   },
   {
-   "query": "flooding death valley",
-   "traffic": 500
-  },
-  {
-   "query": "penn state football coach",
-   "traffic": 2000
-  },
-  {
-   "query": "fiesta bowl 2027",
+   "query": "brandon miller",
    "traffic": 200
   },
   {
-   "query": "pelicans vs pistons",
-   "traffic": 10000
+   "query": "dennis schroder",
+   "traffic": 200
   },
   {
-   "query": "sabres vs panthers",
+   "query": "john daly",
+   "traffic": 200
+  },
+  {
+   "query": "nuggets vs timberwolves",
+   "traffic": 5000
+  },
+  {
+   "query": "jake renfro",
+   "traffic": 200
+  },
+  {
+   "query": "joe keery",
+   "traffic": 200
+  },
+  {
+   "query": "sza",
+   "traffic": 200
+  },
+  {
+   "query": "john connolly fbi",
+   "traffic": 200
+  },
+  {
+   "query": "stock market futures",
    "traffic": 1000
-  },
-  {
-   "query": "william shatner",
-   "traffic": 1000
-  },
-  {
-   "query": "st john's vs providence",
-   "traffic": 500
-  },
-  {
-   "query": "college football playoffs schedule",
-   "traffic": 2000
-  },
-  {
-   "query": "meet the fockers 2026",
-   "traffic": 500
   }
  ]
 }

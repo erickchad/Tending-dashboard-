@@ -1,0 +1,519 @@
+{
+ "updated": "2026-12-31T20:33:37+00:00",
+ "data_through": "2026-12-30",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Chizaram Ezenwata",
+   "change": 155596.2,
+   "week": 139489.7,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 29
+    },
+    {
+     "date": "2026-12-25",
+     "views": 24
+    },
+    {
+     "date": "2026-12-26",
+     "views": 26
+    },
+    {
+     "date": "2026-12-27",
+     "views": 40
+    },
+    {
+     "date": "2026-12-28",
+     "views": 41
+    },
+    {
+     "date": "2026-12-29",
+     "views": 26
+    },
+    {
+     "date": "2026-12-30",
+     "views": 40481
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Chizaram_Ezenwata"
+    }
+   ]
+  },
+  {
+   "name": "Nuggets\u2013Timberwolves rivalry",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 21
+    },
+    {
+     "date": "2026-12-25",
+     "views": 36
+    },
+    {
+     "date": "2026-12-26",
+     "views": 40
+    },
+    {
+     "date": "2026-12-27",
+     "views": 25
+    },
+    {
+     "date": "2026-12-28",
+     "views": 71
+    },
+    {
+     "date": "2026-12-29",
+     "views": 281
+    },
+    {
+     "date": "2026-12-30",
+     "views": 89
+    }
+   ],
+   "traffic": 5000,
+   "queries": [
+    "nuggets vs timberwolves"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Nuggets%E2%80%93Timberwolves_rivalry"
+    },
+    {
+     "title": "Game Preview #35: Wolves vs. Nuggets Discussion Thread",
+     "url": "https://www.canishoopus.com/timberwolves-game-previews/73517/game-preview-35-minnesota-timberwolves-vs-denver-nuggets-discussion-thread"
+    },
+    {
+     "title": "Yahoo Perfect 5: Nikola Joki\u0107 and Jamal Murray lead my Nuggets-Timberwolves lineup for Thursday",
+     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-nikola-jokic-and-jamal-murray-lead-my-nuggets-timberwolves-lineup-for-thursday-192651003.html"
+    },
+    {
+     "title": "Rudy Gobert, Jaden McDaniels and the Wolves continue magical hold over the Nuggets - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7895751/2026/12/29/rudy-gobert-jaden-mcdaniels-timberwolves-win-nuggets/"
+    }
+   ]
+  },
+  {
+   "name": "Gene Wilder",
+   "change": 496.1,
+   "week": 1306.8,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 3862
+    },
+    {
+     "date": "2026-12-25",
+     "views": 5101
+    },
+    {
+     "date": "2026-12-26",
+     "views": 5466
+    },
+    {
+     "date": "2026-12-27",
+     "views": 4291
+    },
+    {
+     "date": "2026-12-28",
+     "views": 25310
+    },
+    {
+     "date": "2026-12-29",
+     "views": 9115
+    },
+    {
+     "date": "2026-12-30",
+     "views": 54332
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Gene_Wilder"
+    }
+   ]
+  },
+  {
+   "name": "stock market futures",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "stock market futures"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026"
+    },
+    {
+     "title": "Oil prices jump as President Trump reportedly weighs military strikes on Iran",
+     "url": "https://www.foxbusiness.com/video/6410357363112"
+    },
+    {
+     "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
+     "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html"
+    }
+   ]
+  },
+  {
+   "name": "Green",
+   "change": 2878.9,
+   "week": 3395.3,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 1373
+    },
+    {
+     "date": "2026-12-25",
+     "views": 1408
+    },
+    {
+     "date": "2026-12-26",
+     "views": 1512
+    },
+    {
+     "date": "2026-12-27",
+     "views": 1829
+    },
+    {
+     "date": "2026-12-28",
+     "views": 1530
+    },
+    {
+     "date": "2026-12-29",
+     "views": 1611
+    },
+    {
+     "date": "2026-12-30",
+     "views": 47990
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Green"
+    }
+   ]
+  },
+  {
+   "name": "tennessee vs texas a&m",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 500,
+   "queries": [
+    "tennessee vs texas a&m"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "WBB Preview: RV/RV Lady Vols at Texas A&M",
+     "url": "https://utsports.com/news/2026/12/29/womens-basketball-wbb-preview-rv-rv-lady-vols-at-texas-am"
+    },
+    {
+     "title": "Lady Vols and Aggies to start SEC play",
+     "url": "https://247sports.com/college/tennessee/article/lady-vols-and-aggies-to-start-sec-play-295035847/"
+    },
+    {
+     "title": "Lady Vols basketball vs Texas A&M live updates, score, how to watch SEC opener",
+     "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/womens-basketball/2026/12/31/lady-vols-basketball-vs-texas-am-live-updates-score-sec--live/93388222007/"
+    }
+   ]
+  },
+  {
+   "name": "Di\u00f3genes (footballer, born 2001)",
+   "change": 3886.1,
+   "week": 1566050.0,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 10
+    },
+    {
+     "date": "2026-12-25",
+     "views": 12
+    },
+    {
+     "date": "2026-12-26",
+     "views": 11
+    },
+    {
+     "date": "2026-12-27",
+     "views": 23
+    },
+    {
+     "date": "2026-12-28",
+     "views": 11
+    },
+    {
+     "date": "2026-12-29",
+     "views": 3929
+    },
+    {
+     "date": "2026-12-30",
+     "views": 156615
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_%28footballer%2C_born_2001%29"
+    }
+   ]
+  },
+  {
+   "name": "Brandon Miller (basketball, born 2002)",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 450
+    },
+    {
+     "date": "2026-12-25",
+     "views": 159
+    },
+    {
+     "date": "2026-12-26",
+     "views": 381
+    },
+    {
+     "date": "2026-12-27",
+     "views": 414
+    },
+    {
+     "date": "2026-12-28",
+     "views": 738
+    },
+    {
+     "date": "2026-12-29",
+     "views": 380
+    },
+    {
+     "date": "2026-12-30",
+     "views": 438
+    }
+   ],
+   "traffic": 200,
+   "queries": [
+    "brandon miller"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Brandon_Miller_%28basketball%2C_born_2002%29"
+    },
+    {
+     "title": "Brandon Miller takes leadership role with surging Charlotte Hornets",
+     "url": "https://andscape.com/features/brandon-miller-hornets-stats-2026-27-lamelo-ball-trade/"
+    },
+    {
+     "title": "Charles Lee Sees Growth in Brandon Miller\u2019s Game Reads",
+     "url": "https://roundtable.io/sports/nba/hornets/news/charles-lee-sees-growth-in-brandon-miller-s-game-reads"
+    },
+    {
+     "title": "Brandon Miller Named Eastern Conference Player Of The Week",
+     "url": "https://hornets.com/news/brandon-miller-named-eastern-conference-player-of-the-week-2"
+    }
+   ]
+  },
+  {
+   "name": "Michael A. Hess",
+   "change": 11254.1,
+   "week": 102087.1,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 62
+    },
+    {
+     "date": "2026-12-25",
+     "views": 69
+    },
+    {
+     "date": "2026-12-26",
+     "views": 92
+    },
+    {
+     "date": "2026-12-27",
+     "views": 83
+    },
+    {
+     "date": "2026-12-28",
+     "views": 106
+    },
+    {
+     "date": "2026-12-29",
+     "views": 558
+    },
+    {
+     "date": "2026-12-30",
+     "views": 63356
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Michael_A._Hess"
+    }
+   ]
+  },
+  {
+   "name": "Jake Renfro",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "views": 6
+    },
+    {
+     "date": "2026-12-25",
+     "views": 8
+    },
+    {
+     "date": "2026-12-26",
+     "views": 184
+    },
+    {
+     "date": "2026-12-27",
+     "views": 22
+    },
+    {
+     "date": "2026-12-28",
+     "views": 12
+    },
+    {
+     "date": "2026-12-29",
+     "views": 7
+    },
+    {
+     "date": "2026-12-30",
+     "views": 2
+    }
+   ],
+   "traffic": 200,
+   "queries": [
+    "jake renfro"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Jake_Renfro"
+    },
+    {
+     "title": "Illini center Jake Renfro announces return for 2027 season",
+     "url": "https://247sports.com/college/illinois/article/illinois-football-center-jake-renfro-return-2027-eighth-season-of-college-football-illinois-head-coach-bret-bielema-294468308/"
+    },
+    {
+     "title": "Illinois center Jake Renfro to return with waiver for eighth season of eligibility in 2027",
+     "url": "https://sports.yahoo.com/college-football/articles/illinois-center-jake-renfro-return-190146188.html"
+    },
+    {
+     "title": "Illinois Starter Makes Rare 8th-Year Decision",
+     "url": "https://heavy.com/sports/mens-college-basketball/illinois-fighting-illini/illinois-jake-renfro-eighth-season-return/"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "tennessee vs texas a&m",
+   "traffic": 500
+  },
+  {
+   "query": "brandon miller",
+   "traffic": 200
+  },
+  {
+   "query": "dennis schroder",
+   "traffic": 200
+  },
+  {
+   "query": "john daly",
+   "traffic": 200
+  },
+  {
+   "query": "nuggets vs timberwolves",
+   "traffic": 5000
+  },
+  {
+   "query": "jake renfro",
+   "traffic": 200
+  },
+  {
+   "query": "joe keery",
+   "traffic": 200
+  },
+  {
+   "query": "sza",
+   "traffic": 200
+  },
+  {
+   "query": "john connolly fbi",
+   "traffic": 200
+  },
+  {
+   "query": "stock market futures",
+   "traffic": 1000
+  }
+ ]
+}
