@@ -1,0 +1,519 @@
+{
+ "updated": "2027-01-01T20:53:16+00:00",
+ "data_through": "2026-12-31",
+ "status": {
+  "Google Trends": "ok",
+  "Wikipedia page views": "ok"
+ },
+ "topics": [
+  {
+   "name": "Peter Walker (actor)",
+   "change": 204920.9,
+   "week": 979444.4,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "views": 9
+    },
+    {
+     "date": "2026-12-26",
+     "views": 14
+    },
+    {
+     "date": "2026-12-27",
+     "views": 33
+    },
+    {
+     "date": "2026-12-28",
+     "views": 56
+    },
+    {
+     "date": "2026-12-29",
+     "views": 71
+    },
+    {
+     "date": "2026-12-30",
+     "views": 43
+    },
+    {
+     "date": "2026-12-31",
+     "views": 88159
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Peter_Walker_%28actor%29"
+    }
+   ]
+  },
+  {
+   "name": "flyers vs sharks",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 2000,
+   "queries": [
+    "flyers vs sharks"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Flyers at Sharks projected lineups",
+     "url": "https://www.nhl.com/news/philadelphia-flyers-san-jose-sharks-game-preview-january-1-2027"
+    },
+    {
+     "title": "San Jose Sharks vs Philadelphia Flyers: Projected Lineups",
+     "url": "https://sports.yahoo.com/nhl/articles/san-jose-sharks-vs-philadelphia-185517169.html"
+    },
+    {
+     "title": "Philadelphia Flyers vs San Jose Sharks Prediction, Picks & Odds | 01 Jan 2027",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-san-jose-sharks-prediction-odds-2027-01-01/"
+    }
+   ]
+  },
+  {
+   "name": "Sharleen Spiteri",
+   "change": 7826.7,
+   "week": 8445.5,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "views": 602
+    },
+    {
+     "date": "2026-12-26",
+     "views": 666
+    },
+    {
+     "date": "2026-12-27",
+     "views": 734
+    },
+    {
+     "date": "2026-12-28",
+     "views": 686
+    },
+    {
+     "date": "2026-12-29",
+     "views": 595
+    },
+    {
+     "date": "2026-12-30",
+     "views": 649
+    },
+    {
+     "date": "2026-12-31",
+     "views": 51444
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Sharleen_Spiteri"
+    }
+   ]
+  },
+  {
+   "name": "devils vs ducks",
+   "change": null,
+   "week": null,
+   "history": [],
+   "traffic": 1000,
+   "queries": [
+    "devils vs ducks"
+   ],
+   "sources": [
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Devils at Ducks projected lineups",
+     "url": "https://www.nhl.com/news/new-jersey-devils-anaheim-ducks-game-preview-january-1-2027"
+    },
+    {
+     "title": "2026-27 Gamethread #42: New Jersey Devils at Anaheim Ducks",
+     "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-42-jersey-200000652.html"
+    },
+    {
+     "title": "Devils vs Ducks Prediction, Picks & Odds for Tonight's NHL Game",
+     "url": "https://www.covers.com/nhl/devils-vs-ducks-prediction-picks-jan-1-2027"
+    }
+   ]
+  },
+  {
+   "name": "Claire Foy",
+   "change": 1382.0,
+   "week": 1497.9,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "views": 2953
+    },
+    {
+     "date": "2026-12-26",
+     "views": 3472
+    },
+    {
+     "date": "2026-12-27",
+     "views": 4276
+    },
+    {
+     "date": "2026-12-28",
+     "views": 3411
+    },
+    {
+     "date": "2026-12-29",
+     "views": 3214
+    },
+    {
+     "date": "2026-12-30",
+     "views": 3184
+    },
+    {
+     "date": "2026-12-31",
+     "views": 47186
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Claire_Foy"
+    }
+   ]
+  },
+  {
+   "name": "Amanda Serrano",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "views": 803
+    },
+    {
+     "date": "2026-12-26",
+     "views": 371
+    },
+    {
+     "date": "2026-12-27",
+     "views": 441
+    },
+    {
+     "date": "2026-12-28",
+     "views": 487
+    },
+    {
+     "date": "2026-12-29",
+     "views": 295
+    },
+    {
+     "date": "2026-12-30",
+     "views": 344
+    },
+    {
+     "date": "2026-12-31",
+     "views": 500
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "amanda serrano"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Amanda_Serrano"
+    },
+    {
+     "title": "SERRANO VS. FALZON | Post-Fight Press Conference \u2014 MVP",
+     "url": "https://mostvaluablepromotions.com/videos/serrano-vs-falzon-post-fight-press-conference-lrnzy"
+    },
+    {
+     "title": "Amanda Serrano v Skye Falzon UK start time, tale of the tape and undercard",
+     "url": "https://dave.sport/news/amanda-serrano-v-skye-falzon-uk-start-time/"
+    },
+    {
+     "title": "Serrano and Falzon Set San Juan Fight Week Schedule",
+     "url": "https://beritajejaring.co.id/en/serrano-falzon-fight-week-schedule"
+    }
+   ]
+  },
+  {
+   "name": "James Pearce Jr.",
+   "change": 27188.9,
+   "week": 58135.1,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "views": 97
+    },
+    {
+     "date": "2026-12-26",
+     "views": 117
+    },
+    {
+     "date": "2026-12-27",
+     "views": 253
+    },
+    {
+     "date": "2026-12-28",
+     "views": 188
+    },
+    {
+     "date": "2026-12-29",
+     "views": 165
+    },
+    {
+     "date": "2026-12-30",
+     "views": 207
+    },
+    {
+     "date": "2026-12-31",
+     "views": 56488
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/James_Pearce_Jr."
+    }
+   ]
+  },
+  {
+   "name": "Dean Butler (actor)",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "views": 243
+    },
+    {
+     "date": "2026-12-26",
+     "views": 395
+    },
+    {
+     "date": "2026-12-27",
+     "views": 442
+    },
+    {
+     "date": "2026-12-28",
+     "views": 769
+    },
+    {
+     "date": "2026-12-29",
+     "views": 446
+    },
+    {
+     "date": "2026-12-30",
+     "views": 440
+    },
+    {
+     "date": "2026-12-31",
+     "views": 496
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "dean butler"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Dean_Butler_%28actor%29"
+    },
+    {
+     "title": "\u2018Little House on the Prairie\u2019s Dean Butler Reveals Michael Landon\u2019s One Request of Him",
+     "url": "https://www.imdb.com/fr/news/ni66173938/?ref_=nwc_art_perm"
+    },
+    {
+     "title": "Michael Landon Requested Just One Thing From Dean Butler",
+     "url": "https://www.aol.com/articles/michael-landon-requested-just-one-160056000.html"
+    },
+    {
+     "title": "Michael Landon Requested Just One Thing From Dean Butler",
+     "url": "https://www.newsbreak.com/tv-insider-332879323/5102657510544-michael-landon-requested-just-one-thing-from-dean-butler"
+    }
+   ]
+  },
+  {
+   "name": "Michelle Visage",
+   "change": 2318.3,
+   "week": 4903.3,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "views": 827
+    },
+    {
+     "date": "2026-12-26",
+     "views": 993
+    },
+    {
+     "date": "2026-12-27",
+     "views": 1212
+    },
+    {
+     "date": "2026-12-28",
+     "views": 971
+    },
+    {
+     "date": "2026-12-29",
+     "views": 1964
+    },
+    {
+     "date": "2026-12-30",
+     "views": 1711
+    },
+    {
+     "date": "2026-12-31",
+     "views": 41377
+    }
+   ],
+   "traffic": null,
+   "queries": [],
+   "sources": [
+    "Wikipedia page views"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Michelle_Visage"
+    }
+   ]
+  },
+  {
+   "name": "Dick Vitale",
+   "change": null,
+   "week": null,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "views": 480
+    },
+    {
+     "date": "2026-12-26",
+     "views": 3198
+    },
+    {
+     "date": "2026-12-27",
+     "views": 499
+    },
+    {
+     "date": "2026-12-28",
+     "views": 377
+    },
+    {
+     "date": "2026-12-29",
+     "views": 314
+    },
+    {
+     "date": "2026-12-30",
+     "views": 262
+    },
+    {
+     "date": "2026-12-31",
+     "views": 311
+    }
+   ],
+   "traffic": 500,
+   "queries": [
+    "dick vitale"
+   ],
+   "sources": [
+    "Wikipedia page views",
+    "Google Trends"
+   ],
+   "links": [
+    {
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Dick_Vitale"
+    },
+    {
+     "title": "New Cowboys Rumors on Bill Belichick, Mike Tomlin, Potential HC Targets Amid Schottenheimer Buzz",
+     "url": "https://bleacherreport.com/articles/25551816-new-cowboys-rumors-bill-belichick-mike-tomlin-potential-hc-targets-amid-schottenheimer-buzz"
+    },
+    {
+     "title": "AJ: UNC Should be in Just-In-Case Mode",
+     "url": "https://247sports.com/college/north-carolina/article/north-carolina-tar-heels-football-coach-bill-belichick-294993495/"
+    },
+    {
+     "title": "Will Bill Belichick leave UNC Chapel Hill for the NFL?",
+     "url": "https://myfox8.com/sports/football/college-football/will-bill-belichick-leave-unc-chapel-hill-for-the-nfl/"
+    }
+   ]
+  }
+ ],
+ "google_raw": [
+  {
+   "query": "college playoff bracket",
+   "traffic": 500
+  },
+  {
+   "query": "heisman trophy",
+   "traffic": 200
+  },
+  {
+   "query": "dean butler",
+   "traffic": 500
+  },
+  {
+   "query": "dick vitale",
+   "traffic": 500
+  },
+  {
+   "query": "flyers vs sharks",
+   "traffic": 2000
+  },
+  {
+   "query": "devils vs ducks",
+   "traffic": 1000
+  },
+  {
+   "query": "siena basketball",
+   "traffic": 500
+  },
+  {
+   "query": "kyngstonn viliamu-asa",
+   "traffic": 500
+  },
+  {
+   "query": "the debut movie",
+   "traffic": 500
+  },
+  {
+   "query": "amanda serrano",
+   "traffic": 500
+  }
+ ]
+}

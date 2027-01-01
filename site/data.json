@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-31T20:33:37+00:00",
- "data_through": "2026-12-30",
+ "updated": "2027-01-01T20:53:16+00:00",
+ "data_through": "2026-12-31",
  "status": {
   "Google Trends": "ok",
   "Wikipedia page views": "ok"
  },
  "topics": [
   {
-   "name": "Chizaram Ezenwata",
-   "change": 155596.2,
-   "week": 139489.7,
+   "name": "Peter Walker (actor)",
+   "change": 204920.9,
+   "week": 979444.4,
    "history": [
     {
-     "date": "2026-12-24",
-     "views": 29
-    },
-    {
      "date": "2026-12-25",
-     "views": 24
+     "views": 9
     },
     {
      "date": "2026-12-26",
-     "views": 26
+     "views": 14
     },
     {
      "date": "2026-12-27",
-     "views": 40
+     "views": 33
     },
     {
      "date": "2026-12-28",
-     "views": 41
+     "views": 56
     },
     {
      "date": "2026-12-29",
-     "views": 26
+     "views": 71
     },
     {
      "date": "2026-12-30",
-     "views": 40481
+     "views": 43
+    },
+    {
+     "date": "2026-12-31",
+     "views": 88159
     }
    ],
    "traffic": null,
@@ -48,103 +48,69 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Chizaram_Ezenwata"
+     "url": "https://en.wikipedia.org/wiki/Peter_Walker_%28actor%29"
     }
    ]
   },
   {
-   "name": "Nuggets\u2013Timberwolves rivalry",
+   "name": "flyers vs sharks",
    "change": null,
    "week": null,
-   "history": [
-    {
-     "date": "2026-12-24",
-     "views": 21
-    },
-    {
-     "date": "2026-12-25",
-     "views": 36
-    },
-    {
-     "date": "2026-12-26",
-     "views": 40
-    },
-    {
-     "date": "2026-12-27",
-     "views": 25
-    },
-    {
-     "date": "2026-12-28",
-     "views": 71
-    },
-    {
-     "date": "2026-12-29",
-     "views": 281
-    },
-    {
-     "date": "2026-12-30",
-     "views": 89
-    }
-   ],
-   "traffic": 5000,
+   "history": [],
+   "traffic": 2000,
    "queries": [
-    "nuggets vs timberwolves"
+    "flyers vs sharks"
    ],
    "sources": [
-    "Wikipedia page views",
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Nuggets%E2%80%93Timberwolves_rivalry"
+     "title": "Flyers at Sharks projected lineups",
+     "url": "https://www.nhl.com/news/philadelphia-flyers-san-jose-sharks-game-preview-january-1-2027"
     },
     {
-     "title": "Game Preview #35: Wolves vs. Nuggets Discussion Thread",
-     "url": "https://www.canishoopus.com/timberwolves-game-previews/73517/game-preview-35-minnesota-timberwolves-vs-denver-nuggets-discussion-thread"
+     "title": "San Jose Sharks vs Philadelphia Flyers: Projected Lineups",
+     "url": "https://sports.yahoo.com/nhl/articles/san-jose-sharks-vs-philadelphia-185517169.html"
     },
     {
-     "title": "Yahoo Perfect 5: Nikola Joki\u0107 and Jamal Murray lead my Nuggets-Timberwolves lineup for Thursday",
-     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-nikola-jokic-and-jamal-murray-lead-my-nuggets-timberwolves-lineup-for-thursday-192651003.html"
-    },
-    {
-     "title": "Rudy Gobert, Jaden McDaniels and the Wolves continue magical hold over the Nuggets - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7895751/2026/12/29/rudy-gobert-jaden-mcdaniels-timberwolves-win-nuggets/"
+     "title": "Philadelphia Flyers vs San Jose Sharks Prediction, Picks & Odds | 01 Jan 2027",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-san-jose-sharks-prediction-odds-2027-01-01/"
     }
    ]
   },
   {
-   "name": "Gene Wilder",
-   "change": 496.1,
-   "week": 1306.8,
+   "name": "Sharleen Spiteri",
+   "change": 7826.7,
+   "week": 8445.5,
    "history": [
     {
-     "date": "2026-12-24",
-     "views": 3862
-    },
-    {
      "date": "2026-12-25",
-     "views": 5101
+     "views": 602
     },
     {
      "date": "2026-12-26",
-     "views": 5466
+     "views": 666
     },
     {
      "date": "2026-12-27",
-     "views": 4291
+     "views": 734
     },
     {
      "date": "2026-12-28",
-     "views": 25310
+     "views": 686
     },
     {
      "date": "2026-12-29",
-     "views": 9115
+     "views": 595
     },
     {
      "date": "2026-12-30",
-     "views": 54332
+     "views": 649
+    },
+    {
+     "date": "2026-12-31",
+     "views": 51444
     }
    ],
    "traffic": null,
@@ -155,69 +121,69 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Gene_Wilder"
+     "url": "https://en.wikipedia.org/wiki/Sharleen_Spiteri"
     }
    ]
   },
   {
-   "name": "stock market futures",
+   "name": "devils vs ducks",
    "change": null,
    "week": null,
    "history": [],
    "traffic": 1000,
    "queries": [
-    "stock market futures"
+    "devils vs ducks"
    ],
    "sources": [
     "Google Trends"
    ],
    "links": [
     {
-     "title": "Stock Market Today: Dow Retreats, Oil Jumps on Prospect of Fresh Iran Strikes",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026"
+     "title": "Devils at Ducks projected lineups",
+     "url": "https://www.nhl.com/news/new-jersey-devils-anaheim-ducks-game-preview-january-1-2027"
     },
     {
-     "title": "Oil prices jump as President Trump reportedly weighs military strikes on Iran",
-     "url": "https://www.foxbusiness.com/video/6410357363112"
+     "title": "2026-27 Gamethread #42: New Jersey Devils at Anaheim Ducks",
+     "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-42-jersey-200000652.html"
     },
     {
-     "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
-     "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html"
+     "title": "Devils vs Ducks Prediction, Picks & Odds for Tonight's NHL Game",
+     "url": "https://www.covers.com/nhl/devils-vs-ducks-prediction-picks-jan-1-2027"
     }
    ]
   },
   {
-   "name": "Green",
-   "change": 2878.9,
-   "week": 3395.3,
+   "name": "Claire Foy",
+   "change": 1382.0,
+   "week": 1497.9,
    "history": [
     {
-     "date": "2026-12-24",
-     "views": 1373
-    },
-    {
      "date": "2026-12-25",
-     "views": 1408
+     "views": 2953
     },
     {
      "date": "2026-12-26",
-     "views": 1512
+     "views": 3472
     },
     {
      "date": "2026-12-27",
-     "views": 1829
+     "views": 4276
     },
     {
      "date": "2026-12-28",
-     "views": 1530
+     "views": 3411
     },
     {
      "date": "2026-12-29",
-     "views": 1611
+     "views": 3214
     },
     {
      "date": "2026-12-30",
-     "views": 47990
+     "views": 3184
+    },
+    {
+     "date": "2026-12-31",
+     "views": 47186
     }
    ],
    "traffic": null,
@@ -228,69 +194,103 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Green"
+     "url": "https://en.wikipedia.org/wiki/Claire_Foy"
     }
    ]
   },
   {
-   "name": "tennessee vs texas a&m",
+   "name": "Amanda Serrano",
    "change": null,
    "week": null,
-   "history": [],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "views": 803
+    },
+    {
+     "date": "2026-12-26",
+     "views": 371
+    },
+    {
+     "date": "2026-12-27",
+     "views": 441
+    },
+    {
+     "date": "2026-12-28",
+     "views": 487
+    },
+    {
+     "date": "2026-12-29",
+     "views": 295
+    },
+    {
+     "date": "2026-12-30",
+     "views": 344
+    },
+    {
+     "date": "2026-12-31",
+     "views": 500
+    }
+   ],
    "traffic": 500,
    "queries": [
-    "tennessee vs texas a&m"
+    "amanda serrano"
    ],
    "sources": [
+    "Wikipedia page views",
     "Google Trends"
    ],
    "links": [
     {
-     "title": "WBB Preview: RV/RV Lady Vols at Texas A&M",
-     "url": "https://utsports.com/news/2026/12/29/womens-basketball-wbb-preview-rv-rv-lady-vols-at-texas-am"
+     "title": "Wikipedia article",
+     "url": "https://en.wikipedia.org/wiki/Amanda_Serrano"
     },
     {
-     "title": "Lady Vols and Aggies to start SEC play",
-     "url": "https://247sports.com/college/tennessee/article/lady-vols-and-aggies-to-start-sec-play-295035847/"
+     "title": "SERRANO VS. FALZON | Post-Fight Press Conference \u2014 MVP",
+     "url": "https://mostvaluablepromotions.com/videos/serrano-vs-falzon-post-fight-press-conference-lrnzy"
     },
     {
-     "title": "Lady Vols basketball vs Texas A&M live updates, score, how to watch SEC opener",
-     "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/womens-basketball/2026/12/31/lady-vols-basketball-vs-texas-am-live-updates-score-sec--live/93388222007/"
+     "title": "Amanda Serrano v Skye Falzon UK start time, tale of the tape and undercard",
+     "url": "https://dave.sport/news/amanda-serrano-v-skye-falzon-uk-start-time/"
+    },
+    {
+     "title": "Serrano and Falzon Set San Juan Fight Week Schedule",
+     "url": "https://beritajejaring.co.id/en/serrano-falzon-fight-week-schedule"
     }
    ]
   },
   {
-   "name": "Di\u00f3genes (footballer, born 2001)",
-   "change": 3886.1,
-   "week": 1566050.0,
+   "name": "James Pearce Jr.",
+   "change": 27188.9,
+   "week": 58135.1,
    "history": [
     {
-     "date": "2026-12-24",
-     "views": 10
-    },
-    {
      "date": "2026-12-25",
-     "views": 12
+     "views": 97
     },
     {
      "date": "2026-12-26",
-     "views": 11
+     "views": 117
     },
     {
      "date": "2026-12-27",
-     "views": 23
+     "views": 253
     },
     {
      "date": "2026-12-28",
-     "views": 11
+     "views": 188
     },
     {
      "date": "2026-12-29",
-     "views": 3929
+     "views": 165
     },
     {
      "date": "2026-12-30",
-     "views": 156615
+     "views": 207
+    },
+    {
+     "date": "2026-12-31",
+     "views": 56488
     }
    ],
    "traffic": null,
@@ -301,47 +301,47 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_%28footballer%2C_born_2001%29"
+     "url": "https://en.wikipedia.org/wiki/James_Pearce_Jr."
     }
    ]
   },
   {
-   "name": "Brandon Miller (basketball, born 2002)",
+   "name": "Dean Butler (actor)",
    "change": null,
    "week": null,
    "history": [
     {
-     "date": "2026-12-24",
-     "views": 450
-    },
-    {
      "date": "2026-12-25",
-     "views": 159
+     "views": 243
     },
     {
      "date": "2026-12-26",
-     "views": 381
+     "views": 395
     },
     {
      "date": "2026-12-27",
-     "views": 414
+     "views": 442
     },
     {
      "date": "2026-12-28",
-     "views": 738
+     "views": 769
     },
     {
      "date": "2026-12-29",
-     "views": 380
+     "views": 446
     },
     {
      "date": "2026-12-30",
-     "views": 438
+     "views": 440
+    },
+    {
+     "date": "2026-12-31",
+     "views": 496
     }
    ],
-   "traffic": 200,
+   "traffic": 500,
    "queries": [
-    "brandon miller"
+    "dean butler"
    ],
    "sources": [
     "Wikipedia page views",
@@ -350,54 +350,54 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Brandon_Miller_%28basketball%2C_born_2002%29"
+     "url": "https://en.wikipedia.org/wiki/Dean_Butler_%28actor%29"
     },
     {
-     "title": "Brandon Miller takes leadership role with surging Charlotte Hornets",
-     "url": "https://andscape.com/features/brandon-miller-hornets-stats-2026-27-lamelo-ball-trade/"
+     "title": "\u2018Little House on the Prairie\u2019s Dean Butler Reveals Michael Landon\u2019s One Request of Him",
+     "url": "https://www.imdb.com/fr/news/ni66173938/?ref_=nwc_art_perm"
     },
     {
-     "title": "Charles Lee Sees Growth in Brandon Miller\u2019s Game Reads",
-     "url": "https://roundtable.io/sports/nba/hornets/news/charles-lee-sees-growth-in-brandon-miller-s-game-reads"
+     "title": "Michael Landon Requested Just One Thing From Dean Butler",
+     "url": "https://www.aol.com/articles/michael-landon-requested-just-one-160056000.html"
     },
     {
-     "title": "Brandon Miller Named Eastern Conference Player Of The Week",
-     "url": "https://hornets.com/news/brandon-miller-named-eastern-conference-player-of-the-week-2"
+     "title": "Michael Landon Requested Just One Thing From Dean Butler",
+     "url": "https://www.newsbreak.com/tv-insider-332879323/5102657510544-michael-landon-requested-just-one-thing-from-dean-butler"
     }
    ]
   },
   {
-   "name": "Michael A. Hess",
-   "change": 11254.1,
-   "week": 102087.1,
+   "name": "Michelle Visage",
+   "change": 2318.3,
+   "week": 4903.3,
    "history": [
     {
-     "date": "2026-12-24",
-     "views": 62
-    },
-    {
      "date": "2026-12-25",
-     "views": 69
+     "views": 827
     },
     {
      "date": "2026-12-26",
-     "views": 92
+     "views": 993
     },
     {
      "date": "2026-12-27",
-     "views": 83
+     "views": 1212
     },
     {
      "date": "2026-12-28",
-     "views": 106
+     "views": 971
     },
     {
      "date": "2026-12-29",
-     "views": 558
+     "views": 1964
     },
     {
      "date": "2026-12-30",
-     "views": 63356
+     "views": 1711
+    },
+    {
+     "date": "2026-12-31",
+     "views": 41377
     }
    ],
    "traffic": null,
@@ -408,47 +408,47 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Michael_A._Hess"
+     "url": "https://en.wikipedia.org/wiki/Michelle_Visage"
     }
    ]
   },
   {
-   "name": "Jake Renfro",
+   "name": "Dick Vitale",
    "change": null,
    "week": null,
    "history": [
     {
-     "date": "2026-12-24",
-     "views": 6
-    },
-    {
      "date": "2026-12-25",
-     "views": 8
+     "views": 480
     },
     {
      "date": "2026-12-26",
-     "views": 184
+     "views": 3198
     },
     {
      "date": "2026-12-27",
-     "views": 22
+     "views": 499
     },
     {
      "date": "2026-12-28",
-     "views": 12
+     "views": 377
     },
     {
      "date": "2026-12-29",
-     "views": 7
+     "views": 314
     },
     {
      "date": "2026-12-30",
-     "views": 2
+     "views": 262
+    },
+    {
+     "date": "2026-12-31",
+     "views": 311
     }
    ],
-   "traffic": 200,
+   "traffic": 500,
    "queries": [
-    "jake renfro"
+    "dick vitale"
    ],
    "sources": [
     "Wikipedia page views",
@@ -457,63 +457,63 @@
    "links": [
     {
      "title": "Wikipedia article",
-     "url": "https://en.wikipedia.org/wiki/Jake_Renfro"
+     "url": "https://en.wikipedia.org/wiki/Dick_Vitale"
     },
     {
-     "title": "Illini center Jake Renfro announces return for 2027 season",
-     "url": "https://247sports.com/college/illinois/article/illinois-football-center-jake-renfro-return-2027-eighth-season-of-college-football-illinois-head-coach-bret-bielema-294468308/"
+     "title": "New Cowboys Rumors on Bill Belichick, Mike Tomlin, Potential HC Targets Amid Schottenheimer Buzz",
+     "url": "https://bleacherreport.com/articles/25551816-new-cowboys-rumors-bill-belichick-mike-tomlin-potential-hc-targets-amid-schottenheimer-buzz"
     },
     {
-     "title": "Illinois center Jake Renfro to return with waiver for eighth season of eligibility in 2027",
-     "url": "https://sports.yahoo.com/college-football/articles/illinois-center-jake-renfro-return-190146188.html"
+     "title": "AJ: UNC Should be in Just-In-Case Mode",
+     "url": "https://247sports.com/college/north-carolina/article/north-carolina-tar-heels-football-coach-bill-belichick-294993495/"
     },
     {
-     "title": "Illinois Starter Makes Rare 8th-Year Decision",
-     "url": "https://heavy.com/sports/mens-college-basketball/illinois-fighting-illini/illinois-jake-renfro-eighth-season-return/"
+     "title": "Will Bill Belichick leave UNC Chapel Hill for the NFL?",
+     "url": "https://myfox8.com/sports/football/college-football/will-bill-belichick-leave-unc-chapel-hill-for-the-nfl/"
     }
    ]
   }
  ],
  "google_raw": [
   {
-   "query": "tennessee vs texas a&m",
+   "query": "college playoff bracket",
    "traffic": 500
   },
   {
-   "query": "brandon miller",
+   "query": "heisman trophy",
    "traffic": 200
   },
   {
-   "query": "dennis schroder",
-   "traffic": 200
+   "query": "dean butler",
+   "traffic": 500
   },
   {
-   "query": "john daly",
-   "traffic": 200
+   "query": "dick vitale",
+   "traffic": 500
   },
   {
-   "query": "nuggets vs timberwolves",
-   "traffic": 5000
+   "query": "flyers vs sharks",
+   "traffic": 2000
   },
   {
-   "query": "jake renfro",
-   "traffic": 200
-  },
-  {
-   "query": "joe keery",
-   "traffic": 200
-  },
-  {
-   "query": "sza",
-   "traffic": 200
-  },
-  {
-   "query": "john connolly fbi",
-   "traffic": 200
-  },
-  {
-   "query": "stock market futures",
+   "query": "devils vs ducks",
    "traffic": 1000
+  },
+  {
+   "query": "siena basketball",
+   "traffic": 500
+  },
+  {
+   "query": "kyngstonn viliamu-asa",
+   "traffic": 500
+  },
+  {
+   "query": "the debut movie",
+   "traffic": 500
+  },
+  {
+   "query": "amanda serrano",
+   "traffic": 500
   }
  ]
 }
